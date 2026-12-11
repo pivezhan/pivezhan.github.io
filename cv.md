@@ -8,7 +8,7 @@ permalink: /cv
 
 ## Summary
 
-Assistant Professor (Teaching) of Computer Science at Wayne State University and Researcher in the Vehicle Health group at the General Motors R&D Center. Ph.D. in Computer Science (Wayne State University, December 2025, GPA 4.0/4.0) specializing in AI-guided energy- and thermal-aware scheduling, reinforcement learning, and reconfigurable computing. First-author and co-author of 10+ papers including Ph.D. dissertation and ArXiv preprints in top-tier venues (e.g., IJCAI-ECAI, RTSS, RTCSA, ECRTS). Proficient in Python, TensorFlow, PyTorch, VHDL, and FPGA design, with extensive research and teaching experience in academia and industry.
+Assistant Professor (Teaching) of Computer Science at Wayne State University; formerly Researcher in the Vehicle Health group at the General Motors R&D Center (April–December 2026). Ph.D. in Computer Science (Wayne State University, December 2025, GPA 4.0/4.0) specializing in AI-guided energy- and thermal-aware scheduling, reinforcement learning, and reconfigurable computing. First-author and co-author of 10+ papers including Ph.D. dissertation and ArXiv preprints in top-tier venues (e.g., IJCAI-ECAI, RTSS, RTCSA, ECRTS). Proficient in Python, TensorFlow, PyTorch, VHDL, and FPGA design, with extensive research and teaching experience in academia and industry.
 
 **U.S. permanent resident (green card). No visa sponsorship required.**
 
@@ -20,11 +20,11 @@ Assistant Professor (Teaching) of Computer Science at Wayne State University and
 - Instructor for Software Engineering (CSC 4110) and AI Literacy (CSC 1001), Fall 2026.
 - Contributing to curriculum development, assessment, student recruitment, and departmental service.
 
-**Researcher, Vehicle Health Group (Contractor)** — General Motors R&D Center, Warren, MI *(Apr 2026–Present)*
+**Researcher, Vehicle Health Group (Contractor)** — General Motors R&D Center, Warren, MI *(Apr 2026–Dec 2026)*
 
-- Developing AI/ML-based solutions for vehicle health management and predictive diagnostics in energy and propulsion systems at the GM Research & Development Center.
-- Applying physics-based modeling and machine learning techniques to analyze large-scale vehicle telemetry data for fault detection and performance optimization.
-- Continuing on a reduced, part-time schedule since August 2026, concurrent with the Wayne State University faculty appointment.
+- Developed AI/ML-based solutions for vehicle health management and predictive diagnostics in energy and propulsion systems at the GM Research & Development Center.
+- Applied physics-based modeling and machine learning techniques to analyze large-scale vehicle telemetry data for fault detection and performance optimization.
+- Continued on a reduced, part-time schedule from August 2026 through December 2026, concurrent with the Wayne State University faculty appointment.
 
 **Graduate Research Assistant, Computer Science** — Wayne State University, Detroit, MI *(2022–2025)*
 
@@ -87,7 +87,7 @@ Ph.D. dissertation, 4 ArXiv preprints, 2 journal articles, and 9 conference pape
 
 - **Aug 2026** — Presented *GraphPerf-RT* at the International Joint Conference on Artificial Intelligence (IJCAI-ECAI 2026), Special Track on AI4Tech: AI Enabling Critical Technologies, Bremen, Germany.
 - **May 2025** — Awarded a travel grant to attend the IEEE Real-Time Computing and Applications Symposium (RTCSA) in Singapore, recognizing contributions to energy-aware scheduling research.
-- **2022–2026** — Invited as peer reviewer for prestigious journals and conferences, including ACM Transactions on Embedded Computing Systems (TECS), Conference on Neural Information Processing Systems (NeurIPS 2026), Association for the Advancement of Artificial Intelligence (AAAI 2026), and Artificial Intelligence and Statistics (AISTATS). Served as TPC member in International Symposium on Parallel and Distributed Processing with Applications (ISPA) and International Wireless Communications and Mobile Computing Conference (IWCMC) 2026 Machine Learning Symposium.
+- **2022–2026** — Invited as peer reviewer for prestigious journals and conferences, including ACM Transactions on Embedded Computing Systems (TECS), Conference on Neural Information Processing Systems (NeurIPS 2026), Association for the Advancement of Artificial Intelligence (AAAI 2026), and Artificial Intelligence and Statistics (AISTATS 2027). Served as TPC member in International Symposium on Parallel and Distributed Processing with Applications (ISPA) and International Wireless Communications and Mobile Computing Conference (IWCMC) 2026 Machine Learning Symposium.
 - **2022–2025** — Secured National Science Foundation (NSF) funding for research on AI-guided energy- and thermal-aware scheduling for heterogeneous multicore systems.
 - **2016–2026** — Published as first or second author in prestigious conferences, including IJCAI-ECAI, RTSS, RTCSA, ECRTS, HPCC, PDCAT, ASAP, and ICCKE.
 - **Sep 2018** — Received Ph.D. admission offers from top universities in the USA, Europe, Australia, Canada, and Iran.
