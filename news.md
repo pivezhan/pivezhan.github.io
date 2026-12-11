@@ -6,7 +6,6 @@ permalink: /news
 
 # News
 
-- **December 2026**: Concluded my role as Researcher in the **Vehicle Health** group at the **General Motors R&D Center** (April–December 2026).
 - **November 2026**: Serving as a peer reviewer for **AISTATS 2027** and **ACM Transactions on Embedded Computing Systems (TECS)**.
 - **August 2026**: Joined Wayne State University as **Assistant Professor (Teaching)** in the Department of Computer Science, teaching in the online Artificial Intelligence degree program. Teaching *Software Engineering (CSC 4110)* and *AI Literacy (CSC 1001)* in Fall 2026.
 - **August 2026**: Presented *GraphPerf-RT* at **IJCAI-ECAI 2026**, Special Track on AI4Tech: AI Enabling Critical Technologies, in Bremen, Germany.
