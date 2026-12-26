@@ -25,7 +25,7 @@ The first page is a brief biography with my portrait, in front of my drone photo
 - The pictures there, in `assets/images/`: the portrait is `portrait.webp` (800 x 800) and `portrait-s.webp` (400 x 400), the photo behind it `background.webp`.
 - A project or a course: `_data/timeline.yml`, with its pictures in `assets/pics/`. The first lines of the file explain both.
 - The texts: `about.md`, `publications.md`, `news.md`, `cv.md` and `hobbies.md`. Each is a page of its own and a part of the first page.
-- The page of the course Software Engineering, https://pivezhan.github.io/csc4110/: the folder `csc4110/` is a copy of `docs/` in [pivezhan/csc4110](https://github.com/pivezhan/csc4110), where it is built. Change it there, then copy it here.
+- The page of the course Software Engineering, https://pivezhan.github.io/csc4110/: the folder `csc4110/` is a copy of `docs/` in [pivezhan/csc4110](https://github.com/pivezhan/csc4110), where it is built. Change it there, then copy it here. The MIT licence of this repository does not cover it: [its own rights](https://github.com/pivezhan/csc4110#rights) say what others may reuse.
 - The look and the movement: `assets/css/page.css` and `assets/js/page.js`.
 
 The pictures of the projects and courses were made with an image generator for this page. The photos are my own. The font is [Nunito](assets/fonts/OFL.txt).
