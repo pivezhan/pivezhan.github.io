@@ -1,0 +1,56 @@
+' Figure for src/lectures/Lecture_05_UML_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/bPDDRzim38Rl_XK4UadH5KZMOTXogZCqw31WAvfXTrfYOY6oQ51qWwt8VllanAczD3t4FjZYnyj74daR5KMRocTnxKADWXN44YrlN5Z14dsaWSTuZ35N5LSqIbyDXuNxGp0UX5XQOkDrpa6_OqMmu4PC-c28y21yEdAdClbmN0cUCu0PclLAk0ds2tiMk9ZldjR3OaawwtXySsDCikOYlEcCaxnzax4jScox9qpfh-JlylbaFiks0nWNb6I9QHld0mrr0klR4f_lniSIiq_v-u_vVn9D98Fn3PKE_OoJ6KgZqUGvOuSdD8ICObZv3l0ank0kNiweT9Q0gbf_GqLLGH8pJqi5PH2tAXMiQwKTXopRjyRChVT5hY4qRSQqlQRTUbtr_y-flzMPBHGfFlu8ZupsuBq0jFPRDUhYBvFfBmGY6nSaJyxGw78A1RDFW5X4bNH2NMF-ej8PVm28X1hxcXjgaVkrShsea-mKB3U5frtfJc6qpti7cnU6gpHsCJNSpnB3w6bwYEnP-dPyfA1OT1nNK4k2VY2vJpFNidVbjjaj1Pjc_1y0
+@startuml
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Source Sans Pro
+skinparam defaultFontSize 14
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+  FontColor #1A1A1A
+  HeaderBackgroundColor #EAF1FB
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+}
+skinparam note {
+  BackgroundColor #FFF9E0
+  BorderColor #B8A26A
+}
+skinparam usecase {
+  BackgroundColor #EAF1FB
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #1A1A1A
+}
+skinparam rectangle {
+  BorderColor #0033cc
+  FontColor #0033cc
+}
+hide empty members
+left to right direction
+
+class Bike {
+  - number: int
+  - km: int
+  - {static} bikesOnRoad: int
+  # addKm(km: int)
+  ~ needsService(): bool
+}
+abstract class Vehicle {
+  - seats: int
+  - weight: int
+  - topSpeed: double
+  # Vehicle(s: int, w: int)
+  + fasterThan(v: Vehicle): bool
+}
+interface Rentable {
+  + pricePerHour(): double
+}
+@enduml

@@ -1,0 +1,67 @@
+' Figure for src/lectures/Lecture_05_UML_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/bLLTRvim57tdLronjscTadMQrgcAIj94dIfraIBjgI-EkGGhO2FRZ7KV_ttNu813cab97i3d7X_kERRXpbYcRLqMaTaBMJ7DIZ0vIrKZv0uoLXWCAhnWnYJMQh6jBNxbIcx4BuH9G4anOtLXLqhQ9rOYR5IjELsODB3MwdLcgpBzE7uI_8u0veplTrhLCbseGcbuisf_hg9qYjgZaydrDUU49bghneFJnFq9T0yPOm_8QFg9_39PJLVpw6_GZ90MTSR8nkKDXJfIsVCIDyl9M6B-EVdmAJcIg0roPiwe-DOlI2QKPjnIvGA7hsXev9R9NU4RVBMDO2twZ7AH8c1PsHSeiToYDb61cGMhG8jTRY4LJbee6KLTdz-oJD22CEFlF7olsWl1tPs7rymAbDRX_jONuaUf6WbL1yQEq28ZrXCsHnmQ7nWX7Qwk_ipw9moaOtm8ALuKGWeEMwKemfrfjJtc0ZoiThn12tK5x9boVYcTObKm6NT-Mc1Dut36d2I1mGzXHDUo0xwxqPZr3lREWfCU3Bf2w-oKBR4vvPBNaBd8oI0-Itf3M8eGKcPPPwujtDCmfAyr7J6mESre4FU1ELSOMrkwumYPHeIStYvTQYiQFhXHo7n4h9miS5QWJ9dkUl03sdT1UF1-DcG4N-3s5dzQuircKHz6juv3ajxv61vC7aIxsKUYlJN7ERJKKeJaHPqYSNfJ_-4CFP_d-CCIJsDg5UAtSH2iFp51ROZoQ6y7Z65t17lyK9_6_OwuesRes_8F
+@startuml
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Source Sans Pro
+skinparam defaultFontSize 14
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+  FontColor #1A1A1A
+  HeaderBackgroundColor #EAF1FB
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+}
+skinparam note {
+  BackgroundColor #FFF9E0
+  BorderColor #B8A26A
+}
+skinparam usecase {
+  BackgroundColor #EAF1FB
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #1A1A1A
+}
+skinparam rectangle {
+  BorderColor #0033cc
+  FontColor #0033cc
+}
+hide empty members
+left to right direction
+
+actor Office as Office
+actor Doctor as Doctor
+actor Patient as Patient
+actor "Known patient" as KnownPatient
+actor "New patient" as NewPatient
+KnownPatient --|> Patient
+NewPatient --|> Patient
+rectangle "Clinic bookings" as Clinic {
+  usecase "Set up a\npayment plan" as PaymentPlan
+  usecase "Book a visit" as BookVisit
+  usecase "Book, known\npatient" as BookKnown
+  usecase "Book, new\npatient" as BookNew
+  usecase "Change\ncontact data" as ChangeData
+  usecase "Print the\nweek plan" as PrintPlan
+  usecase "Enter free hours" as FreeHours
+  usecase "Keep the calendar" as Calendar
+}
+PaymentPlan .> BookVisit : <<extend>>
+BookKnown --|> BookVisit
+BookNew --|> BookVisit
+ChangeData .> BookKnown : <<extend>>
+PrintPlan .> Calendar : <<include>>
+FreeHours .> Calendar : <<include>>
+BookVisit .> Calendar : <<include>>
+Office "1" -- "*" PrintPlan
+Doctor "1" -- "*" FreeHours
+KnownPatient "1" -- "*" BookKnown
+NewPatient "1" -- "1" BookNew
+@enduml

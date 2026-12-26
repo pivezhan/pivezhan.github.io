@@ -1,0 +1,30 @@
+' Use-case diagram for the written use case on Lecture_05_UML slides 41-45.
+' Adapted from OpenUP, Withdraw Cash, (c) IBM Corp. and others, EPL 1.0:
+' https://www.eclipse.org/legal/epl-v10.html
+'
+' Traceable to that document and nothing else:
+'   actors        slide 41 "Actors": the Cardholder starts it, the Bank helps
+'   ATM           the system itself, so it is the boundary and not an actor
+'   Withdraw cash slide 41, "FR1: Withdraw cash"
+'   <<include>>   slide 42, basic flow step 2 -- Validate user runs every
+'                 time, so include, not extend
+'
+' The alternative flows on slides 43-44 are deliberately NOT drawn: they are
+' branches within this use case, not use cases of their own.
+'
+' Comments live above the diagram on purpose. The slide prints the diagram
+' slice and the render server is sent that same slice, so what is printed and
+' what is drawn cannot drift apart.
+@startuml
+actor "Cardholder"    as C
+actor "Bank"          as B
+
+rectangle "ATM" {
+  usecase "Withdraw cash" as UC
+  usecase "Validate user" as V
+}
+
+C  -right- UC
+UC ..>     V : <<include>>
+UC -right- B
+@enduml

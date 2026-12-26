@@ -1,0 +1,1327 @@
+@font-face {
+  font-family: Nunito;
+  src: url(../fonts/nunito.woff2) format('woff2');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+:root {
+  --deep: #00342e;
+  --raise: #0a4a42;
+  --soft: #b3d8ce;
+  --pale: #d3ebe4; /* small text on the photo */
+  --gold: #fc3;
+  --paper: #fffdf6;
+  --ink: #0b2f2a;
+  --link: #00594f;
+  --bar: 54px;
+}
+/* The grounds of the pictures: --g is the color behind the object */
+.t0 {
+  --g: #00342e;
+}
+.t1 {
+  --g: #fc3;
+}
+.t2 {
+  --g: #bfe5da;
+}
+.t3 {
+  --g: #00594f;
+}
+.t4 {
+  --g: #f4f7f2;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  font:
+    600 16px/1.35 Nunito,
+    'Avenir Next',
+    system-ui,
+    sans-serif;
+  color: #fff;
+  background: #00574e linear-gradient(#006257, #00473f) fixed;
+  -webkit-text-size-adjust: 100%;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1.5px;
+}
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: inherit;
+  cursor: pointer;
+}
+img {
+  display: block;
+}
+svg.i {
+  width: 1em;
+  height: 1em;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+/* a tap beside an open page closes it (page.js): only what is a link of its own lights up under a finger */
+:is(.bar, .room) {
+  -webkit-tap-highlight-color: transparent;
+}
+:is(.bar, .views) :is(a, button, summary) {
+  -webkit-tap-highlight-color: #0002;
+}
+:is(h1, h2):focus {
+  outline: 0;
+}
+[hidden] {
+  display: none !important;
+}
+
+/* ========== the bar, on every view ========== */
+.bar {
+  position: relative;
+  z-index: 30;
+  min-height: calc(var(--bar) + env(safe-area-inset-top, 0px));
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: calc(6px + env(safe-area-inset-top, 0px)) max(10px, env(safe-area-inset-right)) 6px
+    max(8px, env(safe-area-inset-left));
+  background: var(--deep);
+}
+.bar .home {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 42px;
+  border-radius: 9px;
+  background: var(--gold);
+  color: var(--deep);
+  font-size: 25px;
+}
+.bar .home:hover {
+  background: #ffdb70;
+}
+.tabs {
+  display: flex;
+  gap: 2px;
+  margin-left: 6px;
+}
+.tabs a {
+  display: flex;
+  align-items: center;
+  height: 42px;
+  padding: 0 15px;
+  border-radius: 9px;
+  font-weight: 800;
+  font-size: 17px;
+  text-decoration: none;
+}
+.tabs a:hover {
+  background: var(--raise);
+}
+.tabs [aria-current] {
+  background: #fff !important;
+  color: var(--deep);
+}
+.tabs .short {
+  display: none;
+}
+.links a {
+  white-space: nowrap;
+}
+.here {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2px;
+}
+.here p {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 0 8px;
+  white-space: nowrap;
+}
+.here b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 900;
+  font-size: 18px;
+}
+.here span {
+  flex: none; /* where the bar is narrow, the name gives way, not the date */
+  color: var(--soft);
+  font-size: 15px;
+}
+.here a {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 9px;
+  font-size: 24px;
+}
+.here a:hover {
+  background: var(--raise);
+}
+.here a:not([href]) {
+  visibility: hidden;
+}
+
+/* ========== the line of years ========== */
+.js body:not(.plain) {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template: auto minmax(0, 1fr) / 100%;
+}
+.js .room {
+  position: relative;
+  overflow: hidden;
+}
+#life {
+  position: relative;
+  isolation: isolate;
+}
+.js #life {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#life::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #00423a url(../images/background.webp) 50% 40% / cover;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+#life:is([data-scene='home'], [data-scene='projects'], [data-scene='text'])::before {
+  opacity: 1;
+}
+@media (max-aspect-ratio: 1/1) {
+  #life::before {
+    background-position: 76% 40%; /* the Renaissance Center and the river */
+  }
+}
+.lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  fill: none;
+  stroke-linecap: round;
+}
+.lines .white {
+  stroke: #fff;
+}
+.lines .string {
+  stroke: #fff;
+  stroke-width: 2;
+  opacity: 0.75;
+}
+.lines .ring {
+  stroke: #fff;
+  stroke-width: 4;
+  fill: #00574e;
+}
+.lines .tie {
+  stroke: var(--gold);
+  stroke-width: 2.5;
+}
+
+.js .place {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+}
+.bead {
+  color: #fff;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.js .bead {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  outline: 0;
+}
+.pic {
+  position: relative;
+  display: block;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--g);
+  box-shadow: 0 0 0 9px #fff;
+}
+.js .place .pic {
+  position: absolute;
+  left: -120px;
+  top: -120px;
+}
+.moving .pic {
+  will-change: transform;
+}
+.course .pic {
+  box-shadow: 0 0 0 11px var(--gold);
+}
+[data-scene='teaching'] .pic {
+  box-shadow: 0 0 0 7px #fff;
+}
+[data-scene='teaching'] .course .pic {
+  box-shadow: 0 0 0 7px var(--gold);
+}
+.large .pic {
+  box-shadow: 0 0 0 4px #fff !important;
+}
+.large.course .pic {
+  box-shadow: 0 0 0 4px var(--gold) !important;
+}
+.large .bead {
+  cursor: default;
+}
+.pic img,
+.pic canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.pic img {
+  inset: 7%;
+  width: 86%;
+  height: 86%;
+}
+.bead:focus-visible .pic::after {
+  content: ''; /* the focus is a ring inside the edge, so it never reaches a word */
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 13px solid var(--gold);
+  box-shadow: inset 0 0 0 5px var(--deep);
+}
+.name {
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+}
+.js .name {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(var(--nw, 90px) * var(--wide, 1));
+  transform-origin: 0 0;
+  font-size: var(--fs, 13px);
+  letter-spacing: -0.01em;
+  text-shadow:
+    0 1px 3px #00473f,
+    0 0 6px #00473f;
+}
+.name small {
+  display: none;
+  font-size: 0.82em;
+  font-weight: 600;
+  color: var(--soft);
+  margin-top: 0.15em;
+}
+.course .name {
+  color: var(--gold);
+}
+[data-scene='teaching'] .name small {
+  display: block;
+}
+.year {
+  font-style: normal;
+  font-weight: 800;
+  color: var(--soft);
+  font-size: 15px;
+  white-space: nowrap;
+}
+.js .year {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.js #life:not([data-scene='projects']) .year {
+  visibility: hidden;
+}
+.snake .year {
+  background: #fff;
+  color: var(--deep);
+  font-size: 12px;
+  line-height: 1;
+  padding: 3px 7px 4px;
+  border-radius: 9px;
+}
+
+.caption {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 6; /* above every picture, also the chosen one */
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  text-align: center;
+  gap: 1px;
+  padding: 0 14px max(6px, env(safe-area-inset-bottom));
+  height: 64px;
+  line-height: 1.22;
+  text-wrap: balance;
+  pointer-events: none;
+  transition: opacity 0.25s;
+}
+html:not(.js) .caption {
+  display: none;
+}
+.caption b {
+  font-weight: 900;
+  font-size: 20px;
+}
+.caption i {
+  font-style: normal;
+  color: var(--soft);
+  font-size: 16px;
+  margin-left: 8px;
+}
+.caption u {
+  text-decoration: none;
+  font-weight: 900;
+  color: var(--gold);
+  margin-right: 6px;
+}
+.caption p {
+  font-size: 17px;
+}
+.say {
+  zoom: var(--k, 1); /* page.js, shrink */
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 20px;
+  color: var(--pale);
+}
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.legend span::before {
+  content: '';
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  border: 3.5px solid #fff;
+}
+.legend .c::before {
+  border-color: var(--gold);
+}
+.legend b {
+  font-weight: 600;
+  font-size: 17px;
+  color: inherit;
+}
+#life:not([data-scene='projects']) .legend span {
+  display: none;
+}
+.quiet .caption {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* No picture ever lies on a word: on the way to another view the words are gone, and come back when every picture has landed. */
+.js .flying :is(.name, .year),
+.js .leaving .caption {
+  opacity: 0 !important;
+  transition: none;
+}
+.js #life:not(.flying) :is(.name, .year),
+.js #life:not(.leaving) .caption {
+  animation: appear 0.25s;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ========== the open parts ========== */
+.views {
+  position: relative;
+}
+.js .views {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.view {
+  padding: 20px;
+}
+.js .view {
+  position: absolute;
+  inset: 0 0 var(--strip, 0px);
+  padding: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.25s,
+    visibility 0s 0.25s;
+}
+.js .view.on {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.35s 0.12s;
+  pointer-events: auto;
+}
+.js .view.item.on {
+  pointer-events: none;
+}
+/* the words of a page leave before the pictures come, and come when the pictures have left their place */
+.js .pictures .view:not(.on) {
+  transition: none;
+}
+.js .waiting .view {
+  opacity: 0 !important;
+  transition: none;
+}
+
+/* ---------- the first page: a brief biography ---------- */
+.js .bio {
+  z-index: 1;
+  display: grid;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: clamp(12px, 3vh, 60px) clamp(18px, 6vw, 170px);
+}
+.short-bio {
+  --s: calc(var(--k, 1) * 1vw);
+  display: grid;
+  grid-template: 'name words' auto 'ways words' 1fr / minmax(0, 0.74fr) minmax(0, 1fr);
+  gap: calc(var(--s) * 2) clamp(26px, 5.4vw, 150px);
+  width: 100%;
+  margin: auto;
+}
+.bio header {
+  grid-area: name;
+}
+.me {
+  display: block;
+  width: min(var(--s) * 14.5, 28vh);
+  margin: 4px 0 calc(var(--s) * 1.7) 4px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 4px #fff;
+}
+.me:hover {
+  background: var(--gold);
+  box-shadow: 0 0 0 4px var(--gold);
+}
+.me img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+.bio h1 {
+  font-size: clamp(34px, var(--s) * 6.3, 160px);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+.where {
+  color: var(--pale);
+  font-size: clamp(14px, var(--s) * 1.45, 37px);
+  margin-top: 0.75em;
+  text-wrap: balance;
+}
+.words {
+  grid-area: words;
+  align-self: center;
+  font-size: clamp(15px, var(--s) * 1.8, 46px);
+  line-height: 1.42;
+  text-wrap: pretty;
+}
+.words p + p {
+  margin-top: 0.85em;
+}
+.words a {
+  color: #ffd75e;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.words a:hover {
+  color: #fff;
+}
+.links {
+  grid-area: ways;
+  align-content: start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55em;
+  max-width: 24em; /* three in a row */
+  font-size: clamp(14px, var(--s) * 1.2, 30px);
+  font-weight: 800;
+}
+.links a {
+  display: block;
+  padding: 0.42em 1em;
+  border-radius: 2em;
+  background: var(--deep);
+  text-decoration: none;
+}
+.links a:hover {
+  background: var(--gold);
+  color: var(--deep);
+}
+@media (max-aspect-ratio: 1/1) {
+  .short-bio {
+    grid-template: 'name' 'words' 'ways' / minmax(0, 1fr);
+    gap: calc(var(--k, 1) * min(6vw, 3vw + 13px));
+  }
+  .me {
+    width: calc(var(--k, 1) * min(28vw, 15vh));
+    margin-bottom: calc(var(--k, 1) * 3.6vw);
+  }
+  .bio h1 {
+    font-size: calc(var(--k, 1) * 11.6vw);
+  }
+  .where {
+    font-size: calc(var(--k, 1) * min(4.1vw, 2vw + 8px));
+  }
+  .words {
+    font-size: calc(var(--k, 1) * clamp(15.5px, 4.6vw, 2.6vw + 8px));
+  }
+  .links {
+    font-size: calc(var(--k, 1) * clamp(14px, 3.9vw, 1.5vw + 9px));
+  }
+}
+
+/* a small phone */
+@media (max-aspect-ratio: 1/1) and (max-height: 600px) {
+  .js .bio {
+    padding-block: 10px;
+  }
+  .short-bio {
+    gap: calc(var(--k, 1) * 12px);
+  }
+  .me {
+    width: calc(var(--k, 1) * 12.5vh);
+    margin-bottom: 8px;
+  }
+  .bio h1 {
+    font-size: calc(var(--k, 1) * 10.4vw);
+  }
+  .where {
+    margin-top: 0.4em;
+  }
+  .words {
+    line-height: 1.36;
+  }
+  .words p + p {
+    margin-top: 0.6em;
+  }
+}
+/* a phone on its side: the links in one row below both */
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) {
+  .short-bio {
+    grid-template: 'name words' 'ways ways' / minmax(0, 0.74fr) minmax(0, 1fr);
+    gap: calc(var(--s) * 1.6) clamp(20px, 4vw, 60px);
+  }
+  .me {
+    width: calc(var(--k, 1) * 24vh);
+    margin-bottom: calc(var(--s) * 1.2);
+  }
+  .links {
+    max-width: none;
+  }
+}
+
+/* ---------- a project or a course ---------- */
+.js .brief {
+  position: absolute;
+  pointer-events: auto;
+}
+.brief {
+  --k: 1;
+}
+.brief h2 {
+  font-size: calc(clamp(27px, 3.1vw, 74px) * var(--k));
+}
+.brief .when {
+  margin-top: 0.45em;
+  color: var(--soft);
+  font-size: calc(clamp(14px, 1.1vw, 25px) * var(--k));
+}
+.brief dl {
+  display: grid;
+  gap: calc(6px * var(--k));
+  margin: calc(16px * var(--k)) 0 0 -14px;
+}
+.brief dl > div,
+.brief .what,
+.brief .part {
+  padding: calc(7px * var(--k)) 14px;
+  border-radius: 11px;
+}
+.brief dt {
+  font-weight: 900;
+  color: var(--gold);
+  font-size: calc(clamp(15px, 1.15vw, 26px) * var(--k));
+}
+.brief dt button {
+  font-weight: 900;
+}
+.brief dt button::after {
+  content: '';
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin: 0 0 0.12em 0.45em;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+}
+.brief .now dt button::after {
+  background: currentColor;
+}
+.brief dd,
+.brief .what,
+.brief .part {
+  font-size: calc(clamp(17px, 1.42vw, 32px) * var(--k));
+  line-height: 1.3;
+  text-wrap: pretty;
+}
+.brief [data-state] {
+  cursor: pointer;
+  transition: background 0.25s;
+}
+.brief .now {
+  background: #00342ea8;
+}
+.brief .what {
+  margin: calc(16px * var(--k)) 0 0;
+  padding-inline: 0;
+}
+.brief .part {
+  padding: 0;
+  margin-top: 0.4em;
+  color: var(--soft);
+}
+.go {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: calc(16px * var(--k));
+}
+.go a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 6px 17px;
+  border-radius: 28px;
+  background: var(--gold);
+  color: var(--deep);
+  font-weight: 900;
+  font-size: clamp(17px, 1.05vw, 24px);
+  line-height: 1.1;
+  text-decoration: none;
+}
+.go a:hover {
+  background: #ffdb70;
+}
+.go a + a {
+  background: #fff;
+}
+.go a + a:hover {
+  background: var(--soft);
+}
+
+/* ---------- the text pages ---------- */
+.js .view.text:not(.used) {
+  display: none;
+}
+.js .view.text {
+  display: grid;
+  place-items: center;
+  padding: clamp(6px, 1.8vh, 20px) clamp(6px, 1.6vw, 26px);
+}
+.js .view.text:has(.chips) {
+  align-items: start; /* so that the names of the parts stay where they are */
+}
+.js #about .page {
+  max-width: 860px;
+}
+.page {
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 14px;
+  padding: clamp(14px, 3vh, 34px) clamp(16px, 2.8vw, 46px);
+  font-size: calc(clamp(15.5px, 1.16vw, 18px) * var(--k, 1));
+  line-height: 1.42;
+}
+.js .view.text .page {
+  width: min(100%, max(1240px, 76vw));
+  max-height: 100%;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.page > h1,
+.page > h2 {
+  font-size: clamp(25px, 2.7vw, 40px);
+}
+.page h3,
+.plain .page h2 {
+  font-size: clamp(18px, 1.5vw, 23px);
+  margin: 1em 0 0.35em;
+}
+.page p {
+  margin-top: 0.65em;
+  text-wrap: pretty;
+}
+.page > p,
+.page section > p {
+  max-width: 54em;
+}
+.page a {
+  color: var(--link);
+  font-weight: 700;
+}
+.page a:hover {
+  color: #000;
+}
+.page :is(ul, ol) {
+  margin-top: 0.5em;
+}
+.page li {
+  position: relative;
+  padding-left: 17px;
+  margin-top: 0.42em;
+  text-wrap: pretty;
+}
+.page li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.5em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e0a800;
+}
+.page li > p {
+  margin-top: 0;
+}
+.page strong {
+  font-weight: 900;
+}
+.page hr {
+  display: none;
+}
+.plain .page {
+  max-width: 900px;
+  margin: 18px auto;
+}
+.plain {
+  padding-bottom: 18px;
+  height: auto;
+}
+.plain .bar {
+  position: sticky;
+  top: 0;
+}
+
+/* the names of the sections, to choose one */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 10px;
+}
+.chips button {
+  min-height: 34px;
+  padding: 3px 14px;
+  border-radius: 17px;
+  font-weight: 800;
+  font-size: 0.94em;
+  color: var(--link);
+  background: #e3efe9;
+}
+.chips button:hover {
+  background: #cfe4db;
+}
+.chips [aria-pressed='true'],
+.chips [aria-pressed='true']:hover {
+  color: #fff;
+  background: var(--link);
+}
+.chips + section > h3:first-child {
+  margin-top: 0.6em;
+}
+
+/* a job or a degree: its line opens the rest */
+.page details {
+  border-top: 1.5px solid #d5e2db;
+}
+.page details:last-of-type {
+  border-bottom: 1.5px solid #d5e2db;
+}
+.page summary {
+  display: block;
+  position: relative;
+  padding: 8px 34px 8px 0;
+  cursor: pointer;
+}
+.page summary::after {
+  content: '';
+  position: absolute;
+  right: 8px;
+  top: 0.86em;
+  width: 9px;
+  height: 9px;
+  border: solid var(--link);
+  border-width: 0 2.6px 2.6px 0;
+  transform: rotate(45deg);
+  transition: transform 0.2s;
+}
+.page [open] > summary::after {
+  transform: translateY(4px) rotate(225deg);
+}
+.page summary:hover {
+  color: var(--link);
+}
+.page details ul {
+  margin: 0 0 12px;
+}
+
+/* a paper leads to its project */
+.page a.seen {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 10px;
+  border-radius: 11px;
+  background: var(--gold);
+  color: var(--deep);
+  font-weight: 800;
+  font-size: 0.84em;
+  line-height: 1.35;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.page a.seen:hover {
+  background: #ffdb70;
+}
+.portrait {
+  float: right;
+  width: clamp(92px, 24%, 190px);
+  height: auto;
+  margin: 0 0 8px 22px;
+  border-radius: 50%;
+}
+
+/* photos */
+.shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
+  gap: 12px;
+  margin-top: 0.8em;
+}
+.shots figure {
+  display: flex;
+  flex-direction: column;
+}
+.shots img {
+  width: 100%;
+  height: clamp(110px, 21vh, 230px);
+  object-fit: cover;
+  border-radius: 10px;
+}
+.shots button {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  cursor: zoom-in;
+  transition: transform 0.2s;
+}
+.shots button:hover {
+  transform: scale(1.03);
+}
+.shots figcaption {
+  font-size: 0.86em;
+  line-height: 1.25;
+  margin-top: 5px;
+  color: #35534e;
+}
+.guitars {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 340px));
+}
+.guitars img {
+  height: clamp(66px, 12.5vh, 130px);
+  object-fit: contain;
+  object-position: 0 50%;
+}
+.photo {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  max-width: 96vw;
+  max-height: 96vh;
+  max-height: 96dvh;
+  overflow: visible;
+}
+.photo::backdrop {
+  background: #001d19e6;
+}
+.photo img {
+  width: auto;
+  height: auto;
+  max-width: 96vw;
+  max-height: calc(96vh - 44px);
+  max-height: calc(96dvh - 44px);
+  border-radius: 8px;
+  cursor: zoom-out;
+}
+.photo p {
+  padding: 9px 90px 0 0;
+  min-height: 34px;
+}
+.photo button {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  height: 32px;
+  padding: 0 15px;
+  border-radius: 16px;
+  background: var(--gold);
+  color: var(--deep);
+  font-weight: 900;
+}
+
+/* ========== other screens ========== */
+@media (min-width: 2100px) and (min-height: 1100px) {
+  :root {
+    --bar: 66px;
+  }
+  .bar .home {
+    width: 58px;
+    height: 52px;
+    font-size: 30px;
+  }
+  .tabs a {
+    height: 52px;
+    padding: 0 20px;
+    font-size: 21px;
+  }
+  .here b {
+    font-size: 22px;
+  }
+  .here span,
+  .year {
+    font-size: 19px;
+  }
+  .caption {
+    height: 86px;
+  }
+  .caption b,
+  .legend b {
+    font-size: 25px;
+  }
+  .caption :is(p, i) {
+    font-size: 21px;
+  }
+  .page {
+    font-size: calc(21px * var(--k, 1));
+  }
+  .js #about .page {
+    max-width: 1050px;
+  }
+}
+@media (min-width: 1000px) {
+  #publications ol,
+  #news ul,
+  #cv section > ul {
+    columns: 2;
+    column-gap: 42px;
+  }
+  :is(#publications ol, #news ul, #cv section > ul) li {
+    break-inside: avoid;
+    margin: 0 0 0.45em;
+  }
+}
+@media (max-width: 1080px) {
+  .bar {
+    flex-wrap: wrap;
+  }
+  .here {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: space-between;
+  }
+  .here a {
+    height: 34px;
+  }
+}
+@media (min-width: 1081px) and (max-width: 1240px) {
+  .here span {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --bar: 48px;
+  }
+  .bar {
+    padding: calc(4px + env(safe-area-inset-top, 0px)) 6px 4px;
+    gap: 2px;
+  }
+  .bar .home {
+    width: 42px;
+    height: 40px;
+  }
+  .tabs {
+    flex: 1;
+    margin-left: 2px;
+    justify-content: space-between;
+    gap: 0;
+  }
+  .tabs a {
+    height: 40px;
+    flex: none;
+    padding: 0 clamp(3px, 1vw, 12px);
+    font-size: clamp(11.3px, 3.5vw, 17px);
+  }
+  .tabs .long {
+    display: none;
+  }
+  .tabs .short {
+    display: inline;
+  }
+  .here p {
+    gap: 8px;
+    padding: 0 4px;
+  }
+  .here b {
+    font-size: 16px;
+  }
+  .here span {
+    font-size: 13px;
+  }
+  .legend b {
+    width: 100%;
+    font-size: 16px;
+  }
+  .caption {
+    height: 82px;
+  }
+  .caption b {
+    font-size: 17px;
+  }
+  .caption p {
+    font-size: 14.5px;
+  }
+  .caption i {
+    font-size: 14px;
+  }
+  .shots {
+    grid-template-columns: 1fr 1fr;
+  }
+  .go {
+    gap: 8px;
+  }
+  .go a {
+    min-height: 40px;
+    padding: 6px 14px;
+    gap: 7px;
+    font-size: 15px;
+  }
+  .chips {
+    gap: 5px;
+  }
+  .chips button {
+    padding: 2px 11px;
+  }
+}
+@media (max-width: 480px) and (max-height: 600px) {
+  [data-scene='projects'] .caption {
+    height: 22px;
+    padding-bottom: 0;
+  }
+  [data-scene='projects'] .caption > * {
+    display: none;
+  }
+  .snake .year {
+    font-size: 9.5px;
+    padding: 2px 5px 3px;
+  }
+}
+@media (max-height: 760px) and (min-width: 1000px) {
+  /* the names of the parts beside the title */
+  .page:has(> .chips) > h2 {
+    float: left;
+    margin-right: 26px;
+  }
+  .chips {
+    margin-top: 4px;
+  }
+  .chips ~ section {
+    clear: left;
+  }
+}
+@media (max-height: 520px) and (min-width: 560px) {
+  :root {
+    --bar: 44px;
+  }
+  .bar {
+    padding-block: calc(3px + env(safe-area-inset-top, 0px)) 3px;
+  }
+  .bar .home,
+  .tabs a,
+  .here a {
+    height: 38px;
+  }
+  .bar {
+    flex-wrap: nowrap;
+  }
+  .tabs {
+    flex: none;
+  }
+  .tabs a {
+    padding: 0 clamp(5px, 1.1vw, 15px);
+    font-size: clamp(13px, 1.75vw, 17px);
+  }
+  .here {
+    order: 0;
+    flex: 1 1 0;
+    justify-content: flex-end;
+  }
+  .here a {
+    width: 34px;
+  }
+  .here span,
+  .brief h2 br {
+    display: none;
+  }
+  .go {
+    margin-top: 10px;
+  }
+  .go a {
+    min-height: 32px;
+    padding: 3px 13px;
+    font-size: 14px;
+  }
+  .caption {
+    height: 54px;
+  }
+  .caption b {
+    font-size: 15px;
+  }
+  .caption p {
+    font-size: 14px;
+  }
+}
+
+/* ========== without JavaScript: a plain page ========== */
+html:not(.js) body:not(.plain) {
+  height: auto;
+}
+html:not(.js) .bar {
+  position: sticky;
+  top: 0;
+}
+html:not(.js) .places {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 22px 14px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 26px 20px;
+}
+html:not(.js) .place {
+  display: grid;
+  justify-items: center;
+}
+html:not(.js) .place .pic {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 10px;
+  box-shadow: 0 0 0 4px #fff;
+}
+html:not(.js) .course .pic {
+  box-shadow: 0 0 0 4px var(--gold);
+}
+html:not(.js) .name {
+  display: block;
+}
+html:not(.js) .view {
+  max-width: 900px;
+  margin: auto;
+  scroll-margin-top: 60px;
+}
+html:not(.js) :is(.lines, .here, .year) {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  *::backdrop {
+    animation: none !important;
+    transition: none !important;
+  }
+}

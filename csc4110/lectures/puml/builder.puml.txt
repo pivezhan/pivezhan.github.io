@@ -1,0 +1,46 @@
+' Figure for src/lectures/Lecture_07_Design_Patterns_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/dPFBJiCm44Nt-GfBR5gXLdq0WWfLJQf6i805_G0qSIQjLST6jaCfq7yd3wUOf0M9P1FxdhapSwNCj05bifHxUiF42oX8YLv3BBTCh4W2NAEZn9X0naqeXNc45CaTybSqZC9nPidUaGml7L79JCHpgGGgSk7SKmvQ1q0tAqjmgSZPmW-7OT32f8fHMMGm68_dyoPIDFyJM9eTHn997ZTLtnZ5eioWupFqY_TNibftV9AvfrAKpC11G2cvjJt6vTCKdI5QW906Mx65ONYp63GfDxNWsXzT-GtYUuMHjsOn4ieKvUYLIv07f6iGZ98FZv1pai86En6Pa21ZF3Vk5fziWzxUWqWR1THKszU0hOjofaQByqTDxqbKWCz9FWvskiT5VCkFEbVtTgevCxj6WvRBYT8deFZFqc9wMvF7PtI-46VQb1SQZRL8AW-8hKC72uT3Zlt-z93DnERPzUgRsyzUpztkf-3CVX1ahpUj9fkKANip577-Oty1
+@startuml
+skinparam shadowing false
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 15
+skinparam roundCorner 4
+skinparam classBackgroundColor #EAF1FB
+skinparam classBorderColor #0033CC
+skinparam classFontColor #0033CC
+skinparam classFontStyle bold
+skinparam classAttributeFontColor #1A1A1A
+skinparam classAttributeFontSize 13
+skinparam classAttributeIconSize 0
+skinparam arrowColor #333333
+skinparam arrowFontColor #333333
+skinparam noteBackgroundColor #FFF9E0
+skinparam noteBorderColor #B8A26A
+skinparam noteFontSize 12
+hide circle
+class Mechanic {
+  + make(b : Builder) : Bike
+}
+abstract class Builder {
+  + bike : Bike
+  + {abstract} build_frame()
+  + {abstract} build_extras()
+}
+class CityBuilder {
+  + build_frame()
+  + build_extras()
+}
+class RaceBuilder {
+  + build_frame()
+  + build_extras()
+}
+class Bike {
+  + parts : list
+  + set_frame(f)
+  + add_extra(e)
+}
+Mechanic ..> Builder : make(b)
+Builder <|-- CityBuilder
+Builder <|-- RaceBuilder
+Builder o--> Bike : bike
+@enduml

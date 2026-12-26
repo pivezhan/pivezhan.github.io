@@ -1,0 +1,43 @@
+' Activity diagram with swimlanes for FR1: Withdraw cash, part 2 of 2.
+' Continues from (A) in atm-activity-1.puml.
+' Adapted from OpenUP, Withdraw Cash, (c) IBM Corp. and others, EPL 1.0:
+' https://www.eclipse.org/legal/epl-v10.html
+'   actions    slide 42, basic flow steps 8-12
+'   branches   slides 43-44, alternative flows 5.2 and 5.5
+'   6.1 / 6.2  slide 45, post-conditions
+'   (B) (C)    off-page connectors back to steps 4 and 7 in part 1
+@startuml
+skinparam defaultFontSize 14
+skinparam ConditionEndStyle hline
+|Cardholder|
+|ATM|
+|Bank|
+|ATM|
+(A)
+|Bank|
+:8. Card, PIN, amount and
+account come in together;
+if (account on this card?) then (no)
+  :5.2 Account refused:
+  not an account
+  of this card;
+  (B)
+  detach
+(yes) elseif (over the limit\nfor today?) then (yes)
+  :5.5 Amount refused:
+  too much
+  for one day;
+  (C)
+  detach
+else (all fine)
+endif
+|ATM|
+:9. Hand out the money;
+:10. Give the card back;
+:11. Print the receipt;
+:6.1 Write it in the log,
+with date and time;
+|Cardholder|
+:12. The use case ends well;
+stop
+@enduml

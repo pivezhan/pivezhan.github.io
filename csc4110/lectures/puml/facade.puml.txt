@@ -1,0 +1,40 @@
+' Figure for src/lectures/Lecture_07_Design_Patterns_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/XPFVJi8m58VlznHDl04DP30roWLXB2noeoOyW3cq1zQiQvUp3eB6TnTc3NNppthNxzivlzEqiye2sRfGGPLBNG91mQeCXDbBlMKRK1LwHE06QcLJe-qZ5CWUKEtGIWu_EolvYcnquq4ojHQ98Ot4hhrzhg2gvi3phJEK8NQnYDDHEkzeXWIIKy8mYfAahPoQ_okix44XMnibsZIsbkIwjkZL6SMdzQVvEMxqgxFaHZTEw2b0PFQkHzHyRUY5w0ZQMEmSMvgczukmRVcdDh-BnxTnopYFC0uoAP1nILnXq0p14YLHM_OMC7R5U8OyDxNjRTY4FPqAfy11O3zuTxgtwVuf5N1yQLBqpjvIxuvb3HsSHLWXxT0pdk5G-9s1jZvUPR8iJtVraw-DoHlgyWw7qszP9bxsVk2Joy5WUexJHIv75tmb26QenV4bVG0
+@startuml
+skinparam shadowing false
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 15
+skinparam roundCorner 4
+skinparam classBackgroundColor #EAF1FB
+skinparam classBorderColor #0033CC
+skinparam classFontColor #0033CC
+skinparam classFontStyle bold
+skinparam classAttributeFontColor #1A1A1A
+skinparam classAttributeFontSize 13
+skinparam classAttributeIconSize 0
+skinparam arrowColor #333333
+skinparam arrowFontColor #333333
+skinparam noteBackgroundColor #FFF9E0
+skinparam noteBorderColor #B8A26A
+skinparam noteFontSize 12
+hide circle
+class Client {
+  + checkout(f : OrderFacade)
+}
+class OrderFacade {
+  + place_order()
+}
+class Inventory {
+  + reserve()
+}
+class Payment {
+  + charge()
+}
+class Shipping {
+  + book()
+}
+Client ..> OrderFacade : checkout(f)
+OrderFacade *--> Inventory
+OrderFacade *--> Payment
+OrderFacade *--> Shipping
+@enduml

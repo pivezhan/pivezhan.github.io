@@ -1,0 +1,40 @@
+' Figure for src/lectures/Lecture_07_Design_Patterns_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/XPFTJkD038NlynGMt9H5bLgwkregX4YxHCiDYzG7M3aJjnan7LSU1zG5tftyKQAqGEOczlayjeyqLq5Hj5YxADnRlq71DOGSCtwqVWLBT84wIaPBB9mcxFKMrmH_o3sGMeE7cONzJp3-qH652v_DMJm9VE_aZSCGPcZkLotXME3uEax6oMmFOyb8McGqcapcypvIDVyIMEZM4QJiihuQgufD2wNEFUEuEf-IpRgJ3vaRmxvcHXq4HVYnxJ6flxxO6M8FyAoqPrkI9EVNepxLTMtsApxx6VU8znNEejnc1CQASHJLIy2S2ma4Jn70CVpZDC0Kd0tQnCAyBXD1fOnF0LNHv0CkKt_JGF90Sb8BWRHc1zBG9z5BX6dvWqORjtO5TQjJU7gJNw3OPAWqgEghkWR_pImBk_8jVf2vozbJlDaSPghTGUmgL-3bU_ifM0ztMorhfu1-2mQTmxGqfBM2XyDBEFfsr2sfZ8bsySNpSBWRi9T-cocw8f-Lx-yL
+@startuml
+skinparam shadowing false
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 15
+skinparam roundCorner 4
+skinparam classBackgroundColor #EAF1FB
+skinparam classBorderColor #0033CC
+skinparam classFontColor #0033CC
+skinparam classFontStyle bold
+skinparam classAttributeFontColor #1A1A1A
+skinparam classAttributeFontSize 13
+skinparam classAttributeIconSize 0
+skinparam arrowColor #333333
+skinparam arrowFontColor #333333
+skinparam noteBackgroundColor #FFF9E0
+skinparam noteBorderColor #B8A26A
+skinparam noteFontSize 12
+hide circle
+class Course {
+  # _obs : list
+  # _room : str
+  + attach(o : Observer)
+  + set_room(r : str)
+}
+abstract class Observer {
+  + {abstract} update(room)
+}
+class DoorSign {
+  + update(room)
+}
+class PhoneApp {
+  + update(room)
+}
+note right of Observer : in Python: any callable
+Course o--> "*" Observer : _obs
+Observer <|-- DoorSign
+Observer <|-- PhoneApp
+@enduml

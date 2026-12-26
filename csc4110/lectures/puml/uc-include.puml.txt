@@ -1,0 +1,40 @@
+' Figure for src/lectures/Lecture_05_UML_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/bPDDImCn48Rl-ok6UfUj5L4fIxVIHIyY5FGyJQRTq6nI9XEAYl_Tj6phsez3aqF8CvCtxqp8A0YonCPcOMdS2XaR23LglpPk0NEqWJeHPJ64KeJDB0gzAE-cveiWxwHeccEqKdadhzWGJ7rabHPq0TxOdyxSglHl3s-2xmnWZ6gvO1-TVlBMCrnLsx69UDR4BStpmK2fH4jclsvXlzpC13UN7B9dmdJyI7vILlrgdFrqp1Wdn7DCPLnkgAlZl9oNU9ZaXnBZ-_Bchlmd4GCf36TKMkiNTAOhZKfIv88AJsWmAK6tiAt1apOwRx7lKMqq0JKh-OI6cXbno7QLzZwCr9fn3MbRzm03xCXVpZjQep5rDn7Uvkn8jZz-NUmXFC9mQ9ooKLDHP2DoEds1Nm00
+@startuml
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Source Sans Pro
+skinparam defaultFontSize 14
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+  FontColor #1A1A1A
+  HeaderBackgroundColor #EAF1FB
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+}
+skinparam note {
+  BackgroundColor #FFF9E0
+  BorderColor #B8A26A
+}
+skinparam usecase {
+  BackgroundColor #EAF1FB
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #1A1A1A
+}
+skinparam rectangle {
+  BorderColor #0033cc
+  FontColor #0033cc
+}
+hide empty members
+usecase "Withdraw cash" as Withdraw
+usecase "Validate user" as Validate
+Withdraw .> Validate : <<include>>
+@enduml

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 131" width="285" height="131" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#000">
+<rect x="1" y="37" width="143" height="56" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="42" cy="53" r="11" fill="#b4a7e5" stroke="#181818"/><path d="M37.9 48.8 L37.9 46.6 L45.3 46.6 L45.3 48.8 L42.8 48.8 L42.8 56.8 L45.3 56.8 L45.3 59 L37.9 59 L37.9 56.8 L40.4 56.8 L40.4 48.8 Z" fill="#000"/>
+<text x="58" y="58" font-style="italic">Payable</text>
+<path d="M1 69H144" fill="none" stroke="#00342e"/>
+<text x="7" y="86">+pay(amount : float)</text>
+<rect x="168" y="1" width="116" height="129" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="198" cy="17" r="11" fill="#a9dcdf" stroke="#181818"/><path d="M198.1 12.3 L197 17.4 L199.3 17.4 Z M196.6 10.1 L199.6 10.1 L203 22.5 L200.5 22.5 L199.8 19.4 L196.5 19.4 L195.7 22.5 L193.3 22.5 Z" fill="#000"/>
+<text x="214" y="22" font-style="italic">Person</text>
+<path d="M168 33H284" fill="none" stroke="#00342e"/>
+<text x="175" y="50">#id : int</text>
+<text x="175" y="67">-__ssn : str</text>
+<text x="175" y="84" text-decoration="underline">+count : int</text>
+<path d="M168 92H284" fill="none" stroke="#00342e"/>
+<text x="175" y="108">+describe() : str</text>
+<text x="175" y="125" font-style="italic">+role() : str</text>
+</svg>

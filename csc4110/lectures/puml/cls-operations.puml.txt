@@ -1,0 +1,49 @@
+' Figure for src/lectures/Lecture_05_UML_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/bLDDJyCm3BtlLqJYCWH86o04dEWG4qW88Us8E7Y9DwAbCN9SFWM_7JTqA8nnM7j8-so_z-maPqc0fQb3BoryV0I6sgG7SFJiuzpC82Gi8ZP0IfK8-saZU6KfJlmRca6Hud06JP0nHRc16is46hQwG4pcbcbzPcOP7gugcVUUCIEmYpbJ4zqv1MApDSvF6o5so1qw61mSMAjenKpF7JYisbV1LcGLkqJGyZ_q5zLuE1xrFWepFWho3BIDpGsLF97aVugJYy4gnUYusZ-gVb4q2IsaVrWwwnjCfgG6AnhPeCCr78nM8Cv3Pt2jZM8lVcRqu1qQh1_brTHOJv5Jx_i4J0J4KynqEoO98ygfegp7CqFMosi1x1b7f98E2t3Bf42IJjkDrD_tr9BQ3yLLGswQLd0P_3HJlq3D7UbojtzudrKw6_sqPDqrTlcvdJCYlaXRqj_-Bisoy8GCSxmcS2tkg9a6B1tiQBiGSppblhBCtRqcpmA1w6ZEC3gzdry0
+@startuml
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Source Sans Pro
+skinparam defaultFontSize 14
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+  FontColor #1A1A1A
+  HeaderBackgroundColor #EAF1FB
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+}
+skinparam note {
+  BackgroundColor #FFF9E0
+  BorderColor #B8A26A
+}
+skinparam usecase {
+  BackgroundColor #EAF1FB
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #1A1A1A
+}
+skinparam rectangle {
+  BorderColor #0033cc
+  FontColor #0033cc
+}
+hide empty members
+class Station {
+  + street: String
+  + city: String
+  - doorCode: String
+  # slots: int
+  {static} # lastNumber: int
+  ~ bikes: Bike[24]
+  + Station(s: String, c: String)
+  + nextBike(): Bike
+  # averageLoad(): double
+  {static} + meanLoad(st: Station[]): float
+}
+@enduml

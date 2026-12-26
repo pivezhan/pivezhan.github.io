@@ -1,0 +1,324 @@
+# The projects and courses of the timeline, in the order of their dates.
+#
+# kind:    project or course
+# name:    the short name below the picture
+# year:    where it stands on the line
+# tone:    the ground of the picture, 0 to 4 (dark green, gold, mint, green, white)
+# states:  how many states its picture has. With two, the first shows the problem and the last the result
+# links:   text and address of every link
+#
+# Pictures in assets/pics: <id>-s.webp and <id>-b.webp (at rest, 480 and 1120 px), <id>.webp (every state side by
+# side, 480 px each, and below each its depth map, white = near) and <id>-l.webp (the same with 1120 px, for the
+# open picture).
+
+- id: machine-learning
+  kind: course
+  name: Machine Learning
+  title: Machine Learning
+  year: 2014
+  when: 2014 to 2015
+  place: Shahid Beheshti University, Tehran
+  role: Instructor
+  tone: 3
+  states: 1
+  alt: A small wooden sorting machine that rolls gold and mint marbles into two trays
+  about: The department's first course on machine learning.
+  part: I wrote every lecture and assignment, in MATLAB and Python, for more than 50 students.
+
+- id: activity
+  kind: project
+  name: Activity recognition
+  title: What is a person doing?
+  year: 2015
+  when: 2015
+  place: Shahid Beheshti University, Tehran
+  tone: 2
+  states: 2
+  alt: A running shoe and a gyroscope. First a tangled cord lies between them, then it is wound onto three spools
+  problem: Sensors worn on the body record many values. Which of them show what a person is doing?
+  did: A statistical test keeps only the values that matter. A small neural network does the rest.
+  result: 94.8% accuracy with 32 of the 52 values. Tree models that read them all reach 99.4%.
+  links:
+    - [Paper, "https://doi.org/10.5120/ijca2015905678"]
+
+- id: fpga
+  kind: project
+  name: FPGA designs
+  title: Fast and safe circuits
+  year: 2015
+  when: 2015 to 2018
+  place: Mashhad Researchers Center
+  tone: 3
+  states: 2
+  alt: A peg board beside a heap of small brass pegs. Then the pegs form a regular pattern with a padlock on it
+  problem: Radio links, encryption and safety need circuits that are fast, small and keep working when a part fails.
+  did: Matrix inversion for MIMO radio, AES encryption and fault-tolerant systems, all on FPGAs.
+  result: Matrix inversion 20% faster, AES in 12% less area, and 99% reliability in simulation.
+
+- id: transform
+  kind: project
+  name: Signal processor
+  title: A processor for two transforms
+  year: 2016
+  when: 2016
+  place: Shahid Beheshti University, Tehran
+  tone: 0
+  states: 2
+  alt: A huge machine covered with a hundred gears. Then a small one with only three
+  problem: The Fourier and cosine transforms cost a basic processor many steps. Signals and image compression need them all the time.
+  did: A processor with its own instructions for both, built on the CORDIC method.
+  result: About 85% fewer gates in the control unit, and under 4% of the clock cycles.
+  links:
+    - [ICCKE 2016, "https://ieeexplore.ieee.org/document/7802151/"]
+
+- id: nanotube
+  kind: project
+  name: Nanotube transistors
+  title: Transistors made of carbon nanotubes
+  year: 2017
+  when: 2017
+  place: Shahid Beheshti University, Tehran
+  tone: 4
+  states: 2
+  alt: A tube woven from brass hexagons. Then a caliper measures it, and a small copy stands beside it
+  problem: How much current does a transistor made of a carbon nanotube still let through when it is off?
+  did: Statistical models that predict it, with support vector regression and random forests.
+  result: An error of 9% for the current in the off state.
+  links:
+    - [Journal of Computational Electronics 2017, "https://doi.org/10.1007/s10825-017-1026-3"]
+
+- id: parahist
+  kind: project
+  name: ParaHist
+  title: "ParaHist: motion in 7 bits"
+  year: 2020
+  when: 2020
+  place: Iowa State University
+  tone: 1
+  states: 2
+  alt: An old camera looks at scattered beads. Then the beads stand sorted in six glass tubes, like a bar chart
+  problem: An event camera reports every change of every pixel. Seeing motion in that stream takes many large histograms.
+  did: A parallel design on an FPGA. It stores the time between two events, not the time of each.
+  result: 7 bits for a time instead of 32, about 3% less accurate, and much faster than software.
+  links:
+    - [ASAP 2020, "https://ieeexplore.ieee.org/abstract/document/9153247"]
+
+- id: object-oriented
+  kind: course
+  name: Object-Oriented Programming
+  title: Advanced Object-Oriented Programming
+  code: CprE 327
+  year: 2020
+  when: Spring and Fall 2020
+  place: Iowa State University
+  role: Teaching assistant
+  tone: 4
+  states: 1
+  alt: Four open boxes, each a size smaller than the one before
+  about: Algorithms, data structures and advanced programming.
+  part: I tutored more than 180 students.
+
+- id: accelerator
+  kind: project
+  name: Hardware accelerator
+  title: A chip that has to work the first time
+  year: 2020
+  when: 2020 to 2021
+  place: Moffett Systems, Los Altos, California
+  role: Research intern
+  tone: 0
+  states: 2
+  alt: A large chip with an empty middle and a queue of small blocks. Then a turbine sits in the middle and the blocks run through it
+  problem: Every fault in a new accelerator chip has to be found before the chip is made.
+  did: Prototypes on FPGAs, circuit design, compiler, firmware and runtime.
+  result: Verification took 15% less time.
+
+- id: warehouse
+  kind: project
+  name: Data warehouse
+  title: A scheduler that learns
+  year: 2021
+  when: 2021
+  place: Iowa State University
+  tone: 4
+  states: 2
+  alt: A rack with a ramp jammed by boxes. Then every box stands in its place
+  problem: Many large data jobs wait for the same cluster of computers.
+  did: A scheduler that reads the jobs as graphs and learns from what happens.
+  result: Jobs finish up to 15% sooner.
+  links:
+    - [PDCAT 2021, "https://link.springer.com/chapter/10.1007/978-3-030-96772-7_17"]
+
+- id: c-programming
+  kind: course
+  name: C Programming
+  title: Introduction to C Programming
+  code: CprE 185
+  year: 2021
+  when: Fall 2021
+  place: Iowa State University
+  role: Teaching assistant
+  tone: 1
+  states: 1
+  alt: A rack of ten pigeonholes. A long brass arrow points into the one that holds a white cube
+  about: Pointers, memory and files.
+  part: I tutored more than 140 students every week.
+
+- id: computer-organization
+  kind: course
+  name: Computer Organization
+  title: Computer Organization
+  code: CprE 381
+  year: 2022
+  when: Spring 2022
+  place: Iowa State University
+  role: Course instructor
+  tone: 0
+  states: 1
+  alt: A toy assembly line with five stations in a row
+  about: Students build a 32-bit MIPS processor with a pipeline, in VHDL, and program it in assembly.
+  part: I taught the whole course and wrote its material, for more than 200 students.
+
+- id: hidvfs
+  kind: project
+  name: HiDVFS
+  title: "HiDVFS: less energy, less heat"
+  year: 2022
+  when: 2022 to 2025
+  place: Wayne State University
+  tone: 3
+  states: 2
+  alt: Six lamps glow hot red beside a thermometer that is full. Then three of them glow softly and the thermometer is low
+  problem: Chips with many cores waste energy and overheat. Still, their programs have to finish in time.
+  did: Learning agents share the work. One chooses cores and speeds, one watches the heat, one orders the tasks.
+  result: On a Jetson TX2, programs finish 2.8 times faster with 33% less energy than under GearDVFS.
+  links:
+    - [RTSS 2024, "https://ieeexplore.ieee.org/abstract/document/10844839"]
+    - [arXiv, "https://arxiv.org/abs/2601.06425"]
+    - [Dissertation, "https://github.com/pivezhan/PhD-Thesis-Public"]
+
+- id: flowrl
+  kind: project
+  name: FlowRL
+  title: "FlowRL: much from few measurements"
+  year: 2023
+  when: 2023 to 2025
+  place: Wayne State University
+  tone: 2
+  states: 2
+  alt: A board with twenty-five hollows and only four marbles. Then grooves lead a marble into every hollow
+  problem: Reinforcement learning needs more measurements than a small device can collect.
+  did: Flow matching turns a few of them into many realistic ones.
+  result: Up to 35% higher frame rates on a Jetson TX2.
+  links:
+    - [arXiv, "https://arxiv.org/abs/2409.14178"]
+
+- id: allocation
+  kind: project
+  name: Task allocation
+  title: Which core for which task?
+  year: 2023
+  when: 2023 to 2025
+  place: Wayne State University
+  tone: 1
+  states: 2
+  alt: A large locomotive on a turntable before a shed that is too small. Then it stands in the shed that fits
+  problem: The cores of a chip differ in speed and heat. What decides how much a task costs on each?
+  did: Statistical learning finds the few features that matter and chooses the core.
+  result: Up to 10% less energy than with a random core, and up to 5 °C cooler.
+  links:
+    - [RTCSA 2025, "https://rtcsa2025.github.io/?page=accepted_papers.html"]
+    - [arXiv, "https://arxiv.org/abs/2502.15716"]
+
+- id: zerodvfs
+  kind: project
+  name: ZeroDVFS
+  title: "ZeroDVFS: ready for new programs"
+  year: 2026
+  when: 2026
+  place: Wayne State University
+  tone: 0
+  states: 2
+  alt: A control desk with uneven sliders and a red lamp. Then a glowing cube stands on it, the sliders form a line and the lamp is green
+  problem: A scheduler has to watch a new program for a long time before it can run it well.
+  did: A language model reads the code instead, and two agents choose the cores and their speeds.
+  result: Ready for a new program within seconds, with 7 times better energy efficiency than usual power management.
+  links:
+    - [ICLR 2026 workshop, "https://openreview.net/forum?id=meQZ7EoJPd"]
+    - [arXiv, "https://arxiv.org/abs/2601.08166"]
+
+- id: graphperf
+  kind: project
+  name: GraphPerf-RT
+  title: "GraphPerf-RT: how long will it take?"
+  year: 2026
+  when: 2026
+  place: Wayne State University
+  tone: 4
+  states: 2
+  alt: Seven balls joined by rods into a network. Then a gauge in front of it points to the middle
+  problem: A scheduler has to know how long a program will run on a chip, and how sure that is.
+  did: A graph neural network reads the tasks of the program, its code and the state of the chip.
+  result: An answer in 2 to 7 milliseconds. Agents that plan with it need 66% less time and 82% less energy than without it.
+  links:
+    - [IJCAI-ECAI 2026, "https://www.ijcai.org/proceedings/2026/722"]
+
+- id: vehicle-health
+  kind: project
+  name: Vehicle health
+  title: Vehicle health
+  year: 2026
+  when: April to December 2026
+  place: General Motors R&D Center, Warren, Michigan
+  role: Researcher, contractor
+  tone: 4
+  states: 2
+  alt: A toy car with a red warning lamp. Then its hood is open, a stethoscope lies on the engine and the lamp is green
+  problem: The energy or propulsion system of a vehicle should tell early that it needs care.
+  did: Physics-based models and machine learning, on large amounts of data from vehicles.
+  result: Fault detection and predictive diagnostics.
+
+- id: ai-literacy
+  kind: course
+  name: AI Literacy
+  title: AI Literacy
+  code: CSC 1001
+  year: 2026
+  when: Fall 2026
+  place: Wayne State University
+  role: Instructor
+  tone: 2
+  states: 1
+  alt: An open book with a glowing glass cube on its pages and a magnifying glass
+  about: What artificial intelligence can do, what it cannot, and how to use it responsibly.
+
+- id: software-engineering
+  kind: course
+  name: Software Engineering
+  title: Software Engineering
+  code: CSC 4110
+  year: 2026
+  when: Fall 2026
+  place: Wayne State University
+  role: Instructor
+  tone: 0
+  states: 1
+  alt: A toy crane lowers a gold block onto a tower of white blocks
+  about: From requirements and design to testing and delivery, with a team project.
+  part: Every lecture, reading and assignment stands on a page of its own.
+  links:
+    - [The course page, "https://pivezhan.github.io/csc4110/"]
+
+- id: neonatal
+  kind: project
+  name: Newborns in pain
+  title: Is the baby in pain?
+  year: 2026
+  when: December 2026
+  place: Wayne State University
+  tone: 3
+  states: 2
+  alt: A small empty cradle. Then a microphone, a lamp and a camera stand beside it
+  problem: A newborn cannot say that something hurts.
+  did: With F. Ahmadi and colleagues. Pretrained models for sound and for pictures work together to detect pain.
+  result: Together they reach an AUC of 0.82 on clips of 49 newborns. A paper at the BIBM 2026 workshops in Dallas.

@@ -1,0 +1,42 @@
+' Figure for src/lectures/Lecture_05_UML_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/bPDVRu8m5CNV-HGtxja4vx9iBukmIBOiCIP-WckvOYEqvlOIid_VVSMXgmmVX0VWdDDVJqiwSu8iTLL6RgVD7XahS5lCRQDD0Hii7GMEAj6vH8JrkXPwLTQiz0T174Hosc1TIcQDBB0YMDcQbN-WSR1aEvmyK2Pt_PdWCm98KUqAjhN9dsrf6MwomzKwbdFYJetZwLGfhoRCjkd4ITBUNcmdwMilX7xuF_myoIPP6dq7PRGHuWtwPLnVAEGOAvSHZ_EuZqWVajlxv0nHErBeBb2wwbViJ8X69TwvOeK332ObQ8goApXO8_WNfptQwfo0ghsyGqNLcjX5ltMMA9gC0BhZQsUC5jGSfL5h--zUuitOnfnb3ienzJS0nkElfnC_39qxCpAvFoe_
+@startuml
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Source Sans Pro
+skinparam defaultFontSize 14
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+  FontColor #1A1A1A
+  HeaderBackgroundColor #EAF1FB
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+}
+skinparam note {
+  BackgroundColor #FFF9E0
+  BorderColor #B8A26A
+}
+skinparam usecase {
+  BackgroundColor #EAF1FB
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #1A1A1A
+}
+skinparam rectangle {
+  BorderColor #0033cc
+  FontColor #0033cc
+}
+hide empty members
+actor Patient as Patient
+actor "New Patient" as NewPatient
+actor "Known Patient" as KnownPatient
+NewPatient --|> Patient
+KnownPatient --|> Patient
+@enduml

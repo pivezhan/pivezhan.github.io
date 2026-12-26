@@ -1,0 +1,40 @@
+' Figure for src/lectures/Lecture_05_UML_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/bPDFJy904CNl_HGJl9iYngWXXDRGwCMGa7ZoCcu7sB1_cjrP4OtVtIrMMH4Ej8VDlddzpPjjE_QCZeDMcLz9qw133Nw9jLrBiu0vAaz9HIZqlc1syYKmFGXhPlAT84yiDSqnAAwiuKVK13CRd8WB6WzJPmyxjvJ-vNud-CW0IXIhXRF1r7TMMGTdrVPgAzRLv3erpmS38Q9QE6VNdTWlsZkARPDzxPumFluFFocgVbLcdqaOQPZS7ECOfmTAESRoSSJD9Dz7bDV5nLNn1n4y2VH7A5tq4qucHQFWM3bXmWCCHuBHB5GNy62Cv5tydj5IrWIa6zw09lr2pcS_a_Pcn10QmEVOOwF9C3GAJGymVb3VmZJkT_xIsXKWl4elUUjgXQTsboL-E1_j2d0Bmo6zCPbwDCh6SOb_n1S0
+@startuml
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Source Sans Pro
+skinparam defaultFontSize 14
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+  FontColor #1A1A1A
+  HeaderBackgroundColor #EAF1FB
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+}
+skinparam note {
+  BackgroundColor #FFF9E0
+  BorderColor #B8A26A
+}
+skinparam usecase {
+  BackgroundColor #EAF1FB
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #1A1A1A
+}
+skinparam rectangle {
+  BorderColor #0033cc
+  FontColor #0033cc
+}
+hide empty members
+usecase "Set up a\npayment plan" as PaymentPlan
+usecase "Book a visit" as BookVisit
+PaymentPlan .> BookVisit : <<extend>>
+@enduml

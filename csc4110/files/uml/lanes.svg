@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358 195" width="358" height="195" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000">
+<path d="M1 1V194" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M131 1V194" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M357 1V194" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="66" y="15" text-anchor="middle" font-size="15">Customer</text>
+<text x="244" y="15" text-anchor="middle" font-size="15">Shop</text>
+<circle cx="66" cy="28" r="6.5" fill="#222"/>
+<path d="M66 34.5V40.5" fill="none" stroke="#00342e"/>
+<polygon points="66,46.5 70,37.5 66,40.5 62,37.5" fill="#00342e"/>
+<rect x="15" y="46.5" width="102" height="23" rx="9" fill="#fff" stroke="#00342e"/>
+<text x="66" y="62.6" text-anchor="middle">Place an order</text>
+<rect x="190" y="46.5" width="108" height="23" rx="9" fill="#fff" stroke="#00342e"/>
+<text x="244" y="62.6" text-anchor="middle">Check the shelf</text>
+<path d="M117 58H184" fill="none" stroke="#00342e"/>
+<polygon points="190,58 181,54 184,58 181,62" fill="#00342e"/>
+<path d="M244 69.5V75.5" fill="none" stroke="#00342e"/>
+<polygon points="244,81.5 248,72.5 244,75.5 240,72.5" fill="#00342e"/>
+<polygon points="217,81.5 271,81.5 282,92.5 271,103.5 217,103.5 206,92.5" fill="#fff" stroke="#00342e"/>
+<text x="244" y="96.9" text-anchor="middle">in stock?</text>
+<path d="M206 92.5H189V110.5" fill="none" stroke="#00342e"/>
+<polygon points="189,116.5 193,107.5 189,110.5 185,107.5" fill="#00342e"/>
+<path d="M282 92.5H299V110.5" fill="none" stroke="#00342e"/>
+<polygon points="299,116.5 303,107.5 299,110.5 295,107.5" fill="#00342e"/>
+<text x="188" y="87.5" text-anchor="middle">yes</text>
+<text x="300" y="87.5" text-anchor="middle">no</text>
+<rect x="138" y="116.5" width="102" height="23" rx="9" fill="#fff" stroke="#00342e"/>
+<text x="189" y="132.6" text-anchor="middle">Ship the order</text>
+<rect x="248" y="116.5" width="102" height="23" rx="9" fill="#fff" stroke="#00342e"/>
+<text x="299" y="132.6" text-anchor="middle">Offer a refund</text>
+<path d="M299 139.5V153.5H126" fill="none" stroke="#00342e"/>
+<path d="M189 139.5V153.5" fill="none" stroke="#00342e"/>
+<polygon points="120,153.5 129,157.5 126,153.5 129,149.5" fill="#00342e"/>
+<rect x="12" y="142" width="108" height="23" rx="9" fill="#fff" stroke="#00342e"/>
+<text x="66" y="158.1" text-anchor="middle">Read the result</text>
+<path d="M66 165V171" fill="none" stroke="#00342e"/>
+<polygon points="66,177.5 70,168.5 66,171.5 62,168.5" fill="#00342e"/>
+<circle cx="66" cy="185" r="7.5" fill="none" stroke="#222"/><circle cx="66" cy="185" r="4" fill="#222"/>
+</svg>

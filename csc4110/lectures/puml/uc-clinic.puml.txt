@@ -1,0 +1,50 @@
+' Figure for src/lectures/Lecture_05_UML_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/bLDDJ-Cm4BtdLuowPwHsGMYvaRADu0ALa3XncJgJnAfZL_Q42bRxttUS6cgwxQ79mJDldjzysBuDZ9w7tXHXhUq6FVOGEgpTLjiM6ZI1ieWo64B9xFLgO7fGpZxh3u9fHgcfmS5mvIm_Oa_mx0QlP44ROEdTSUQeChiwp0H_2e0vgdNhtM3hEsUSXn_L-CM8ypNvX4wdbvTA2LfwxxO9d9Nn5p0cESJk2MNxV_ABiffLy-9lLeosJBv1QUFyWd8Tw_YqnCrYUYWn_rN-l2w_IGo158OJAgdqCoQJIwDYYPpHuH4DJuhHjYOLUBICx2o-PjJfce3w3Rz3J_sAV2WCDGpimEksOwXrbDRE5iMkpgUcqN8W69ALu2Mo9iiHJsOA_7RZ8lZEAlQbJkwCjbh1oZbff0sJo4fOREDpvfEv403XJGVD8oa2Bz7BMKilzmMuerUx9Lh3ng0TsMDWALxENiIx1OqdWawUoYvv9Uvzz6GqdnrTN6JfKlU2xKLJXuBjjz-IhULn_mC0
+@startuml
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Source Sans Pro
+skinparam defaultFontSize 14
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+  FontColor #1A1A1A
+  HeaderBackgroundColor #EAF1FB
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+}
+skinparam note {
+  BackgroundColor #FFF9E0
+  BorderColor #B8A26A
+}
+skinparam usecase {
+  BackgroundColor #EAF1FB
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #1A1A1A
+}
+skinparam rectangle {
+  BorderColor #0033cc
+  FontColor #0033cc
+}
+hide empty members
+left to right direction
+
+actor Office as Office
+actor Patient as Patient
+actor Doctor as Doctor
+rectangle "Clinic bookings" as Clinic {
+  usecase "Book a visit" as BookVisit
+  usecase "Print the\nweek plan" as PrintPlan
+  usecase "Enter free hours" as FreeHours
+}
+Patient -- BookVisit
+Office -- PrintPlan
+Doctor -- FreeHours
+@enduml

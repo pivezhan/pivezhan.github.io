@@ -1,0 +1,1205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Software Engineering · CSC 4110</title>
+<meta name="description" content="Software Engineering at Wayne State University, Fall 2026: the semester on one line. 25 interactive lectures, their readings and assignments, and 12 team projects.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Software Engineering, CSC 4110">
+<meta property="og:description" content="Software Engineering at Wayne State University, Fall 2026: the semester on one line. 25 interactive lectures, their readings and assignments, and 12 team projects.">
+<meta property="og:url" content="https://pivezhan.github.io/csc4110/">
+<meta property="og:image" content="https://pivezhan.github.io/csc4110/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#00342e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="page.css?v=eeec5658">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="bar">
+<a class="home" href="#home" aria-label="Home" title="Home"><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M3.5 11.5 12 4l8.500 7.500M6 10v9.500h4.500V14h3v5.500H18V10"/></svg></a>
+<nav class="tabs" aria-label="Main">
+<a href="#lectures" data-tab="lectures">Lectures</a>
+<a href="#assignments" data-tab="assignments">Assignments</a>
+<a href="#readings" data-tab="readings">Readings</a>
+<a href="#projects" data-tab="projects">Projects</a>
+</nav>
+<div class="here" hidden><a class="prev"><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m14.500 5-7 7 7 7"/></svg></a><p><b></b><span></span></p><a class="next"><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m9.500 5 7 7-7 7"/></svg></a></div>
+<p class="extra"><a href="#ai">AI used: Claude Opus 5.6, GPT Image 2</a><a href="#about">About</a></p>
+</header>
+<main class="room">
+<section id="semester" data-scene="home" aria-label="The semester">
+<div class="intro">
+<div><h1>Software Engineering</h1><p class="where">CSC 4110, Wayne State University, Fall 2026</p></div>
+<ul class="staff" aria-label="Teaching staff">
+<li><img src="instructor.webp" width="192" height="192" alt=""><b><a href="#about">Dr. Mohammad Pivezhandi</a></b> <span>Instructor</span></li>
+<li><img src="people/saeed.webp" width="192" height="192" alt=""><b>Saeed Bakhshan</b> <span>Lecture grader</span></li>
+<li><img src="people/anik.webp" width="192" height="192" alt=""><b>Anik Tahabilder</b> <span>Lab lecturer, section 003</span></li>
+<li><img src="people/aditi.webp" width="192" height="192" alt=""><b>Aditi Sarker</b> <span>Lab lecturer, section 005</span></li>
+<li><i aria-hidden="true">AR</i><b>Arif Shariar Rahman</b> <span>Lab grader</span></li>
+</ul>
+</div>
+<svg class="lines" aria-hidden="true"><path class="team t0"/><path class="team t1"/><path class="team t2"/><path class="tie"/><path class="string"/><path class="white"/><path class="ring"/></svg>
+<noscript><a class="here-is" id="lectures"></a></noscript>
+<ol class="places" aria-label="Lectures and project meetings, in order">
+<li class="place lecture t4" data-id="introduction" data-title="Course introduction" data-dates="1 September" data-deck="Lecture_00_Course-Introduction" data-ideas="[[&quot;September&quot;, &quot;Version control, requirements, lifecycle models and Scrum. The twelve teams form.&quot;], [&quot;October&quot;, &quot;UML, the first demos and architecture.&quot;], [&quot;November&quot;, &quot;Design patterns, SOLID, testing, the second demos, TDD and program analysis.&quot;], [&quot;December&quot;, &quot;From debugging to DevOps, software change, responsibility and the final demos.&quot;]]" data-tasks="[[&quot;Four cases&quot;, &quot;May you use AI here, and must you say so?&quot;]]"><i class="month" aria-hidden="true">September</i>
+<a class="bead" href="lectures/Lecture_00_Course-Introduction_interactive.html?v=aa7bce09"><span class="pic" data-sheet="pics/introduction.webp" data-cells="4" data-rest="1"><img src="pics/introduction-s.webp" srcset="pics/introduction-t.webp 210w, pics/introduction-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="The leaves have turned gold and red"></span><b class="name"><span class="a">Introduction</span><span class="b">Four cases</span><small>1 September</small></b></a>
+<a class="mark work" href="#work-introduction" tabindex="-1" title="Four cases"><span class="sr">Assignment: Four cases</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture has t0" data-id="version-control" data-title="Version control" data-dates="3, 8 and 10 September" data-deck="Lecture_01_Version-Control" data-ideas="[[&quot;Commit&quot;, &quot;A snapshot of every file, with its author, its message and its parent.&quot;], [&quot;Branch&quot;, &quot;A movable pointer. New work grows beside main, and main keeps running.&quot;], [&quot;Merge&quot;, &quot;Two branches become one history again.&quot;], [&quot;Conflict&quot;, &quot;Both sides changed the same lines. Git stops, and you decide.&quot;], [&quot;With AI&quot;, &quot;The assistant types. You own what the history says.&quot;]]" data-tasks="[[&quot;Patterns, by hand&quot;, &quot;Which files does each .gitignore pattern reach?&quot;], [&quot;A three-way merge, by hand&quot;, &quot;Line by line: whose version wins, and where is the conflict?&quot;]]" data-handout="Git and GitHub" data-what="One small repository, from the first push to a conflict you resolve yourself.">
+<a class="bead" href="lectures/Lecture_01_Version-Control_interactive.html?v=096327fb"><span class="pic" data-sheet="pics/version-control.webp" data-cells="5" data-rest="2"><img src="pics/version-control-s.webp" srcset="pics/version-control-t.webp 210w, pics/version-control-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="The gold track curves back and rejoins the white one"></span><b class="name"><span class="a">Version control</span><span class="b">Git and GitHub</span><small>3, 8 and 10 September</small></b></a>
+<a class="mark read" href="#read-version-control" tabindex="-1" title="Version Control and Branch Management"><span class="sr">Reading: Version Control and Branch Management</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-version-control" tabindex="-1" title="Git and GitHub"><span class="sr">Assignment: Git and GitHub</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t1" data-id="requirements" data-title="Requirements" data-dates="15 September" data-deck="Lecture_02_Requirements" data-ideas="[[&quot;Ask&quot;, &quot;Interviews, observation, documents, prototypes: each covers another’s blind spot.&quot;], [&quot;What, not how&quot;, &quot;Describe the need and leave the solution open.&quot;], [&quot;Write it down&quot;, &quot;Short sentences with “shall”, each open to a check.&quot;], [&quot;Read it back&quot;, &quot;An error found after delivery can cost 100 times as much to fix.&quot;], [&quot;With AI&quot;, &quot;The assistant writes the sentence. You still own the need.&quot;]]" data-tasks="[[&quot;The board game&quot;, &quot;Every toss plays the next functional requirement.&quot;], [&quot;The game’s qualities&quot;, &quot;Toss for both players, then try to cheat the chat room.&quot;], [&quot;A requirements linter&quot;, &quot;Three checks a program can make, and the one it can’t.&quot;], [&quot;Bad, or only fixable?&quot;, &quot;Say the verdict before the click.&quot;]]">
+<a class="bead" href="lectures/Lecture_02_Requirements_interactive.html?v=30d9d103"><span class="pic" data-sheet="pics/requirements.webp" data-cells="5" data-rest="1"><img src="pics/requirements-s.webp" srcset="pics/requirements-t.webp 210w, pics/requirements-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A box with a star-shaped opening, and four blocks of different shapes"></span><b class="name"><span class="a">Requirements</span><span class="b">4 exercises</span><small>15 September</small></b></a>
+<a class="mark read" href="#read-requirements" tabindex="-1" title="Requirement Gathering"><span class="sr">Reading: Requirement Gathering</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-requirements" tabindex="-1" title="4 exercises"><span class="sr">Assignment: 4 exercises</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t2" data-id="lifecycle" data-title="Lifecycle models" data-dates="17 September" data-deck="Lecture_03_Lifecycle" data-ideas="[[&quot;Five phases&quot;, &quot;Requirements, design, implementation, testing, maintenance.&quot;], [&quot;Waterfall&quot;, &quot;One phase at a time, each reviewed before the next.&quot;], [&quot;Spiral&quot;, &quot;The biggest risk first, one loop at a time.&quot;], [&quot;Staged delivery&quot;, &quot;Ship the most valuable piece first, then the next.&quot;], [&quot;With AI&quot;, &quot;Only implementation is automated. You still choose the lifecycle.&quot;]]" data-tasks="[[&quot;The price of a late defect&quot;, &quot;Price the same thirty defects in two projects.&quot;]]">
+<a class="bead" href="lectures/Lecture_03_Lifecycle_interactive.html?v=72b193bd"><span class="pic" data-sheet="pics/lifecycle.webp" data-cells="5" data-rest="2"><img src="pics/lifecycle-s.webp" srcset="pics/lifecycle-t.webp 210w, pics/lifecycle-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A gold marble rolls down a spiral run"></span><b class="name"><span class="a">Lifecycle</span><span class="b">The price of a late defect</span><small>17 September</small></b></a>
+<a class="mark read more" href="#read-lifecycle" tabindex="-1" title="Managing the Development of Large Software Systems"><span class="sr">Reading: Managing the Development of Large Software Systems</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-lifecycle" tabindex="-1" title="The price of a late defect"><span class="sr">Assignment: The price of a late defect</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place project t4" data-id="kickoff" data-title="Project kickoff" data-dates="22 and 24 September" data-text="Every student proposes a project that solves a real problem. About one in five is chosen.">
+<a class="bead" href="#projects"><span class="pic" data-sheet="pics/teamwork.webp" data-cells="5" data-rest="0"><img src="pics/kickoff-s.webp" srcset="pics/kickoff-t.webp 210w, pics/kickoff-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A tray of white pegs, about one in five of them gold"></span><b class="name"><span class="a">Kickoff</span><small>22 and 24 September</small></b></a>
+</li>
+<li class="place lecture t3" data-id="scrum" data-title="Agile and Scrum" data-dates="29 September" data-deck="Lecture_04_Agile" data-ideas="[[&quot;Backlog&quot;, &quot;Everything the product might need, in order of value.&quot;], [&quot;Sprint&quot;, &quot;Two to four weeks with a fixed goal. New requests wait.&quot;], [&quot;Daily scrum&quot;, &quot;Fifteen minutes, standing: yesterday, today, anything in the way?&quot;], [&quot;Review and retrospective&quot;, &quot;Show the software, then inspect how you work.&quot;], [&quot;With AI&quot;, &quot;The assistant takes the how. The rest is yours.&quot;]]" data-tasks="[[&quot;Three burndowns to read&quot;, &quot;Judge each sprint, then draw one from its tasks.&quot;]]">
+<a class="bead" href="lectures/Lecture_04_Agile_interactive.html?v=a69b8cbc"><span class="pic" data-sheet="pics/scrum.webp" data-cells="5" data-rest="1"><img src="pics/scrum-s.webp" srcset="pics/scrum-t.webp 210w, pics/scrum-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="Three gold slabs inside a round track, and the rest held back by a gate"></span><b class="name"><span class="a">Scrum</span><span class="b">Three burndowns to read</span><small>29 September</small></b></a>
+<a class="mark read" href="#read-scrum" tabindex="-1" title="The Scrum Guide"><span class="sr">Reading: The Scrum Guide</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-scrum" tabindex="-1" title="Three burndowns to read"><span class="sr">Assignment: Three burndowns to read</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture has t4" data-id="uml" data-title="UML" data-dates="1, 6 and 8 October" data-deck="Lecture_05_UML" data-ideas="[[&quot;Model&quot;, &quot;A simplified view: the important kept, the clutter left out.&quot;], [&quot;Use cases&quot;, &quot;What the system does, seen from outside.&quot;], [&quot;Class diagram&quot;, &quot;Classes, what they hold, and the lines between them.&quot;], [&quot;The diagram is the code&quot;, &quot;Every box is a class, every line is a line of code.&quot;], [&quot;With AI&quot;, &quot;It draws the boxes right and the connectors wrong. Check the lines.&quot;]]" data-tasks="[[&quot;The message diagram&quot;, &quot;Four messages, one diamond.&quot;], [&quot;The diagram, line by line&quot;, &quot;Four sentences: which line says each?&quot;], [&quot;Four withdrawals&quot;, &quot;Walk each one through the use case.&quot;]]" data-handout="PlantUML in ten minutes" data-what="Type a diagram instead of drawing it."><i class="month" aria-hidden="true">October</i>
+<a class="bead" href="lectures/Lecture_05_UML_interactive.html?v=58441227"><span class="pic" data-sheet="pics/uml.webp" data-cells="5" data-rest="2"><img src="pics/uml-s.webp" srcset="pics/uml-t.webp 210w, pics/uml-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="Three small cabinets with drawers, joined by brass rods"></span><b class="name"><span class="a">UML</span><span class="b">PlantUML in ten minutes</span><small>1, 6 and 8 October</small></b></a>
+<a class="mark read" href="#read-uml" tabindex="-1" title="More on UML"><span class="sr">Reading: More on UML</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-uml" tabindex="-1" title="PlantUML in ten minutes"><span class="sr">Assignment: PlantUML in ten minutes</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place project t4" data-id="sprint-1" data-title="Sprint 1 demos" data-dates="20 and 22 October" data-text="Twelve teams of four to six students show working software to the whole class.">
+<a class="bead" href="#projects"><span class="pic" data-sheet="pics/teamwork.webp" data-cells="5" data-rest="1"><img src="pics/sprint-1-s.webp" srcset="pics/sprint-1-t.webp 210w, pics/sprint-1-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="Twelve toy sailboats"></span><b class="name"><span class="a">Sprint 1</span><small>20 and 22 October</small></b></a>
+</li>
+<li class="place lecture t0" data-id="architecture" data-title="Architecture" data-dates="27 October" data-deck="Lecture_06_Architecture" data-ideas="[[&quot;Elements&quot;, &quot;The parts of a system, what each one shows, and how they relate.&quot;], [&quot;Coupling&quot;, &quot;Fewer connections, and a change spreads less.&quot;], [&quot;Cohesion&quot;, &quot;What belongs together sits together.&quot;], [&quot;Style&quot;, &quot;With a tried style you know beforehand how the system will behave.&quot;], [&quot;With AI&quot;, &quot;It pastes more and restructures less. The architecture stays yours.&quot;]]" data-tasks="[[&quot;One number for the whole design&quot;, &quot;Count each class’s partners, then average.&quot;], [&quot;The same nine boxes, wired twice&quot;, &quot;Judge by eye, then count.&quot;], [&quot;LCOM4: the class Kiosk&quot;, &quot;Build the graph from the code.&quot;], [&quot;One class, three jobs&quot;, &quot;One class with three jobs: split it.&quot;]]">
+<a class="bead" href="lectures/Lecture_06_Architecture_interactive.html?v=3209d880"><span class="pic" data-sheet="pics/architecture.webp" data-cells="5" data-rest="3"><img src="pics/architecture-s.webp" srcset="pics/architecture-t.webp 210w, pics/architecture-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A white arch bridge with a gold keystone"></span><b class="name"><span class="a">Architecture</span><span class="b">4 exercises</span><small>27 October</small></b></a>
+<a class="mark read" href="#read-architecture" tabindex="-1" title="Architectural design"><span class="sr">Reading: Architectural design</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-architecture" tabindex="-1" title="4 exercises"><span class="sr">Assignment: 4 exercises</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t1" data-id="patterns" data-title="Design patterns" data-dates="5 November" data-deck="Lecture_07_Design_Patterns" data-ideas="[[&quot;A named answer&quot;, &quot;The same problem keeps coming back, so its answer got a name.&quot;], [&quot;How is it made?&quot;, &quot;Singleton, Factory Method, Builder.&quot;], [&quot;How does it fit together?&quot;, &quot;Adapter, Facade, Decorator, Proxy.&quot;], [&quot;Who does the work?&quot;, &quot;Strategy, Observer, State.&quot;], [&quot;With AI&quot;, &quot;The pattern’s name is the prompt, and the diagram is the specification.&quot;]]" data-tasks="[[&quot;Singleton&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Factory Method&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Builder&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Adapter&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Facade&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Decorator&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Proxy&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Strategy&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Observer&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;State&quot;, &quot;Java on the left, your Python on the right.&quot;]]"><i class="month" aria-hidden="true">November</i>
+<a class="bead" href="lectures/Lecture_07_Design_Patterns_interactive.html?v=3e09b33c"><span class="pic" data-sheet="pics/patterns.webp" data-cells="5" data-rest="0"><img src="pics/patterns-s.webp" srcset="pics/patterns-t.webp 210w, pics/patterns-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A brass star-shaped cutter and five equal wooden stars"></span><b class="name"><span class="a">Patterns</span><span class="b">10 exercises</span><small>5 November</small></b></a>
+<a class="mark read" href="#read-patterns" tabindex="-1" title="Two papers on AI and design"><span class="sr">Reading: Two papers on AI and design</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-patterns" tabindex="-1" title="10 exercises"><span class="sr">Assignment: 10 exercises</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t2" data-id="solid" data-title="SOLID" data-dates="10 November" data-deck="Lecture_08_SOLID-Design" data-ideas="[[&quot;Single responsibility&quot;, &quot;One class, one reason to change.&quot;], [&quot;Open-closed&quot;, &quot;Add a variant as a new class.&quot;], [&quot;Liskov substitution&quot;, &quot;A subtype keeps every promise its parent makes.&quot;], [&quot;Interface segregation&quot;, &quot;Small interfaces, one per kind of client.&quot;], [&quot;Dependency inversion&quot;, &quot;Both sides depend on an abstraction.&quot;], [&quot;With AI&quot;, &quot;Name the principle in the prompt. What comes back is right in syntax and thin in design.&quot;]]" data-tasks="[[&quot;Single responsibility&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Open-closed&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Liskov substitution&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Interface segregation&quot;, &quot;Java on the left, your Python on the right.&quot;], [&quot;Dependency inversion&quot;, &quot;Java on the left, your Python on the right.&quot;]]">
+<a class="bead" href="lectures/Lecture_08_SOLID-Design_interactive.html?v=b5516ec9"><span class="pic" data-sheet="pics/solid.webp" data-cells="7" data-rest="0"><img src="pics/solid-s.webp" srcset="pics/solid-t.webp 210w, pics/solid-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="The word SOLID in green wooden letters"></span><b class="name"><span class="a">SOLID</span><span class="b">5 exercises</span><small>10 November</small></b></a>
+<a class="mark read" href="#read-solid" tabindex="-1" title="The five principles, by their author"><span class="sr">Reading: The five principles, by their author</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-solid" tabindex="-1" title="5 exercises"><span class="sr">Assignment: 5 exercises</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t3" data-id="testing" data-title="Testing" data-dates="10 November" data-deck="Lecture_09_Testing" data-ideas="[[&quot;Fault and failure&quot;, &quot;A fault sits in the code. A failure is what the user sees.&quot;], [&quot;Black box, white box&quot;, &quot;Test from the specification, then from the code. Each sees what the other misses.&quot;], [&quot;Four levels&quot;, &quot;Unit, integration, system, acceptance: from the programmer’s code out to the customer.&quot;], [&quot;Regression&quot;, &quot;After every change, run the old tests again.&quot;], [&quot;With AI&quot;, &quot;What comes back looks finished. You decide what the right answer is.&quot;]]" data-tasks="[[&quot;The late fee&quot;, &quot;Two checks pass and the code is wrong. Add the one that finds it.&quot;]]">
+<a class="bead" href="lectures/Lecture_09_Testing_interactive.html?v=128b3d2b"><span class="pic" data-sheet="pics/testing.webp" data-cells="5" data-rest="1"><img src="pics/testing-s.webp" srcset="pics/testing-t.webp 210w, pics/testing-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A closed black box beside a glass box full of gears"></span><b class="name"><span class="a">Testing</span><span class="b">The late fee</span><small>10 November</small></b></a>
+<a class="mark read" href="#read-testing" tabindex="-1" title="Testing"><span class="sr">Reading: Testing</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-testing" tabindex="-1" title="The late fee"><span class="sr">Assignment: The late fee</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t4" data-id="inputs" data-title="Test inputs" data-dates="12 November" data-deck="Lecture_10_Testing-Inputs" data-ideas="[[&quot;Too many&quot;, &quot;Testing every pair of 32-bit integers would take 584,000 years. So choose.&quot;], [&quot;Classes&quot;, &quot;Inputs the program treats alike belong to one class.&quot;], [&quot;Edges&quot;, &quot;Faults gather at the boundaries.&quot;], [&quot;Bad input&quot;, &quot;Good input should work. Bad input should be refused.&quot;], [&quot;With AI&quot;, &quot;It reads the edges off the code, and the specification may say something else.&quot;]]" data-tasks="[[&quot;One test per path&quot;, &quot;Take the path nobody takes.&quot;]]">
+<a class="bead" href="lectures/Lecture_10_Testing-Inputs_interactive.html?v=c753185b"><span class="pic" data-sheet="pics/inputs.webp" data-cells="5" data-rest="1"><img src="pics/inputs-s.webp" srcset="pics/inputs-t.webp 210w, pics/inputs-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="The sorter with its coins stacked by size in three tubes"></span><b class="name"><span class="a">Test inputs</span><span class="b">One test per path</span><small>12 November</small></b></a>
+<a class="mark read" href="#read-inputs" tabindex="-1" title="Graph Coverage"><span class="sr">Reading: Graph Coverage</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-inputs" tabindex="-1" title="One test per path"><span class="sr">Assignment: One test per path</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture has t0" data-id="unit-testing" data-title="Unit testing" data-dates="12 November" data-deck="Lecture_11_Unit-Testing" data-ideas="[[&quot;One unit&quot;, &quot;One function, tested alone and fast.&quot;], [&quot;Independent&quot;, &quot;Tests run in any order and never rely on each other.&quot;], [&quot;Fixtures&quot;, &quot;Every test starts from the same place and tidies up behind itself.&quot;], [&quot;One reason to fail&quot;, &quot;Count the reasons a test can fail, and keep it to one.&quot;], [&quot;With AI&quot;, &quot;Write the assertion yourself. Let it write the scaffolding.&quot;]]" data-tasks="[[&quot;Your first test&quot;, &quot;Test the overdraft too.&quot;], [&quot;A test with too many jobs&quot;, &quot;Count the reasons this test can fail.&quot;]]" data-handout="Six unit tests of your own" data-what="For six methods of your project that you would hate to see break.">
+<a class="bead" href="lectures/Lecture_11_Unit-Testing_interactive.html?v=34be3259"><span class="pic" data-sheet="pics/unit-testing.webp" data-cells="5" data-rest="0"><img src="pics/unit-testing-s.webp" srcset="pics/unit-testing-t.webp 210w, pics/unit-testing-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="One gold gear on a test stand, taken out of a clockwork"></span><b class="name"><span class="a">Unit testing</span><span class="b">Six unit tests of your own</span><small>12 November</small></b></a>
+<a class="mark read more" href="#read-unit-testing" tabindex="-1" title="How to write and report assertions in tests"><span class="sr">Reading: How to write and report assertions in tests</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-unit-testing" tabindex="-1" title="Six unit tests of your own"><span class="sr">Assignment: Six unit tests of your own</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t1" data-id="coverage" data-title="Test coverage" data-dates="12 November" data-deck="Lecture_12_Test-Coverage" data-ideas="[[&quot;A fraction&quot;, &quot;The share of the code the tests ran.&quot;], [&quot;Which criterion?&quot;, &quot;Statement, branch, path: each gives another number for the same tests.&quot;], [&quot;A graph&quot;, &quot;Draw the code as a graph, and choosing tests becomes counting paths.&quot;], [&quot;A floor&quot;, &quot;Every line ran. Nobody checked the answers.&quot;], [&quot;With AI&quot;, &quot;A generated suite arrives green. Keep the verdict yourself.&quot;]]" data-tasks="[[&quot;The criteria on a real graph&quot;, &quot;Find the edge that no path covers.&quot;]]">
+<a class="bead" href="lectures/Lecture_12_Test-Coverage_interactive.html?v=204bf3d8"><span class="pic" data-sheet="pics/coverage.webp" data-cells="5" data-rest="3"><img src="pics/coverage-s.webp" srcset="pics/coverage-t.webp 210w, pics/coverage-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="All 25 tiles are painted, and one of them is cracked"></span><b class="name"><span class="a">Coverage</span><span class="b">The criteria on a real graph</span><small>12 November</small></b></a>
+<a class="mark read more" href="#read-coverage" tabindex="-1" title="Coverage.py"><span class="sr">Reading: Coverage.py</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-coverage" tabindex="-1" title="The criteria on a real graph"><span class="sr">Assignment: The criteria on a real graph</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place project t4" data-id="sprint-2" data-title="Sprint 2 demos" data-dates="17 and 19 November" data-text="Nobody pushes to main. A teammate reviews every pull request first.">
+<a class="bead" href="#projects"><span class="pic" data-sheet="pics/teamwork.webp" data-cells="5" data-rest="3"><img src="pics/sprint-2-s.webp" srcset="pics/sprint-2-t.webp 210w, pics/sprint-2-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A boat waits in front of a lock gate beside a magnifying glass"></span><b class="name"><span class="a">Sprint 2</span><small>17 and 19 November</small></b></a>
+</li>
+<li class="place lecture t2" data-id="tdd" data-title="Test-driven development" data-dates="24 November" data-deck="Lecture_13_TDD" data-ideas="[[&quot;Red&quot;, &quot;Write a test for behaviour that doesn’t exist yet. Watch it fail.&quot;], [&quot;Green&quot;, &quot;Just enough code to make it pass.&quot;], [&quot;Refactor&quot;, &quot;Clean up while the tests stay green.&quot;], [&quot;Repeat&quot;, &quot;One test at a time.&quot;], [&quot;With AI&quot;, &quot;You write the assertions. It writes the code.&quot;]]" data-tasks="[[&quot;Red first, then green&quot;, &quot;Write only what makes the failing test pass.&quot;]]">
+<a class="bead" href="lectures/Lecture_13_TDD_interactive.html?v=2362f17d"><span class="pic" data-sheet="pics/tdd.webp" data-cells="5" data-rest="1"><img src="pics/tdd-s.webp" srcset="pics/tdd-t.webp 210w, pics/tdd-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="The signal shows green, and a rough block sits on the stand"></span><b class="name"><span class="a">TDD</span><span class="b">Red first, then green</span><small>24 November</small></b></a>
+<a class="mark read more" href="#read-tdd" tabindex="-1" title="Test Driven Development"><span class="sr">Reading: Test Driven Development</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-tdd" tabindex="-1" title="Red first, then green"><span class="sr">Assignment: Red first, then green</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t3" data-id="static-analysis" data-title="Static analysis" data-dates="24 November" data-deck="Lecture_14_Static-Analysis" data-ideas="[[&quot;Read, don’t run&quot;, &quot;The tool checks every path without running the program.&quot;], [&quot;No perfect tool&quot;, &quot;Sound, complete, always finishing: every analyser gives one up.&quot;], [&quot;Follow the data&quot;, &quot;Track what a stranger typed until it reaches somewhere dangerous.&quot;], [&quot;Clean it on the way&quot;, &quot;A sanitizer protects one destination.&quot;], [&quot;With AI&quot;, &quot;The analyser gives the guarantee. The model helps sort the alarms.&quot;]]" data-tasks="[[&quot;Make the taint follow a copy&quot;, &quot;The checker misses a flow. Fix its rule.&quot;]]">
+<a class="bead" href="lectures/Lecture_14_Static-Analysis_interactive.html?v=f4542b9a"><span class="pic" data-sheet="pics/static-analysis.webp" data-cells="5" data-rest="3"><img src="pics/static-analysis-s.webp" srcset="pics/static-analysis-t.webp 210w, pics/static-analysis-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A filter in the middle of the pipes, and the liquid below it is clear"></span><b class="name"><span class="a">Static analysis</span><span class="b">Make the taint follow a copy</span><small>24 November</small></b></a>
+<a class="mark read more" href="#read-static-analysis" tabindex="-1" title="About data flow analysis"><span class="sr">Reading: About data flow analysis</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-static-analysis" tabindex="-1" title="Make the taint follow a copy"><span class="sr">Assignment: Make the taint follow a copy</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t4" data-id="dynamic-analysis" data-title="Dynamic analysis" data-dates="24 November" data-deck="Lecture_15_Dynamic-Analysis" data-ideas="[[&quot;Run it and watch&quot;, &quot;Debugger, profiler and sanitizer all work while the program runs.&quot;], [&quot;Trace&quot;, &quot;The record of what ran, in order.&quot;], [&quot;Slice&quot;, &quot;Keep only the statements that could have changed this value.&quot;], [&quot;Catch it there&quot;, &quot;A sanitizer stops on the line that caused the error.&quot;], [&quot;With AI&quot;, &quot;It writes the harness. Only you can say that a crash is real.&quot;]]" data-tasks="[[&quot;Trace it yourself&quot;, &quot;One line never ran. Add a call so every line does.&quot;]]">
+<a class="bead" href="lectures/Lecture_15_Dynamic-Analysis_interactive.html?v=d75af78a"><span class="pic" data-sheet="pics/dynamic-analysis.webp" data-cells="5" data-rest="0"><img src="pics/dynamic-analysis-s.webp" srcset="pics/dynamic-analysis-t.webp 210w, pics/dynamic-analysis-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A toy steam engine runs, with a gauge on top"></span><b class="name"><span class="a">Dynamic analysis</span><span class="b">Trace it yourself</span><small>24 November</small></b></a>
+<a class="mark read more" href="#read-dynamic-analysis" tabindex="-1" title="AddressSanitizer"><span class="sr">Reading: AddressSanitizer</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-dynamic-analysis" tabindex="-1" title="Trace it yourself"><span class="sr">Assignment: Trace it yourself</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t0" data-id="debugging" data-title="Debugging" data-dates="1 December" data-deck="Lecture_16_Debugging" data-ideas="[[&quot;Failure first&quot;, &quot;The crash shows the symptom. The fault is upstream.&quot;], [&quot;Prove it&quot;, &quot;Guess a cause, then prove it before changing anything.&quot;], [&quot;Halve&quot;, &quot;Check halfway. The bug is in one half. Halve again.&quot;], [&quot;Keep the check&quot;, &quot;Leave the assertion in.&quot;], [&quot;With AI&quot;, &quot;The assistant proposes. The proof is still yours.&quot;]]" data-tasks="[[&quot;Halve it yourself&quot;, &quot;Assert halfway, halve again, then fix the stage.&quot;]]"><i class="month" aria-hidden="true">December</i>
+<a class="bead" href="lectures/Lecture_16_Debugging_interactive.html?v=c8b0dcf3"><span class="pic" data-sheet="pics/debugging.webp" data-cells="5" data-rest="0"><img src="pics/debugging-s.webp" srcset="pics/debugging-t.webp 210w, pics/debugging-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A row of toppled dominoes, the first one red, the last one against a bell"></span><b class="name"><span class="a">Debugging</span><span class="b">Halve it yourself</span><small>1 December</small></b></a>
+<a class="mark read" href="#read-debugging" tabindex="-1" title="Introduction to Debugging"><span class="sr">Reading: Introduction to Debugging</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-debugging" tabindex="-1" title="Halve it yourself"><span class="sr">Assignment: Halve it yourself</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture has t1" data-id="code-review" data-title="Code review" data-dates="1 December" data-deck="Lecture_17_Code-Review" data-ideas="[[&quot;A second reader&quot;, &quot;Another reader has other blind spots.&quot;], [&quot;From meeting to tool&quot;, &quot;The formal meeting went away. The reading stayed.&quot;], [&quot;Small and slow&quot;, &quot;Small changes, read slowly, with the author’s notes first.&quot;], [&quot;No blame&quot;, &quot;Review the code, and never rank people by it.&quot;], [&quot;With AI&quot;, &quot;The tool reads the diff. You read the change.&quot;]]" data-tasks="[[&quot;Find the three defects&quot;, &quot;Three functions, three review comments.&quot;]]" data-handout="Review a teammate’s change" data-what="One pull request of your own, and one that you review.">
+<a class="bead" href="lectures/Lecture_17_Code-Review_interactive.html?v=aefc6934"><span class="pic" data-sheet="pics/code-review.webp" data-cells="5" data-rest="0"><img src="pics/code-review-s.webp" srcset="pics/code-review-t.webp 210w, pics/code-review-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="Two magnifying glasses overlap over a card with ruled lines"></span><b class="name"><span class="a">Code review</span><span class="b">Review a teammate’s change</span><small>1 December</small></b></a>
+<a class="mark read" href="#read-code-review" tabindex="-1" title="Best Practices for Code Review"><span class="sr">Reading: Best Practices for Code Review</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-code-review" tabindex="-1" title="Review a teammate’s change"><span class="sr">Assignment: Review a teammate’s change</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t2" data-id="security" data-title="Software security" data-dates="1 December" data-deck="Lecture_18_Software-Security" data-ideas="[[&quot;What must not happen&quot;, &quot;Security is what does not happen.&quot;], [&quot;Who are you?&quot;, &quot;Identify, prove it, check what you may do, record it.&quot;], [&quot;Injection&quot;, &quot;Input is data. Keep it away from the commands.&quot;], [&quot;On the server&quot;, &quot;Check every input there.&quot;], [&quot;With AI&quot;, &quot;Access control and injection are what generated code breaks most.&quot;]]" data-tasks="[[&quot;Close the injection&quot;, &quot;Send the name and the password as parameters.&quot;]]">
+<a class="bead" href="lectures/Lecture_18_Software-Security_interactive.html?v=1d388b9b"><span class="pic" data-sheet="pics/security.webp" data-cells="5" data-rest="0"><img src="pics/security-s.webp" srcset="pics/security-t.webp 210w, pics/security-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A round vault, closed"></span><b class="name"><span class="a">Security</span><span class="b">Close the injection</span><small>1 December</small></b></a>
+<a class="mark read" href="#read-security" tabindex="-1" title="The Protection of Information in Computer Systems"><span class="sr">Reading: The Protection of Information in Computer Systems</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-security" tabindex="-1" title="Close the injection"><span class="sr">Assignment: Close the injection</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t3" data-id="integration" data-title="Continuous integration" data-dates="1 December" data-deck="Lecture_19_Continuous-Integration" data-ideas="[[&quot;Big bang&quot;, &quot;Everyone works alone for weeks, then combines everything at once.&quot;], [&quot;Small doses&quot;, &quot;Merge every day, and each problem is minutes old.&quot;], [&quot;The loop&quot;, &quot;Every push builds, tests and reports.&quot;], [&quot;Red build&quot;, &quot;One failed test stops the line, and everyone sees it.&quot;], [&quot;With AI&quot;, &quot;The machine verifies. You choose what it verifies.&quot;]]" data-tasks="[[&quot;Run the loop yourself&quot;, &quot;A build fails. Find out why, and make it green.&quot;]]">
+<a class="bead" href="lectures/Lecture_19_Continuous-Integration_interactive.html?v=61e24b57"><span class="pic" data-sheet="pics/integration.webp" data-cells="5" data-rest="2"><img src="pics/integration-s.webp" srcset="pics/integration-t.webp 210w, pics/integration-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A round conveyor with a hammer, a gauge and a bell"></span><b class="name"><span class="a">Integration</span><span class="b">Run the loop yourself</span><small>1 December</small></b></a>
+<a class="mark read" href="#read-integration" tabindex="-1" title="Continuous Integration"><span class="sr">Reading: Continuous Integration</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-integration" tabindex="-1" title="Run the loop yourself"><span class="sr">Assignment: Run the loop yourself</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t4" data-id="devops" data-title="DevOps" data-dates="1 December" data-deck="Lecture_20_DevOps" data-ideas="[[&quot;The wall&quot;, &quot;Two teams with opposite goals, and a wall between them.&quot;], [&quot;One loop&quot;, &quot;Plan, code, build, test, release, deploy, operate, monitor, and round again.&quot;], [&quot;Roll back&quot;, &quot;Ship a small change, watch it, and take it back if errors climb.&quot;], [&quot;With AI&quot;, &quot;AI amplifies your loop. Measure it, because feelings lie.&quot;]]" data-tasks="[[&quot;Deploy, watch, roll back&quot;, &quot;Errors climb. Roll back, or roll forward?&quot;]]">
+<a class="bead" href="lectures/Lecture_20_DevOps_interactive.html?v=9806a4b5"><span class="pic" data-sheet="pics/devops.webp" data-cells="4" data-rest="1"><img src="pics/devops-s.webp" srcset="pics/devops-t.webp 210w, pics/devops-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A racing car on a track shaped like a figure eight"></span><b class="name"><span class="a">DevOps</span><span class="b">Deploy, watch, roll back</span><small>1 December</small></b></a>
+<a class="mark read" href="#read-devops" tabindex="-1" title="What is DevOps?"><span class="sr">Reading: What is DevOps?</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-devops" tabindex="-1" title="Deploy, watch, roll back"><span class="sr">Assignment: Deploy, watch, roll back</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t0" data-id="change" data-title="Software change" data-dates="3 December" data-deck="Lecture_21_Software-Change" data-ideas="[[&quot;Most of the job&quot;, &quot;Most software work is changing what already exists.&quot;], [&quot;Find the place&quot;, &quot;Search, read, search again, until you know the one right spot.&quot;], [&quot;Follow the structure&quot;, &quot;No luck? Walk down the dependencies.&quot;], [&quot;Make the change&quot;, &quot;Find, size, reshape, write, clean, verify, close.&quot;], [&quot;With AI&quot;, &quot;The tool proposes the place. You judge.&quot;]]" data-tasks="[[&quot;Grep it yourself&quot;, &quot;Search, read, search again, until you know the one right spot.&quot;]]">
+<a class="bead" href="lectures/Lecture_21_Software-Change_interactive.html?v=b8f74b8e"><span class="pic" data-sheet="pics/change.webp" data-cells="5" data-rest="0"><img src="pics/change-s.webp" srcset="pics/change-t.webp 210w, pics/change-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A large old clockwork with a tiny toolbox in front"></span><b class="name"><span class="a">Change</span><span class="b">Grep it yourself</span><small>3 December</small></b></a>
+<a class="mark read" href="#read-change" tabindex="-1" title="Demystifying LLM-Based Software Engineering Agents"><span class="sr">Reading: Demystifying LLM-Based Software Engineering Agents</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-change" tabindex="-1" title="Grep it yourself"><span class="sr">Assignment: Grep it yourself</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t1" data-id="impact" data-title="Impact analysis" data-dates="3 December" data-deck="Lecture_22_Impact-Analysis" data-ideas="[[&quot;The graph&quot;, &quot;Classes are the points, their interactions the lines.&quot;], [&quot;The ripple&quot;, &quot;A changed class puts its neighbours in question.&quot;], [&quot;The walk&quot;, &quot;Inspect each one. Some change, some stop the ripple.&quot;], [&quot;An estimate&quot;, &quot;A prediction of what will change.&quot;], [&quot;With AI&quot;, &quot;The computer walks the graph. The verdict is yours.&quot;]]" data-tasks="[[&quot;Walk it yourself&quot;, &quot;Mark the classes, hop by hop.&quot;]]">
+<a class="bead" href="lectures/Lecture_22_Impact-Analysis_interactive.html?v=01c7fcdd"><span class="pic" data-sheet="pics/impact.webp" data-cells="5" data-rest="0"><img src="pics/impact-s.webp" srcset="pics/impact-t.webp 210w, pics/impact-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A round board of pegs joined by cords"></span><b class="name"><span class="a">Impact</span><span class="b">Walk it yourself</span><small>3 December</small></b></a>
+<a class="mark read" href="#read-impact" tabindex="-1" title="Hybrid Source Code Change Impact Analysis"><span class="sr">Reading: Hybrid Source Code Change Impact Analysis</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-impact" tabindex="-1" title="Walk it yourself"><span class="sr">Assignment: Walk it yourself</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t2" data-id="refactoring" data-title="Refactoring" data-dates="3 December" data-deck="Lecture_23_Refactoring" data-ideas="[[&quot;One hat at a time&quot;, &quot;Restructure, or add a feature. Never both in one commit.&quot;], [&quot;Smells&quot;, &quot;Duplicated code, long methods, tangled classes: names for what feels wrong.&quot;], [&quot;The catalogue&quot;, &quot;Rename, extract, name the number: small steps with known names.&quot;], [&quot;Test before and after&quot;, &quot;Run the tests, change the shape, run them again.&quot;], [&quot;With AI&quot;, &quot;It pastes more than it moves. Only a test says it was a refactoring.&quot;]]" data-tasks="[[&quot;One rule, two owners&quot;, &quot;Three lines live twice. Put them in one function.&quot;]]">
+<a class="bead" href="lectures/Lecture_23_Refactoring_interactive.html?v=8dd5a0fb"><span class="pic" data-sheet="pics/refactoring.webp" data-cells="5" data-rest="1"><img src="pics/refactoring-s.webp" srcset="pics/refactoring-t.webp 210w, pics/refactoring-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A box crammed with blocks and a tangled cord"></span><b class="name"><span class="a">Refactoring</span><span class="b">One rule, two owners</span><small>3 December</small></b></a>
+<a class="mark read" href="#read-refactoring" tabindex="-1" title="LLMs in Automated Software Refactoring"><span class="sr">Reading: LLMs in Automated Software Refactoring</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-refactoring" tabindex="-1" title="One rule, two owners"><span class="sr">Assignment: One rule, two owners</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place lecture t3" data-id="responsibility" data-title="Professional responsibility" data-dates="8 December" data-deck="Lecture_24_Professional-Responsibility" data-ideas="[[&quot;Trust&quot;, &quot;Slow to grow, gone in a day.&quot;], [&quot;A mistake, or a choice?&quot;, &quot;Therac-25, Ariane 5, Volkswagen, Cambridge Analytica: four cases to judge.&quot;], [&quot;Cite it&quot;, &quot;Not yours? Name the source.&quot;], [&quot;Two questions&quot;, &quot;Is it credited, and is it permitted?&quot;], [&quot;With AI&quot;, &quot;The typist changed. The obligations did not.&quot;]]" data-tasks="[[&quot;Does it need a source?&quot;, &quot;Is it yours? Would this reader check?&quot;], [&quot;Name the term&quot;, &quot;Open access, fair use, public domain: which is it?&quot;], [&quot;Which type is it?&quot;, &quot;Four copies: name the type first.&quot;], [&quot;Four cases&quot;, &quot;Is it credited, and is it permitted?&quot;]]">
+<a class="bead" href="lectures/Lecture_24_Professional-Responsibility_interactive.html?v=b17c62d1"><span class="pic" data-sheet="pics/responsibility.webp" data-cells="5" data-rest="1"><img src="pics/responsibility-s.webp" srcset="pics/responsibility-t.webp 210w, pics/responsibility-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="A balance with a hospital lamp, a rocket, a car and a stack of cards"></span><b class="name"><span class="a">Responsibility</span><span class="b">4 exercises</span><small>8 December</small></b></a>
+<a class="mark read" href="#read-responsibility" tabindex="-1" title="Five passages on responsibility"><span class="sr">Reading: Five passages on responsibility</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></a>
+<a class="mark work" href="#work-responsibility" tabindex="-1" title="4 exercises"><span class="sr">Assignment: 4 exercises</span><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></a>
+</li>
+<li class="place project t4" data-id="final-demos" data-title="Final demos" data-dates="10 and 15 December" data-text="Three sprints of three to four weeks, and one finished product per team.">
+<a class="bead" href="#projects"><span class="pic" data-sheet="pics/teamwork.webp" data-cells="5" data-rest="2"><img src="pics/final-demos-s.webp" srcset="pics/final-demos-t.webp 210w, pics/final-demos-s.webp 480w" sizes="(max-width: 760px) 70px, 240px" width="480" height="480" alt="Boats sail along a river under three gold arches"></span><b class="name"><span class="a">Final demos</span><small>10 and 15 December</small></b></a>
+</li>
+</ol>
+<ol class="shelf" aria-label="Readings, in order">
+<li data-id="version-control"><a class="tome t0" href="#read-version-control" aria-label="Version Control and Branch Management, Titus Winters, in Software Engineering at Google, chapter 16. Reading for Version control"><span class="spine" aria-hidden="true"><b>Software Engineering at Google</b><span>Winters</span></span><span class="front" aria-hidden="true"><b>Version Control and Branch Management</b><span>Titus Winters, in Software Engineering at Google, chapter 16</span><img src="pics/version-control-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="requirements"><a class="tome t1" href="#read-requirements" aria-label="Requirement Gathering, Rod Stephens, in Beginning Software Engineering, chapter 4. Reading for Requirements"><span class="spine" aria-hidden="true"><b>Beginning Software Engineering</b><span>Stephens</span></span><span class="front" aria-hidden="true"><b>Requirement Gathering</b><span>Rod Stephens, in Beginning Software Engineering, chapter 4</span><img src="pics/requirements-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="lifecycle"><a class="tome t2 further" href="#read-lifecycle" aria-label="Managing the Development of Large Software Systems, Winston W. Royce, 1970. The paper behind the waterfall. Reading for Lifecycle models"><span class="spine" aria-hidden="true"><b>Managing the Development of Large Software Systems</b><span>Royce</span></span><span class="front" aria-hidden="true"><b>Managing the Development of Large Software Systems</b><span>Winston W. Royce, 1970. The paper behind the waterfall</span><img src="pics/lifecycle-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="scrum"><a class="tome t3" href="#read-scrum" aria-label="The Scrum Guide, Ken Schwaber and Jeff Sutherland, 2020. Reading for Agile and Scrum"><span class="spine" aria-hidden="true"><b>The Scrum Guide</b><span>Schwaber, Sutherland</span></span><span class="front" aria-hidden="true"><b>The Scrum Guide</b><span>Ken Schwaber and Jeff Sutherland, 2020</span><img src="pics/scrum-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="uml"><a class="tome t4" href="#read-uml" aria-label="More on UML, Stephen R. Schach, in Object-Oriented and Classical Software Engineering, chapter 17. Reading for UML"><span class="spine" aria-hidden="true"><b>Object-Oriented and Classical Software Engineering</b><span>Schach</span></span><span class="front" aria-hidden="true"><b>More on UML</b><span>Stephen R. Schach, in Object-Oriented and Classical Software Engineering, chapter 17</span><img src="pics/uml-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="architecture"><a class="tome t0" href="#read-architecture" aria-label="Architectural design, Ian Sommerville, in Software Engineering, chapter 6. Reading for Architecture"><span class="spine" aria-hidden="true"><b>Software Engineering</b><span>Sommerville</span></span><span class="front" aria-hidden="true"><b>Architectural design</b><span>Ian Sommerville, in Software Engineering, chapter 6</span><img src="pics/architecture-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="patterns"><a class="tome t1" href="#read-patterns" aria-label="Two papers on AI and design, Cámara and others, 2023. Pandey and others, 2025. Reading for Design patterns"><span class="spine" aria-hidden="true"><b>ChatGPT and UML. Design pattern recognition</b><span>Cámara, Pandey</span></span><span class="front" aria-hidden="true"><b>Two papers on AI and design</b><span>Cámara and others, 2023. Pandey and others, 2025</span><img src="pics/patterns-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="solid"><a class="tome t2" href="#read-solid" aria-label="The five principles, by their author, Robert C. Martin, in Agile Software Development, chapters 7 to 12. Reading for SOLID"><span class="spine" aria-hidden="true"><b>Agile Software Development</b><span>Martin</span></span><span class="front" aria-hidden="true"><b>The five principles, by their author</b><span>Robert C. Martin, in Agile Software Development, chapters 7 to 12</span><img src="pics/solid-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="testing"><a class="tome t3" href="#read-testing" aria-label="Testing, Introduction to Software Engineering, a Wikibook. Reading for Testing"><span class="spine" aria-hidden="true"><b>Introduction to Software Engineering</b><span>Wikibooks</span></span><span class="front" aria-hidden="true"><b>Testing</b><span>Introduction to Software Engineering, a Wikibook</span><img src="pics/testing-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="inputs"><a class="tome t4" href="#read-inputs" aria-label="Graph Coverage, Paul Ammann and Jeff Offutt, in Introduction to Software Testing, chapter 2. Reading for Test inputs"><span class="spine" aria-hidden="true"><b>Introduction to Software Testing</b><span>Ammann, Offutt</span></span><span class="front" aria-hidden="true"><b>Graph Coverage</b><span>Paul Ammann and Jeff Offutt, in Introduction to Software Testing, chapter 2</span><img src="pics/inputs-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="unit-testing"><a class="tome t0 further" href="#read-unit-testing" aria-label="How to write and report assertions in tests, pytest documentation. Reading for Unit testing"><span class="spine" aria-hidden="true"><b>pytest: assertions and fixtures</b><span>pytest</span></span><span class="front" aria-hidden="true"><b>How to write and report assertions in tests</b><span>pytest documentation</span><img src="pics/unit-testing-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="coverage"><a class="tome t1 further" href="#read-coverage" aria-label="Coverage.py, Ned Batchelder. Reading for Test coverage"><span class="spine" aria-hidden="true"><b>Coverage.py</b><span>Batchelder</span></span><span class="front" aria-hidden="true"><b>Coverage.py</b><span>Ned Batchelder</span><img src="pics/coverage-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="tdd"><a class="tome t2 further" href="#read-tdd" aria-label="Test Driven Development, Martin Fowler. Reading for Test-driven development"><span class="spine" aria-hidden="true"><b>Test Driven Development</b><span>Fowler</span></span><span class="front" aria-hidden="true"><b>Test Driven Development</b><span>Martin Fowler</span><img src="pics/tdd-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="static-analysis"><a class="tome t3 further" href="#read-static-analysis" aria-label="About data flow analysis, CodeQL documentation. Reading for Static analysis"><span class="spine" aria-hidden="true"><b>About data flow analysis</b><span>CodeQL</span></span><span class="front" aria-hidden="true"><b>About data flow analysis</b><span>CodeQL documentation</span><img src="pics/static-analysis-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="dynamic-analysis"><a class="tome t4 further" href="#read-dynamic-analysis" aria-label="AddressSanitizer, Clang documentation. Reading for Dynamic analysis"><span class="spine" aria-hidden="true"><b>Address<wbr>Sanitizer</b><span>Clang</span></span><span class="front" aria-hidden="true"><b>Address<wbr>Sanitizer</b><span>Clang documentation</span><img src="pics/dynamic-analysis-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="debugging"><a class="tome t0" href="#read-debugging" aria-label="Introduction to Debugging, Andreas Zeller, in The Debugging Book. Reading for Debugging"><span class="spine" aria-hidden="true"><b>The Debugging Book</b><span>Zeller</span></span><span class="front" aria-hidden="true"><b>Introduction to Debugging</b><span>Andreas Zeller, in The Debugging Book</span><img src="pics/debugging-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="code-review"><a class="tome t1" href="#read-code-review" aria-label="Best Practices for Code Review, SmartBear. A company page: read it as practice, not research. Reading for Code review"><span class="spine" aria-hidden="true"><b>Best Practices for Code Review</b><span>SmartBear</span></span><span class="front" aria-hidden="true"><b>Best Practices for Code Review</b><span>SmartBear. A company page: read it as practice, not research</span><img src="pics/code-review-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="security"><a class="tome t2" href="#read-security" aria-label="The Protection of Information in Computer Systems, Jerome H. Saltzer and Michael D. Schroeder, 1975. Reading for Software security"><span class="spine" aria-hidden="true"><b>The Protection of Information in Computer Systems</b><span>Saltzer, Schroeder</span></span><span class="front" aria-hidden="true"><b>The Protection of Information in Computer Systems</b><span>Jerome H. Saltzer and Michael D. Schroeder, 1975</span><img src="pics/security-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="integration"><a class="tome t3" href="#read-integration" aria-label="Continuous Integration, Martin Fowler, revised 2024. Reading for Continuous integration"><span class="spine" aria-hidden="true"><b>Continuous Integration</b><span>Fowler</span></span><span class="front" aria-hidden="true"><b>Continuous Integration</b><span>Martin Fowler, revised 2024</span><img src="pics/integration-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="devops"><a class="tome t4" href="#read-devops" aria-label="What is DevOps?, Amazon Web Services. A company page. Reading for DevOps"><span class="spine" aria-hidden="true"><b>What is DevOps?</b><span>AWS</span></span><span class="front" aria-hidden="true"><b>What is DevOps?</b><span>Amazon Web Services. A company page</span><img src="pics/devops-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="change"><a class="tome t0" href="#read-change" aria-label="Demystifying LLM-Based Software Engineering Agents, Xia and others, 2025. Reading for Software change"><span class="spine" aria-hidden="true"><b>LLM-Based Software Engineering Agents</b><span>Xia</span></span><span class="front" aria-hidden="true"><b>Demystifying LLM-Based Software Engineering Agents</b><span>Xia and others, 2025</span><img src="pics/change-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="impact"><a class="tome t1" href="#read-impact" aria-label="Hybrid Source Code Change Impact Analysis, Stengg, Macho and Pinzger, 2026. Reading for Impact analysis"><span class="spine" aria-hidden="true"><b>Hybrid Change Impact Analysis</b><span>Stengg</span></span><span class="front" aria-hidden="true"><b>Hybrid Source Code Change Impact Analysis</b><span>Stengg, Macho and Pinzger, 2026</span><img src="pics/impact-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="refactoring"><a class="tome t2" href="#read-refactoring" aria-label="LLMs in Automated Software Refactoring, Liu and others, 2024. Reading for Refactoring"><span class="spine" aria-hidden="true"><b>LLMs in Automated Software Refactoring</b><span>Liu</span></span><span class="front" aria-hidden="true"><b>LLMs in Automated Software Refactoring</b><span>Liu and others, 2024</span><img src="pics/refactoring-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+<li data-id="responsibility"><a class="tome t3" href="#read-responsibility" aria-label="Five passages on responsibility, A code of ethics, an accident, a study, a court and a news report. Reading for Professional responsibility"><span class="spine" aria-hidden="true"><b>Five passages on responsibility</b><span>Five sources</span></span><span class="front" aria-hidden="true"><b>Five passages on responsibility</b><span>A code of ethics, an accident, a study, a court and a news report</span><img src="pics/responsibility-s.webp" width="480" height="480" alt="" loading="lazy"></span></a></li>
+</ol>
+<noscript><a class="here-is" id="projects"></a></noscript>
+<ol class="teams" aria-label="Team projects">
+<li class="place team" data-id="project-car-planner" data-title="Car build planner" data-text="What was done to this car, and which part fits next?">
+<a class="bead" href="#project-car-planner"><span class="pic" data-sheet="projects/car-planner.webp" data-cells="1" data-rest="0"><img src="projects/car-planner-s.webp" srcset="projects/car-planner-t.webp 210w, projects/car-planner-s.webp 480w, projects/car-planner.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="The engine of a car under its open hood" loading="lazy"></span><b class="name"><span class="a">Car build planner</span></b></a>
+</li>
+<li class="place team" data-id="project-course-forum" data-title="Course forum" data-text="What is a course like before you take your seat?">
+<a class="bead" href="#project-course-forum"><span class="pic" data-sheet="projects/course-forum.webp" data-cells="1" data-rest="0"><img src="projects/course-forum-s.webp" srcset="projects/course-forum-t.webp 210w, projects/course-forum-s.webp 480w, projects/course-forum.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="Curved rows of seats in a lecture hall" loading="lazy"></span><b class="name"><span class="a">Course forum</span></b></a>
+</li>
+<li class="place team" data-id="project-hackathon" data-title="Hackathon organizer" data-text="How does a crew run a student hackathon from sign-up to feedback?">
+<a class="bead" href="#project-hackathon"><span class="pic" data-sheet="projects/hackathon.webp" data-cells="1" data-rest="0"><img src="projects/hackathon-s.webp" srcset="projects/hackathon-t.webp 210w, projects/hackathon-s.webp 480w, projects/hackathon.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="A crew member in front of a stage, seen from behind" loading="lazy"></span><b class="name"><span class="a">Hackathon organizer</span></b></a>
+</li>
+<li class="place team" data-id="project-home-music" data-title="Home music player" data-text="How do I hear the music I keep at home on my phone?">
+<a class="bead" href="#project-home-music"><span class="pic" data-sheet="projects/home-music.webp" data-cells="1" data-rest="0"><img src="projects/home-music-s.webp" srcset="projects/home-music-t.webp 210w, projects/home-music-s.webp 480w, projects/home-music.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="Headphones on a wooden table" loading="lazy"></span><b class="name"><span class="a">Home music player</span></b></a>
+</li>
+<li class="place team" data-id="project-house-sales" data-title="House sale tracker" data-text="Which house sale is about to go wrong?">
+<a class="bead" href="#project-house-sales"><span class="pic" data-sheet="projects/house-sales.webp" data-cells="1" data-rest="0"><img src="projects/house-sales-s.webp" srcset="projects/house-sales-t.webp 210w, projects/house-sales-s.webp 480w, projects/house-sales.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="A row of modern town houses" loading="lazy"></span><b class="name"><span class="a">House sale tracker</span></b></a>
+</li>
+<li class="place team" data-id="project-math-race" data-title="Math racing game" data-text="How can math practice be fun?">
+<a class="bead" href="#project-math-race"><span class="pic" data-sheet="projects/math-race.webp" data-cells="1" data-rest="0"><img src="projects/math-race-s.webp" srcset="projects/math-race-t.webp 210w, projects/math-race-s.webp 480w, projects/math-race.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="Colored glass marbles in a row" loading="lazy"></span><b class="name"><span class="a">Math racing game</span></b></a>
+</li>
+<li class="place team" data-id="project-restaurant-staff" data-title="Restaurant staff app" data-text="How does a busy restaurant crew know what to do next?">
+<a class="bead" href="#project-restaurant-staff"><span class="pic" data-sheet="projects/restaurant-staff.webp" data-cells="1" data-rest="0"><img src="projects/restaurant-staff-s.webp" srcset="projects/restaurant-staff-t.webp 210w, projects/restaurant-staff-s.webp 480w, projects/restaurant-staff.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="A waiter carries four drinks on a tray" loading="lazy"></span><b class="name"><span class="a">Restaurant staff app</span></b></a>
+</li>
+<li class="place team" data-id="project-security-dashboard" data-title="Security dashboard" data-text="Is every client’s Microsoft 365 really locked?">
+<a class="bead" href="#project-security-dashboard"><span class="pic" data-sheet="projects/security-dashboard.webp" data-cells="1" data-rest="0"><img src="projects/security-dashboard-s.webp" srcset="projects/security-dashboard-t.webp 210w, projects/security-dashboard-s.webp 480w, projects/security-dashboard.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="A blue combination padlock on an old door" loading="lazy"></span><b class="name"><span class="a">Security dashboard</span></b></a>
+</li>
+<li class="place team" data-id="project-skill-exchange" data-title="Skill exchange" data-text="Who can teach me this, and what can I teach in return?">
+<a class="bead" href="#project-skill-exchange"><span class="pic" data-sheet="projects/skill-exchange.webp" data-cells="1" data-rest="0"><img src="projects/skill-exchange-s.webp" srcset="projects/skill-exchange-t.webp 210w, projects/skill-exchange-s.webp 480w, projects/skill-exchange.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="A hand shapes a small pot on a potter’s wheel" loading="lazy"></span><b class="name"><span class="a">Skill exchange</span></b></a>
+</li>
+<li class="place team" data-id="project-study-game" data-title="Study game" data-text="How can studying feel like a role-playing game?">
+<a class="bead" href="#project-study-game"><span class="pic" data-sheet="projects/study-game.webp" data-cells="1" data-rest="0"><img src="projects/study-game-s.webp" srcset="projects/study-game-t.webp 210w, projects/study-game-s.webp 480w, projects/study-game.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="Role-playing dice in many colors" loading="lazy"></span><b class="name"><span class="a">Study game</span></b></a>
+</li>
+<li class="place team" data-id="project-task-reminder" data-title="Task reminder" data-text="What is still waiting, and when is it due?">
+<a class="bead" href="#project-task-reminder"><span class="pic" data-sheet="projects/task-reminder.webp" data-cells="1" data-rest="0"><img src="projects/task-reminder-s.webp" srcset="projects/task-reminder-t.webp 210w, projects/task-reminder-s.webp 480w, projects/task-reminder.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="An hourglass with purple sand" loading="lazy"></span><b class="name"><span class="a">Task reminder</span></b></a>
+</li>
+<li class="place team" data-id="project-used-car" data-title="Used-car advisor" data-text="Which of these used cars is worth its price?">
+<a class="bead" href="#project-used-car"><span class="pic" data-sheet="projects/used-car.webp" data-cells="1" data-rest="0"><img src="projects/used-car-s.webp" srcset="projects/used-car-t.webp 210w, projects/used-car-s.webp 480w, projects/used-car.webp 960w" sizes="(max-width: 760px) 110px, 240px" width="480" height="480" alt="Used cars for sale in a long row" loading="lazy"></span><b class="name"><span class="a">Used-car advisor</span></b></a>
+</li>
+</ol>
+<div class="caption"><p class="legend"><b>Click a picture to open its lecture</b><span><i class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M12 6.500C10 5 7 4.500 3.500 5v13.500C7 18 10 18.500 12 20c2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg></i>Reading</span><span><i class="mark work"><svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="m4 20 1.200-4.700L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.700 18.800zM14.500 6l3.500 3.500"/></svg></i>Assignment</span></p>
+<div class="say" hidden><b></b><i></i><p><u></u> </p></div></div>
+</section>
+<div class="views">
+<noscript><a class="here-is" id="readings"></a></noscript>
+<article class="view" id="read-version-control">
+<div class="open t0">
+<div class="leaf"><p class="kind">Reading: Version control</p>
+<h2 tabindex="-1">Version Control and Branch Management</h2>
+<p class="by">Titus Winters, in Software Engineering at Google, chapter 16</p>
+<a class=go href="https://abseil.io/resources/swe-book/html/ch16.html" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/version-control.webp" data-cells="5" data-rest="2"><img src="pics/version-control-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://abseil.io/resources/swe-book/html/ch16.html#why_is_version_control_importantquestio" target="_blank" rel="noopener"><b>Why version control became non-optional</b></a></li>
+<li><a href="https://abseil.io/resources/swe-book/html/ch16.html#centralized_vcs_versus_distributed_vcs" target="_blank" rel="noopener"><b>Centralized against distributed</b></a></li>
+<li><a href="https://abseil.io/resources/swe-book/html/ch16.html#dev_branches" target="_blank" rel="noopener"><b>Trunk-based development</b></a></li>
+<li><a href="https://abseil.io/resources/swe-book/html/ch16.html#the_quotation_markone_versionquotation" target="_blank" rel="noopener"><b>The One-Version Rule</b></a></li>
+</ol>
+<div class="also">
+<h3>More</h3>
+<ul><li><a href="https://git-scm.com/book/en/v2" target="_blank" rel="noopener">Pro Git</a> <span>Chacon and Straub</span></li></ul>
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=e9lnsKot_SQ" target="_blank" rel="noopener">How Git Works, in 4 Minutes</a> <span>ByteByteGo</span></li><li><a href="https://www.youtube.com/watch?v=DloR0BOGNU0" target="_blank" rel="noopener">Never fear merge conflicts again</a> <span>Philomatics</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-requirements">
+<div class="open t1">
+<div class="leaf"><p class="kind">Reading: Requirements</p>
+<h2 tabindex="-1">Requirement Gathering</h2>
+<p class="by">Rod Stephens, in Beginning Software Engineering, chapter 4</p>
+<a class=go href="https://www.wiley.com/en-us/Beginning+Software+Engineering-p-9781118969144" target="_blank" rel="noopener">About the book<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/requirements.webp" data-cells="5" data-rest="1"><img src="pics/requirements-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><div><b>What makes a requirement good</b><span>Requirements defined</span></div></li>
+<li><div><b>MOSCOW: must, should, could, won’t</b><span>The MOSCOW method</span></div></li>
+<li><div><b>FURPS and FURPS+</b><span>Requirement categories</span></div></li>
+<li><div><b>How to ask, watch and brainstorm</b><span>Gathering requirements</span></div></li>
+<li><div><b>How to write them down</b><span>Recording requirements</span></div></li>
+<li><div><b>Validation against verification</b><span>Validation and verification</span></div></li>
+</ol>
+<div class="also">
+<h3>More</h3>
+<ul><li><a href="https://www.cs.umd.edu/projects/SoftEng/ESEG/papers/82.78.pdf" target="_blank" rel="noopener">Software Defect Reduction Top 10 List</a> <span>Boehm and Basili</span></li></ul>
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=Ec0s0z5uXQ8" target="_blank" rel="noopener">An introduction to Requirements Engineering</a> <span>Ian Sommerville</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-lifecycle">
+<div class="open t2">
+<div class="leaf"><p class="kind">Further reading: Lifecycle models</p>
+<h2 tabindex="-1">Managing the Development of Large Software Systems</h2>
+<p class="by">Winston W. Royce, 1970. The paper behind the waterfall</p>
+<a class=go href="https://www.praxisframework.org/files/royce1970.pdf" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/lifecycle.webp" data-cells="5" data-rest="2"><img src="pics/lifecycle-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><div class="also only">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=5A5XCuWMG4o" target="_blank" rel="noopener">Waterfall Process</a> <span>Georgia Tech and Udacity</span></li><li><a href="https://www.youtube.com/watch?v=y2CnstDLhXM" target="_blank" rel="noopener">Spiral Model</a> <span>Gate Smashers</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-scrum">
+<div class="open t3">
+<div class="leaf"><p class="kind">Reading: Agile and Scrum</p>
+<h2 tabindex="-1">The Scrum Guide</h2>
+<p class="by">Ken Schwaber and Jeff Sutherland, 2020</p>
+<a class=go href="https://scrumguides.org/scrum-guide.html" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/scrum.webp" data-cells="5" data-rest="1"><img src="pics/scrum-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://scrumguides.org/scrum-guide.html#scrum-definition" target="_blank" rel="noopener"><b>What Scrum is, and what it is not</b><span>Scrum Definition</span></a></li>
+<li><a href="https://scrumguides.org/scrum-guide.html#scrum-theory" target="_blank" rel="noopener"><b>Transparency, inspection, adaptation</b><span>Scrum Theory</span></a></li>
+<li><a href="https://scrumguides.org/scrum-guide.html#scrum-values" target="_blank" rel="noopener"><b>The five values, and the one you find hardest</b><span>Scrum Values</span></a></li>
+<li><a href="https://scrumguides.org/scrum-guide.html#scrum-team" target="_blank" rel="noopener"><b>Who decides what</b><span>Scrum Team</span></a></li>
+<li><a href="https://scrumguides.org/scrum-guide.html#scrum-events" target="_blank" rel="noopener"><b>The Sprint, and the four events inside it</b><span>Scrum Events</span></a></li>
+<li><a href="https://scrumguides.org/scrum-guide.html#scrum-artifacts" target="_blank" rel="noopener"><b>Two backlogs, the Increment, and their commitments</b><span>Scrum Artifacts</span></a></li>
+</ol>
+<div class="also">
+<h3>More</h3>
+<ul><li><a href="https://agilemanifesto.org/" target="_blank" rel="noopener">Manifesto for Agile Software Development</a> <span>2001</span></li></ul>
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=XU0llRltyFM" target="_blank" rel="noopener">Intro to Scrum in Under 10 Minutes</a> <span>Axosoft</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-uml">
+<div class="open t4">
+<div class="leaf"><p class="kind">Reading: UML</p>
+<h2 tabindex="-1">More on UML</h2>
+<p class="by">Stephen R. Schach, in Object-Oriented and Classical Software Engineering, chapter 17</p>
+<a class=go href="https://www.mheducation.com/highered/product/object-oriented-and-classical-software-engineering-schach.html" target="_blank" rel="noopener">About the book<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/uml.webp" data-cells="5" data-rest="2"><img src="pics/uml-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><div><b>UML is a language, not a methodology</b><span>17.1</span></div></li>
+<li><div><b>Class diagrams, and the five things a line can say</b><span>17.2</span></div></li>
+<li><div><b>Use-case diagrams</b><span>17.4</span></div></li>
+<li><div><b>Interaction diagrams and statecharts</b><span>17.6, 17.7</span></div></li>
+<li><div><b>Activity diagrams</b><span>17.8</span></div></li>
+</ol>
+<div class="also">
+<h3>More</h3>
+<ul><li><a href="https://doi.org/10.1007/s10270-023-01105-5" target="_blank" rel="noopener">On the assessment of generative AI in modeling tasks</a> <span>Cámara and others</span></li></ul>
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=6XrL5jXmTwM" target="_blank" rel="noopener">UML class diagrams</a> <span>Lucid Software</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-architecture">
+<div class="open t0">
+<div class="leaf"><p class="kind">Reading: Architecture</p>
+<h2 tabindex="-1">Architectural design</h2>
+<p class="by">Ian Sommerville, in Software Engineering, chapter 6</p>
+<a class=go href="https://software-engineering-book.com/" target="_blank" rel="noopener">About the book<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/architecture.webp" data-cells="5" data-rest="3"><img src="pics/architecture-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><div><b>The decisions an architect makes</b><span>6.1</span></div></li>
+<li><div><b>One system, several views</b><span>6.2</span></div></li>
+<li><div><b>Patterns: layers, repository, client and server, pipe and filter</b><span>6.3</span></div></li>
+<li><div><b>What applications of one kind have in common</b><span>6.4</span></div></li>
+</ol>
+<div class="also">
+<h3>More</h3>
+<ul><li><a href="https://www.cs.cmu.edu/afs/cs/project/able/ftp/intro_softarch/intro_softarch.pdf" target="_blank" rel="noopener">An Introduction to Software Architecture</a> <span>Garlan and Shaw</span></li><li><a href="https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf" target="_blank" rel="noopener">Mars Climate Orbiter mishap report</a> <span>NASA</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-patterns">
+<div class="open t1">
+<div class="leaf"><p class="kind">Reading: Design patterns</p>
+<h2 tabindex="-1">Two papers on AI and design</h2>
+<p class="by">Cámara and others, 2023. Pandey and others, 2025</p>
+<a class=go href="https://link.springer.com/article/10.1007/s10270-023-01105-5" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/patterns.webp" data-cells="5" data-rest="0"><img src="pics/patterns-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://link.springer.com/article/10.1007/s10270-023-01105-5" target="_blank" rel="noopener"><b>What ChatGPT got wrong in class diagrams</b><span>ChatGPT and UML, p. 2</span></a></li>
+<li><a href="https://link.springer.com/article/10.1007/s10270-023-01105-5" target="_blank" rel="noopener"><b>What it does to associations, aggregations and compositions</b><span>ChatGPT and UML, p. 7, findings F9 to F11</span></a></li>
+<li><a href="https://link.springer.com/article/10.1007/s10270-023-01105-5" target="_blank" rel="noopener"><b>The dialogue a correct model takes</b><span>ChatGPT and UML, pp. 7–8, findings F12, F17, F18</span></a></li>
+<li><a href="https://doi.org/10.1007/s10664-025-10625-1" target="_blank" rel="noopener"><b>Which models, which code, and the numbers</b><span>Pattern recognition, p. 1</span></a></li>
+<li><a href="https://doi.org/10.1007/s10664-025-10625-1" target="_blank" rel="noopener"><b>Which patterns a model recognises, and the two it is least sure of</b><span>Pattern recognition, pp. 26–27</span></a></li>
+<li><a href="https://doi.org/10.1007/s10664-025-10625-1" target="_blank" rel="noopener"><b>What gave a Factory Method away, and what hid one</b><span>Pattern recognition, pp. 32–33</span></a></li>
+</ol>
+<div class="also">
+<h3>More</h3>
+<ul><li><a href="https://norvig.com/design-patterns/" target="_blank" rel="noopener">Design Patterns in Dynamic Languages</a> <span>Peter Norvig</span></li><li><a href="https://refactoring.guru/design-patterns" target="_blank" rel="noopener">Design Patterns</a> <span>Refactoring.Guru</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-solid">
+<div class="open t2">
+<div class="leaf"><p class="kind">Reading: SOLID</p>
+<h2 tabindex="-1">The five principles, by their author</h2>
+<p class="by">Robert C. Martin, in Agile Software Development, chapters 7 to 12</p>
+<a class=go href="https://www.informit.com/store/agile-software-development-principles-patterns-and-practices-9780135974445" target="_blank" rel="noopener">About the book<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/solid.webp" data-cells="7" data-rest="0"><img src="pics/solid-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><div><b>What is agile design, and why does a design rot?</b><span>Chapter 7</span></div></li>
+<li><a href="https://web.archive.org/web/20150905081024/http://www.objectmentor.com/resources/articles/srp.pdf" target="_blank" rel="noopener"><b>Single responsibility</b><span>Chapter 8</span></a></li>
+<li><a href="https://web.archive.org/web/20150905081105/http://www.objectmentor.com/resources/articles/ocp.pdf" target="_blank" rel="noopener"><b>Open-closed</b><span>Chapter 9</span></a></li>
+<li><a href="https://web.archive.org/web/20150905081111/http://www.objectmentor.com/resources/articles/lsp.pdf" target="_blank" rel="noopener"><b>Liskov substitution</b><span>Chapter 10</span></a></li>
+<li><a href="https://web.archive.org/web/20110714224327/http://www.objectmentor.com/resources/articles/dip.pdf" target="_blank" rel="noopener"><b>Dependency inversion</b><span>Chapter 11</span></a></li>
+<li><a href="https://web.archive.org/web/20150905081110/http://www.objectmentor.com/resources/articles/isp.pdf" target="_blank" rel="noopener"><b>Interface segregation</b><span>Chapter 12</span></a></li>
+</ol>
+<div class="also">
+<h3>More</h3>
+<ul><li><a href="https://staff.cs.utu.fi/~jounsmed/doos_06/material/DesignPrinciplesAndPatterns.pdf" target="_blank" rel="noopener">Design Principles and Design Patterns</a> <span>Robert C. Martin</span></li></ul>
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=HoA6aZPR5K0" target="_blank" rel="noopener">SOLID Design Principles with Java Examples</a> <span>Geekific</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-testing">
+<div class="open t3">
+<div class="leaf"><p class="kind">Reading: Testing</p>
+<h2 tabindex="-1">Testing</h2>
+<p class="by">Introduction to Software Engineering, a Wikibook</p>
+<a class=go href="https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Testing" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/testing.webp" data-cells="5" data-rest="1"><img src="pics/testing-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Testing#Defects_and_failures" target="_blank" rel="noopener"><b>A defect, and the failure it causes</b><span>Defects and failures</span></a></li>
+<li><a href="https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Testing#Software_verification_and_validation" target="_blank" rel="noopener"><b>Verification and validation</b></a></li>
+<li><a href="https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Testing#The_box_approach" target="_blank" rel="noopener"><b>White box, black box, grey box</b><span>The box approach</span></a></li>
+<li><a href="https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Testing#Testing_levels" target="_blank" rel="noopener"><b>From unit to acceptance</b><span>Testing levels</span></a></li>
+<li><a href="https://en.wikibooks.org/wiki/Introduction_to_Software_Engineering/Testing#Regression_testing" target="_blank" rel="noopener"><b>Regression</b></a></li>
+</ol>
+<div class="also">
+<h3>More</h3>
+<ul><li><a href="https://martinfowler.com/bliki/TestPyramid.html" target="_blank" rel="noopener">Test Pyramid</a> <span>Martin Fowler</span></li></ul>
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=uCxL7NGEohI" target="_blank" rel="noopener">Unit vs Integration testing</a> <span>Christopher Okhravi</span></li><li><a href="https://www.youtube.com/watch?v=Ap0orGCiou8" target="_blank" rel="noopener">History’s Worst Software Error</a> <span>Kyle Hill</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-inputs">
+<div class="open t4">
+<div class="leaf"><p class="kind">Reading: Test inputs</p>
+<h2 tabindex="-1">Graph Coverage</h2>
+<p class="by">Paul Ammann and Jeff Offutt, in Introduction to Software Testing, chapter 2</p>
+<a class=go href="https://doi.org/10.1017/CBO9780511809163" target="_blank" rel="noopener">About the book<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/inputs.webp" data-cells="5" data-rest="1"><img src="pics/inputs-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><div><b>Paths through a graph</b><span>2.1</span></div></li>
+<li><div><b>Node, edge and prime path coverage</b><span>2.2</span></div></li>
+<li><div><b>From source code to its graph</b><span>2.3</span></div></li>
+<li><div><b>Graphs from designs, specifications and use cases</b><span>2.4 to 2.6</span></div></li>
+</ol>
+<div class="also">
+<h3>More</h3>
+<ul><li><a href="https://web.archive.org/web/2023/http://www.literateprogramming.com/mccabe.pdf" target="_blank" rel="noopener">A Complexity Measure</a> <span>Thomas McCabe</span></li></ul>
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=DpDgaGP-jsQ" target="_blank" rel="noopener">Boundary Value Analysis</a> <span>Software Testing Mentor</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-unit-testing">
+<div class="open t0">
+<div class="leaf"><p class="kind">Further reading: Unit testing</p>
+<h2 tabindex="-1">How to write and report assertions in tests</h2>
+<p class="by">pytest documentation</p>
+<a class=go href="https://docs.pytest.org/en/stable/how-to/assert.html" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/unit-testing.webp" data-cells="5" data-rest="0"><img src="pics/unit-testing-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><div class="also only">
+<h3>More</h3>
+<ul><li><a href="https://docs.pytest.org/en/stable/how-to/fixtures.html" target="_blank" rel="noopener">How to use fixtures</a> <span>pytest</span></li></ul>
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=YbpKMIUjvK8" target="_blank" rel="noopener">How To Write Unit Tests in Python</a> <span>pixegami</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-coverage">
+<div class="open t1">
+<div class="leaf"><p class="kind">Further reading: Test coverage</p>
+<h2 tabindex="-1">Coverage.py</h2>
+<p class="by">Ned Batchelder</p>
+<a class=go href="https://coverage.readthedocs.io/en/latest/" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/coverage.webp" data-cells="5" data-rest="3"><img src="pics/coverage-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><div class="also only">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=sAfROROGujU" target="_blank" rel="noopener">Coverage is Not Strongly Correlated with Test Suite Effectiveness</a> <span>GTAC 2015</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-tdd">
+<div class="open t2">
+<div class="leaf"><p class="kind">Further reading: Test-driven development</p>
+<h2 tabindex="-1">Test Driven Development</h2>
+<p class="by">Martin Fowler</p>
+<a class=go href="https://martinfowler.com/bliki/TestDrivenDevelopment.html" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/tdd.webp" data-cells="5" data-rest="1"><img src="pics/tdd-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><div class="also only">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=EZ05e7EMOLM" target="_blank" rel="noopener">TDD, Where Did It All Go Wrong</a> <span>Ian Cooper</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-static-analysis">
+<div class="open t3">
+<div class="leaf"><p class="kind">Further reading: Static analysis</p>
+<h2 tabindex="-1">About data flow analysis</h2>
+<p class="by">CodeQL documentation</p>
+<a class=go href="https://codeql.github.com/docs/writing-codeql-queries/about-data-flow-analysis/" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/static-analysis.webp" data-cells="5" data-rest="3"><img src="pics/static-analysis-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><div class="also only">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=VQkFhrXvRbw" target="_blank" rel="noopener">Is your code tainted?</a> <span>Mark Shannon</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-dynamic-analysis">
+<div class="open t4">
+<div class="leaf"><p class="kind">Further reading: Dynamic analysis</p>
+<h2 tabindex="-1">AddressSanitizer</h2>
+<p class="by">Clang documentation</p>
+<a class=go href="https://clang.llvm.org/docs/AddressSanitizer.html" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/dynamic-analysis.webp" data-cells="5" data-rest="0"><img src="pics/dynamic-analysis-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><div class="also only">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=tEbV21aPSKw" target="_blank" rel="noopener">Find memory errors quickly</a> <span>Jacob Sorber</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-debugging">
+<div class="open t0">
+<div class="leaf"><p class="kind">Reading: Debugging</p>
+<h2 tabindex="-1">Introduction to Debugging</h2>
+<p class="by">Andreas Zeller, in The Debugging Book</p>
+<a class=go href="https://www.debuggingbook.org/html/Intro_Debugging.html" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/debugging.webp" data-cells="5" data-rest="0"><img src="pics/debugging-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://www.debuggingbook.org/html/Intro_Debugging.html#From-Defect-to-Failure" target="_blank" rel="noopener"><b>The defect in the code, and the failure the user sees</b><span>From Defect to Failure, the last two paragraphs</span></a></li>
+<li><a href="https://www.debuggingbook.org/html/Intro_Debugging.html#The-Scientific-Method" target="_blank" rel="noopener"><b>Hypothesis, prediction, experiment: from a guess to a cause</b><span>The Scientific Method, the five steps</span></a></li>
+</ol>
+<div class="also">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=bCHRCehDOq0&amp;t=1369s" target="_blank" rel="noopener">Introduction to Debugging</a> <span>Andreas Zeller</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-code-review">
+<div class="open t1">
+<div class="leaf"><p class="kind">Reading: Code review</p>
+<h2 tabindex="-1">Best Practices for Code Review</h2>
+<p class="by">SmartBear. A company page: read it as practice, not research</p>
+<a class=go href="https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/code-review.webp" data-cells="5" data-rest="0"><img src="pics/code-review-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/#review-fewer-than-400-lines-of-code-at-a-time" target="_blank" rel="noopener"><b>How much code</b><span>Practice 1</span></a></li>
+<li><a href="https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/#take-your-time-inspection-rates-should-under-500-loc-per-hour" target="_blank" rel="noopener"><b>How fast</b><span>Practice 2</span></a></li>
+<li><a href="https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/#do-not-review-for-more-than-60-minutes-at-a-time" target="_blank" rel="noopener"><b>For how long</b><span>Practice 3</span></a></li>
+<li><a href="https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/#practice-lightweight-code-reviews" target="_blank" rel="noopener"><b>As many bugs as a formal inspection, without the meeting</b><span>Practice 10</span></a></li>
+</ol>
+<div class="also">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=a9_0UUUNt-Y&amp;t=859s" target="_blank" rel="noopener">Code Review Best Practices</a> <span>JetBrains</span></li><li><a href="https://www.youtube.com/watch?v=0t4_MfHgb_A" target="_blank" rel="noopener">How to Do Code Reviews Like a Human</a> <span>PyGotham 2018</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-security">
+<div class="open t2">
+<div class="leaf"><p class="kind">Reading: Software security</p>
+<h2 tabindex="-1">The Protection of Information in Computer Systems</h2>
+<p class="by">Jerome H. Saltzer and Michael D. Schroeder, 1975</p>
+<a class=go href="https://web.mit.edu/Saltzer/www/publications/protection/Basic.html" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/security.webp" data-cells="5" data-rest="0"><img src="pics/security-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://web.mit.edu/Saltzer/www/publications/protection/Basic.html#:~:text=Whatever%20the%20level%20of%20functionality" target="_blank" rel="noopener"><b>Why no test can prove that nothing bad will happen</b><span>Design Principles, the opening</span></a></li>
+<li><a href="https://web.mit.edu/Saltzer/www/publications/protection/Basic.html#:~:text=Fail%2Dsafe%20defaults" target="_blank" rel="noopener"><b>Deny by default</b><span>b) Fail-safe defaults</span></a></li>
+<li><a href="https://web.mit.edu/Saltzer/www/publications/protection/Basic.html#:~:text=Complete%20mediation" target="_blank" rel="noopener"><b>Check every access</b><span>c) Complete mediation</span></a></li>
+<li><a href="https://web.mit.edu/Saltzer/www/publications/protection/Basic.html#:~:text=Open%20design" target="_blank" rel="noopener"><b>Keep the secret in the key</b><span>d) Open design</span></a></li>
+</ol>
+<div class="also">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=EqNe55IzjAw&amp;t=21s" target="_blank" rel="noopener">Confidentiality, Integrity, and Availability</a> <span>IBM Technology</span></li><li><a href="https://www.youtube.com/watch?v=kPPFNrlN3zo" target="_blank" rel="noopener">What is the CIA Triad</a> <span>IBM Technology</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-integration">
+<div class="open t3">
+<div class="leaf"><p class="kind">Reading: Continuous integration</p>
+<h2 tabindex="-1">Continuous Integration</h2>
+<p class="by">Martin Fowler, revised 2024</p>
+<a class=go href="https://martinfowler.com/articles/continuousIntegration.html" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/integration.webp" data-cells="5" data-rest="2"><img src="pics/integration-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://martinfowler.com/articles/continuousIntegration.html#FixBrokenBuildsImmediately" target="_blank" rel="noopener"><b>What a red build asks of the whole team</b><span>Fix Broken Builds Immediately, the first paragraph</span></a></li>
+<li><a href="https://martinfowler.com/articles/continuousIntegration.html#FixBrokenBuildsImmediately" target="_blank" rel="noopener"><b>Why going back beats debugging on the mainline</b><span>The paragraph on reverting the latest commit</span></a></li>
+</ol>
+<div class="also">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=1er2cjUq1UI&amp;t=233s" target="_blank" rel="noopener">What is Continuous Integration?</a> <span>IBM Technology</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-devops">
+<div class="open t4">
+<div class="leaf"><p class="kind">Reading: DevOps</p>
+<h2 tabindex="-1">What is DevOps?</h2>
+<p class="by">Amazon Web Services. A company page</p>
+<a class=go href="https://aws.amazon.com/devops/what-is-devops/" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/devops.webp" data-cells="4" data-rest="1"><img src="pics/devops-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://aws.amazon.com/devops/what-is-devops/#:~:text=DevOps%20is%20the%20combination" target="_blank" rel="noopener"><b>What happens to the wall between the two teams</b><span>DevOps Model Defined</span></a></li>
+<li><a href="https://aws.amazon.com/devops/what-is-devops/#:~:text=Transitioning%20to%20DevOps%20requires" target="_blank" rel="noopener"><b>Who owns a change, from commit to production</b><span>DevOps Cultural Philosophy</span></a></li>
+</ol>
+<div class="also">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=0yWAtQ6wYNM&amp;t=474s" target="_blank" rel="noopener">What is DevOps? REALLY understand it</a> <span>TechWorld with Nana</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-change">
+<div class="open t0">
+<div class="leaf"><p class="kind">Reading: Software change</p>
+<h2 tabindex="-1">Demystifying LLM-Based Software Engineering Agents</h2>
+<p class="by">Xia and others, 2025</p>
+<a class=go href="https://arxiv.org/pdf/2407.01489v2#page=6" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/change.webp" data-cells="5" data-rest="0"><img src="pics/change-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://arxiv.org/pdf/2407.01489v2#page=6" target="_blank" rel="noopener"><b>From files to functions to lines: a tool finds the place first</b><span>Page 6, section 3.1, Localization</span></a></li>
+<li><a href="https://arxiv.org/pdf/2407.01489v2#page=6" target="_blank" rel="noopener"><b>Which of the seven phases its three steps leave out</b><span>Localization, repair, validation</span></a></li>
+</ol>
+<div class="also">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=P_6eDL1aqtA&amp;t=164s" target="_blank" rel="noopener">Working Effectively with Legacy Code</a> <span>GOTO 2023</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-impact">
+<div class="open t1">
+<div class="leaf"><p class="kind">Reading: Impact analysis</p>
+<h2 tabindex="-1">Hybrid Source Code Change Impact Analysis</h2>
+<p class="by">Stengg, Macho and Pinzger, 2026</p>
+<a class=go href="https://arxiv.org/pdf/2611.10958v1#page=1" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/impact.webp" data-cells="5" data-rest="0"><img src="pics/impact-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://arxiv.org/pdf/2611.10958v1#page=1" target="_blank" rel="noopener"><b>The code you mean to change, and the code it affects</b><span>Page 1, Introduction</span></a></li>
+<li><a href="https://arxiv.org/pdf/2611.10958v1#page=1" target="_blank" rel="noopener"><b>Why the second set is the harder one to find</b><span>Page 1, Introduction</span></a></li>
+</ol>
+<div class="also">
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=FckiWBFUfq8&amp;t=794s" target="_blank" rel="noopener">Impact Analysis</a> <span>Chris Mills</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-refactoring">
+<div class="open t2">
+<div class="leaf"><p class="kind">Reading: Refactoring</p>
+<h2 tabindex="-1">LLMs in Automated Software Refactoring</h2>
+<p class="by">Liu and others, 2024</p>
+<a class=go href="https://arxiv.org/pdf/2411.04444v1#page=4" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/refactoring.webp" data-cells="5" data-rest="1"><img src="pics/refactoring-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://arxiv.org/pdf/2411.04444v1#page=4" target="_blank" rel="noopener"><b>What a model could do for refactoring</b><span>Page 4, on RQ2-1</span></a></li>
+<li><a href="https://arxiv.org/pdf/2411.04444v1#page=19" target="_blank" rel="noopener"><b>What made a suggested change unsafe, and what catches it</b><span>Page 19, section 4.2</span></a></li>
+</ol>
+<div class="also">
+<h3>More</h3>
+<ul><li><a href="https://refactoring.com/catalog/" target="_blank" rel="noopener">Catalog of Refactorings</a> <span>Martin Fowler</span></li></ul>
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=immGpH8Sgow&amp;t=1s" target="_blank" rel="noopener">Safe Refactoring Steps</a> <span>Emily Bache</span></li><li><a href="https://www.youtube.com/watch?v=u8Da6k5IKPI" target="_blank" rel="noopener">3 Ideas on Refactoring</a> <span>Christopher Okhravi</span></li></ul></div></div>
+</div>
+</article>
+<article class="view" id="read-responsibility">
+<div class="open t3">
+<div class="leaf"><p class="kind">Reading: Professional responsibility</p>
+<h2 tabindex="-1">Five passages on responsibility</h2>
+<p class="by">A code of ethics, an accident, a study, a court and a news report</p>
+<a class=go href="https://www.computer.org/education/code-of-ethics" target="_blank" rel="noopener">Read it<svg viewBox="0 0 24 24" aria-hidden="true" class=i><path d="M8 5H5v14h14v-3M12.500 4H20v7.500M20 4l-9.500 9.500"/></svg></a>
+<div class="plate"><span class="pic" data-sheet="pics/responsibility.webp" data-cells="5" data-rest="1"><img src="pics/responsibility-s.webp" width="480" height="480" alt="" loading="lazy"></span></div></div>
+<div class="leaf"><h3>What to look for</h3>
+<ol class="look">
+<li><a href="https://www.computer.org/education/code-of-ethics" target="_blank" rel="noopener"><b>Why the public comes first</b><span>IEEE-CS and ACM, Code of Ethics: the preamble and clauses 1.01 to 1.08</span></a></li>
+<li><a href="https://web.mit.edu/6.033/2004/wwwdocs/papers/Therac_4.html#:~:text=Lessons%20learned" target="_blank" rel="noopener"><b>Four causes of an accident, and what was removed because software was trusted</b><span>Leveson and Turner, The Therac-25 Accidents, parts IV and V</span></a></li>
+<li><a href="https://arxiv.org/pdf/2408.02487v3" target="_blank" rel="noopener"><b>Why a licence travels with code</b><span>Xu and others, LiCoEval, pp. 1–2 and 11</span></a></li>
+<li><a href="https://cdn.ca9.uscourts.gov/datastore/opinions/2026/09/16/24-7700.pdf#page=3" target="_blank" rel="noopener"><b>What Copilot was alleged to do</b><span>Doe v. GitHub, Ninth Circuit, 2026, pp. 3 and 5–7</span></a></li>
+<li><a href="https://www.eweek.com/news/replit-ai-coding-assistant-failure/" target="_blank" rel="noopener"><b>An agent wipes a database. Whom do you hold to the code?</b><span>eWeek, 24 July 2025</span></a></li>
+</ol>
+<div class="also">
+<h3>More</h3>
+<ul><li><a href="https://web.mit.edu/6.033/2004/wwwdocs/papers/Therac_1.html" target="_blank" rel="noopener">The Therac-25 Accidents</a> <span>Leveson and Turner</span></li></ul>
+<h3>Watch</h3>
+<ul><li><a href="https://www.youtube.com/watch?v=OgZq59CVjTA&amp;t=132s" target="_blank" rel="noopener">The Code of Ethics, explained</a> <span>The Programming Professor</span></li><li><a href="https://www.youtube.com/watch?v=UXt5SG0qlR0" target="_blank" rel="noopener">When Software Kills: Fatal Bugs in the Therac-25</a> <span>Dave’s Garage</span></li></ul></div></div>
+</div>
+</article>
+<noscript><a class="here-is" id="assignments"></a></noscript>
+<article class="view" id="work-introduction">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#introduction-s18"><img src="thumbs/introduction-s18.webp" width="480" height="360" alt="" loading="lazy"><b>Four cases</b><span>May you use AI here, and must you say so?</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-version-control">
+<div class="work both"><section class="sheet"><p class="kind">Assignment</p>
+<h2 tabindex="-1">Git and GitHub</h2><p class="by">One small repository, from the first push to a conflict you resolve yourself.</p>
+<div class="steps" role="tablist" aria-label="Steps"><button type="button" role="tab" id="t-version-control-1" aria-controls="p-version-control-1"><i>1</i><b>Git and an account</b></button><button type="button" role="tab" id="t-version-control-2" aria-controls="p-version-control-2"><i>2</i><b>Token or SSH key</b></button><button type="button" role="tab" id="t-version-control-3" aria-controls="p-version-control-3"><i>3</i><b>The first push</b></button><button type="button" role="tab" id="t-version-control-4" aria-controls="p-version-control-4"><i>4</i><b>Branch and merge</b></button><button type="button" role="tab" id="t-version-control-5" aria-controls="p-version-control-5"><i>5</i><b>A conflict</b></button></div>
+<div class="part" role="tabpanel" id="p-version-control-1" aria-labelledby="t-version-control-1" data-name="Git and an account"><ul><li>Make a GitHub account and install Git from git-scm.com.</li><li>Tell Git who you are. Every commit carries it.</li></ul><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">git config --global user.name &quot;Your Name&quot;
+git config --global user.email &quot;you@example.com&quot;</pre></div></div>
+<div class="part" role="tabpanel" id="p-version-control-2" aria-labelledby="t-version-control-2" data-name="Token or SSH key"><ul><li>GitHub takes no password from the command line. Use a personal access token, or a key.</li><li>Never commit a token.</li></ul><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">ssh-keygen -t ed25519 -C &quot;you@example.com&quot;</pre></div></div>
+<div class="part" role="tabpanel" id="p-version-control-3" aria-labelledby="t-version-control-3" data-name="The first push"><ul><li>Create an empty repository on GitHub and clone it.</li><li>Put a small program into it, such as the lecture’s kettle. Stage, commit, push.</li></ul><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">git clone &lt;your repository&gt;
+cd &lt;folder&gt;
+git status
+git add kettle.cpp
+git commit -m &quot;Add a program that times a kettle&quot;
+git push -u origin main</pre></div></div>
+<div class="part" role="tabpanel" id="p-version-control-4" aria-labelledby="t-version-control-4" data-name="Branch and merge"><ul><li>Write a README.md on GitHub, then pull: a fast-forward.</li><li>Change one line on main and another on development. Then merge the two.</li></ul><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">git pull
+git branch development
+git commit kettle.cpp -m &quot;Say what 4186 stands for&quot;
+git switch development
+git commit kettle.cpp -m &quot;Try a kettle of 3000 watts&quot;
+git log --oneline --graph --all
+git merge main
+git push origin development</pre></div></div>
+<div class="part" role="tabpanel" id="p-version-control-5" aria-labelledby="t-version-control-5" data-name="A conflict"><ul><li>Change the first line of README.md on both branches, each time differently.</li><li>The merge stops. Decide what to keep, delete the three marker lines, commit.</li></ul><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">git switch main
+git merge development
+<span class="d"># edit README.md</span>
+git add README.md
+git commit -m &quot;Make one title out of the two&quot;
+git push origin main</pre></div></div>
+<p class="links"><a href="#version-control-s20">The demo in the lecture</a> <a href="files/Git_Cheatsheet.pdf" target="_blank" rel="noopener">Command cheatsheet</a> <a href="files/Git_Command_Reference.pdf" target="_blank" rel="noopener">Command reference</a></p></section>
+<section><h3>In the lecture</h3>
+<ul class="tries">
+<li><a class="try" href="#version-control-s24"><img src="thumbs/version-control-s24.webp" width="480" height="360" alt="" loading="lazy"><b>Patterns, by hand</b><span>Which files does each .gitignore pattern reach?</span></a></li>
+<li><a class="try" href="#version-control-s45"><img src="thumbs/version-control-s45.webp" width="480" height="360" alt="" loading="lazy"><b>A three-way merge, by hand</b><span>Line by line: whose version wins, and where is the conflict?</span></a></li>
+</ul></section></div>
+</article>
+<article class="view" id="work-requirements">
+<div class="work more"><h2 tabindex="-1">Try them in the lecture</h2>
+<ul class="tries" style="--c:4">
+<li><a class="try" href="#requirements-s10"><img src="thumbs/requirements-s10.webp" width="480" height="360" alt="" loading="lazy"><b>The board game</b><span>Every toss plays the next functional requirement.</span></a></li>
+<li><a class="try" href="#requirements-s11"><img src="thumbs/requirements-s11.webp" width="480" height="360" alt="" loading="lazy"><b>The game’s qualities</b><span>Toss for both players, then try to cheat the chat room.</span></a></li>
+<li><a class="try" href="#requirements-s28"><img src="thumbs/requirements-s28.webp" width="480" height="360" alt="" loading="lazy"><b>A requirements linter</b><span>Three checks a program can make, and the one it can’t.</span></a></li>
+<li><a class="try" href="#requirements-s29"><img src="thumbs/requirements-s29.webp" width="480" height="360" alt="" loading="lazy"><b>Bad, or only fixable?</b><span>Say the verdict before the click.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-lifecycle">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#lifecycle-s10"><img src="thumbs/lifecycle-s10.webp" width="480" height="360" alt="" loading="lazy"><b>The price of a late defect</b><span>Price the same thirty defects in two projects.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-scrum">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#scrum-s29"><img src="thumbs/scrum-s29.webp" width="480" height="360" alt="" loading="lazy"><b>Three burndowns to read</b><span>Judge each sprint, then draw one from its tasks.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-uml">
+<div class="work both three"><section class="sheet"><p class="kind">Assignment</p>
+<h2 tabindex="-1">PlantUML in ten minutes</h2><p class="by">Type a diagram instead of drawing it.</p>
+<div class="steps" role="tablist" aria-label="Steps"><button type="button" role="tab" id="t-uml-1" aria-controls="p-uml-1"><i>1</i><b>Your first class</b></button><button type="button" role="tab" id="t-uml-2" aria-controls="p-uml-2"><i>2</i><b>Members</b></button><button type="button" role="tab" id="t-uml-3" aria-controls="p-uml-3"><i>3</i><b>Five relationships</b></button><button type="button" role="tab" id="t-uml-4" aria-controls="p-uml-4"><i>4</i><b>An activity diagram</b></button></div>
+<div class="part" role="tabpanel" id="p-uml-1" aria-labelledby="t-uml-1" data-name="Your first class"><ul><li>Open the editor, type this and press Submit. The picture appears below it.</li><li>A minus sign is private, a plus sign is public.</li></ul><div class="drawn"><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">@startuml
+class Student {
+  - name : str
+  + enrol(course : str)
+}
+@enduml</pre></div><figure style="--w:144;--h:84;--least:113px"><button class="draw" type="button" aria-label="Enlarge the diagram that this code draws"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 84" width="144" height="84" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#000">
+<rect x="1" y="1" width="142" height="82" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="41" cy="17" r="11" fill="#add1b2" stroke="#181818"/><path d="M44 22.6 Q43.4 22.9 42.8 23.1 Q42.1 23.2 41.4 23.2 Q38.9 23.2 37.6 21.6 Q36.3 19.9 36.3 16.8 Q36.3 13.7 37.6 12 Q38.9 10.4 41.4 10.4 Q42.1 10.4 42.8 10.5 Q43.4 10.7 44 11 L44 13.7 Q43.3 13.1 42.8 12.9 Q42.2 12.6 41.5 12.6 Q40.2 12.6 39.5 13.7 Q38.8 14.7 38.8 16.8 Q38.8 18.9 39.5 20 Q40.2 21 41.5 21 Q42.2 21 42.8 20.8 Q43.3 20.5 44 19.9 Z" fill="#000"/>
+<text x="58" y="22">Student</text>
+<path d="M1 33H143" fill="none" stroke="#00342e"/>
+<path d="M1 58H143" fill="none" stroke="#00342e"/>
+<rect x="9.5" y="42.5" width="6" height="6" fill="none" stroke="#c82930"/>
+<text x="22" y="50">name : str</text>
+<circle cx="12.5" cy="70.5" r="3" fill="#84be84" stroke="#038048"/>
+<text x="22" y="75">enrol(course : str)</text>
+</svg></button><a href="https://www.plantuml.com/plantuml/uml/SoWkIImgAStDuKhEIImkLWWkAKr9pIjHgEPIKD1Lo4lCJLMmKYWkAG9ojHLIyuhoSpIIyqkBYg72cborN0wfUIb00m00" target="_blank" rel="noopener">Open it in the editor</a></figure></div></div>
+<div class="part" role="tabpanel" id="p-uml-2" aria-labelledby="t-uml-2" data-name="Members"><ul><li>Plus is public, # is protected, minus is private.</li><li>{static} underlines a member. {abstract} puts it in italics.</li></ul><div class="drawn"><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">@startuml
+skinparam classAttributeIconSize 0
+interface Payable {
+  + pay(amount : float)
+}
+abstract class Person {
+  # id : int
+  - __ssn : str
+  + {static} count : int
+  + describe() : str
+  + {abstract} role() : str
+}
+@enduml</pre></div><figure style="--w:285;--h:131;--least:224px"><button class="draw" type="button" aria-label="Enlarge the diagram that this code draws"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 131" width="285" height="131" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#000">
+<rect x="1" y="37" width="143" height="56" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="42" cy="53" r="11" fill="#b4a7e5" stroke="#181818"/><path d="M37.9 48.8 L37.9 46.6 L45.3 46.6 L45.3 48.8 L42.8 48.8 L42.8 56.8 L45.3 56.8 L45.3 59 L37.9 59 L37.9 56.8 L40.4 56.8 L40.4 48.8 Z" fill="#000"/>
+<text x="58" y="58" font-style="italic">Payable</text>
+<path d="M1 69H144" fill="none" stroke="#00342e"/>
+<text x="7" y="86">+pay(amount : float)</text>
+<rect x="168" y="1" width="116" height="129" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="198" cy="17" r="11" fill="#a9dcdf" stroke="#181818"/><path d="M198.1 12.3 L197 17.4 L199.3 17.4 Z M196.6 10.1 L199.6 10.1 L203 22.5 L200.5 22.5 L199.8 19.4 L196.5 19.4 L195.7 22.5 L193.3 22.5 Z" fill="#000"/>
+<text x="214" y="22" font-style="italic">Person</text>
+<path d="M168 33H284" fill="none" stroke="#00342e"/>
+<text x="175" y="50">#id : int</text>
+<text x="175" y="67">-__ssn : str</text>
+<text x="175" y="84" text-decoration="underline">+count : int</text>
+<path d="M168 92H284" fill="none" stroke="#00342e"/>
+<text x="175" y="108">+describe() : str</text>
+<text x="175" y="125" font-style="italic">+role() : str</text>
+</svg></button><a href="https://www.plantuml.com/plantuml/uml/JOyn2iCm34LtdqBG9I4KEdTAnsw17Y0eZWAcZXqiUKY3xrwHjBJZHqzFNoqB9icpD_nqOS64CrYFp3UHv8OiTBSnFDoBu69S44eJMe8ELnmymMO06bXmhN2EEGXSOV8HfJR5uC2IqChXWuuInx1ldC2DIgfEmndwdZbeLdpNRTf9d2rWFye3R60ajbgAglgV_jufaAB_pOffAOpwsHi0" target="_blank" rel="noopener">Open it in the editor</a></figure></div></div>
+<div class="part" role="tabpanel" id="p-uml-3" aria-labelledby="t-uml-3" data-name="Five relationships"><ul><li>A hollow triangle sits at the parent: solid line for a class, dashed for an interface.</li><li>A diamond sits at the whole. Filled: the parts die with it.</li></ul><div class="drawn"><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">@startuml
+interface Printable
+Vehicle    &lt;|-- Bike      : generalization
+Printable  &lt;|.. Report    : realization
+Order &quot;1&quot; *-- &quot;*&quot; Line    : composition
+Team  &quot;1&quot; o-- &quot;*&quot; Player  : aggregation
+Game      ..&gt;   Dice      : dependency
+@enduml</pre></div><figure style="--w:280;--h:168;--least:237px"><button class="draw" type="button" aria-label="Enlarge the diagram that this code draws"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 168" width="280" height="168" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000">
+<rect x="1" y="5" width="90" height="26" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="15" cy="18" r="9" fill="#add1b2" stroke="#181818"/><path d="M17.4 22.6 Q17 22.9 16.4 23 Q15.9 23.1 15.3 23.1 Q13.3 23.1 12.2 21.8 Q11.1 20.4 11.1 17.8 Q11.1 15.3 12.2 13.9 Q13.3 12.6 15.3 12.6 Q15.9 12.6 16.4 12.7 Q17 12.8 17.4 13.1 L17.4 15.3 Q16.9 14.8 16.4 14.6 Q15.9 14.4 15.4 14.4 Q14.3 14.4 13.8 15.3 Q13.2 16.1 13.2 17.8 Q13.2 19.6 13.8 20.4 Q14.3 21.3 15.4 21.3 Q15.9 21.3 16.4 21.1 Q16.9 20.9 17.4 20.4 Z" fill="#000"/>
+<text x="29" y="22.7">Vehicle</text>
+<rect x="203" y="5" width="76" height="26" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="217" cy="18" r="9" fill="#add1b2" stroke="#181818"/><path d="M219.4 22.6 Q219 22.9 218.4 23 Q217.9 23.1 217.3 23.1 Q215.3 23.1 214.2 21.8 Q213.1 20.4 213.1 17.8 Q213.1 15.3 214.2 13.9 Q215.3 12.6 217.3 12.6 Q217.9 12.6 218.4 12.7 Q219 12.8 219.4 13.1 L219.4 15.3 Q218.9 14.8 218.4 14.6 Q217.9 14.4 217.4 14.4 Q216.3 14.4 215.8 15.3 Q215.2 16.1 215.2 17.8 Q215.2 19.6 215.8 20.4 Q216.3 21.3 217.4 21.3 Q217.9 21.3 218.4 21.1 Q218.9 20.9 219.4 20.4 Z" fill="#000"/>
+<text x="231" y="22.7">Bike</text>
+<polygon points="91,18 106,11.5 106,24.5" fill="#fff" stroke="#00342e"/>
+<path d="M106 18H203" fill="none" stroke="#00342e"/>
+<text x="154.5" y="12" text-anchor="middle">generalization</text>
+<rect x="1" y="39" width="90" height="26" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="15" cy="52" r="9" fill="#b4a7e5" stroke="#181818"/><path d="M11.7 48.5 L11.7 46.8 L17.7 46.8 L17.7 48.5 L15.7 48.5 L15.7 55.1 L17.7 55.1 L17.7 56.9 L11.7 56.9 L11.7 55.1 L13.7 55.1 L13.7 48.5 Z" fill="#000"/>
+<text x="29" y="56.7" font-style="italic">Printable</text>
+<rect x="203" y="39" width="76" height="26" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="217" cy="52" r="9" fill="#add1b2" stroke="#181818"/><path d="M219.4 56.6 Q219 56.9 218.4 57 Q217.9 57.1 217.3 57.1 Q215.3 57.1 214.2 55.8 Q213.1 54.4 213.1 51.8 Q213.1 49.3 214.2 47.9 Q215.3 46.6 217.3 46.6 Q217.9 46.6 218.4 46.7 Q219 46.8 219.4 47.1 L219.4 49.3 Q218.9 48.8 218.4 48.6 Q217.9 48.4 217.4 48.4 Q216.3 48.4 215.8 49.3 Q215.2 50.1 215.2 51.8 Q215.2 53.6 215.8 54.4 Q216.3 55.3 217.4 55.3 Q217.9 55.3 218.4 55.1 Q218.9 54.9 219.4 54.4 Z" fill="#000"/>
+<text x="231" y="56.7">Report</text>
+<polygon points="91,52 106,45.5 106,58.5" fill="#fff" stroke="#00342e"/>
+<path d="M106 52H203" fill="none" stroke="#00342e" stroke-dasharray="6 4"/>
+<text x="154.5" y="46" text-anchor="middle">realization</text>
+<rect x="1" y="73" width="90" height="26" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="15" cy="86" r="9" fill="#add1b2" stroke="#181818"/><path d="M17.4 90.6 Q17 90.9 16.4 91 Q15.9 91.1 15.3 91.1 Q13.3 91.1 12.2 89.8 Q11.1 88.4 11.1 85.8 Q11.1 83.3 12.2 81.9 Q13.3 80.6 15.3 80.6 Q15.9 80.6 16.4 80.7 Q17 80.8 17.4 81.1 L17.4 83.3 Q16.9 82.8 16.4 82.6 Q15.9 82.4 15.4 82.4 Q14.3 82.4 13.8 83.3 Q13.2 84.1 13.2 85.8 Q13.2 87.6 13.8 88.4 Q14.3 89.3 15.4 89.3 Q15.9 89.3 16.4 89.1 Q16.9 88.9 17.4 88.4 Z" fill="#000"/>
+<text x="29" y="90.7">Order</text>
+<rect x="203" y="73" width="76" height="26" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="217" cy="86" r="9" fill="#add1b2" stroke="#181818"/><path d="M219.4 90.6 Q219 90.9 218.4 91 Q217.9 91.1 217.3 91.1 Q215.3 91.1 214.2 89.8 Q213.1 88.4 213.1 85.8 Q213.1 83.3 214.2 81.9 Q215.3 80.6 217.3 80.6 Q217.9 80.6 218.4 80.7 Q219 80.8 219.4 81.1 L219.4 83.3 Q218.9 82.8 218.4 82.6 Q217.9 82.4 217.4 82.4 Q216.3 82.4 215.8 83.3 Q215.2 84.1 215.2 85.8 Q215.2 87.6 215.8 88.4 Q216.3 89.3 217.4 89.3 Q217.9 89.3 218.4 89.1 Q218.9 88.9 219.4 88.4 Z" fill="#000"/>
+<text x="231" y="90.7">Line</text>
+<polygon points="91,86 99,81 107,86 99,91" fill="#00342e" stroke="#00342e"/>
+<text x="99" y="103" text-anchor="middle">1</text>
+<text x="194" y="104" text-anchor="middle">*</text>
+<path d="M107 86H203" fill="none" stroke="#00342e"/>
+<text x="154.5" y="80" text-anchor="middle">composition</text>
+<rect x="1" y="107" width="90" height="26" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="15" cy="120" r="9" fill="#add1b2" stroke="#181818"/><path d="M17.4 124.6 Q17 124.9 16.4 125 Q15.9 125.1 15.3 125.1 Q13.3 125.1 12.2 123.8 Q11.1 122.4 11.1 119.8 Q11.1 117.3 12.2 115.9 Q13.3 114.6 15.3 114.6 Q15.9 114.6 16.4 114.7 Q17 114.8 17.4 115.1 L17.4 117.3 Q16.9 116.8 16.4 116.6 Q15.9 116.4 15.4 116.4 Q14.3 116.4 13.8 117.3 Q13.2 118.1 13.2 119.8 Q13.2 121.6 13.8 122.4 Q14.3 123.3 15.4 123.3 Q15.9 123.3 16.4 123.1 Q16.9 122.9 17.4 122.4 Z" fill="#000"/>
+<text x="29" y="124.7">Team</text>
+<rect x="203" y="107" width="76" height="26" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="217" cy="120" r="9" fill="#add1b2" stroke="#181818"/><path d="M219.4 124.6 Q219 124.9 218.4 125 Q217.9 125.1 217.3 125.1 Q215.3 125.1 214.2 123.8 Q213.1 122.4 213.1 119.8 Q213.1 117.3 214.2 115.9 Q215.3 114.6 217.3 114.6 Q217.9 114.6 218.4 114.7 Q219 114.8 219.4 115.1 L219.4 117.3 Q218.9 116.8 218.4 116.6 Q217.9 116.4 217.4 116.4 Q216.3 116.4 215.8 117.3 Q215.2 118.1 215.2 119.8 Q215.2 121.6 215.8 122.4 Q216.3 123.3 217.4 123.3 Q217.9 123.3 218.4 123.1 Q218.9 122.9 219.4 122.4 Z" fill="#000"/>
+<text x="231" y="124.7">Player</text>
+<polygon points="91,120 99,115 107,120 99,125" fill="#fff" stroke="#00342e"/>
+<text x="99" y="137" text-anchor="middle">1</text>
+<text x="194" y="138" text-anchor="middle">*</text>
+<path d="M107 120H203" fill="none" stroke="#00342e"/>
+<text x="154.5" y="114" text-anchor="middle">aggregation</text>
+<rect x="1" y="141" width="90" height="26" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="15" cy="154" r="9" fill="#add1b2" stroke="#181818"/><path d="M17.4 158.6 Q17 158.9 16.4 159 Q15.9 159.1 15.3 159.1 Q13.3 159.1 12.2 157.8 Q11.1 156.4 11.1 153.8 Q11.1 151.3 12.2 149.9 Q13.3 148.6 15.3 148.6 Q15.9 148.6 16.4 148.7 Q17 148.8 17.4 149.1 L17.4 151.3 Q16.9 150.8 16.4 150.6 Q15.9 150.4 15.4 150.4 Q14.3 150.4 13.8 151.3 Q13.2 152.1 13.2 153.8 Q13.2 155.6 13.8 156.4 Q14.3 157.3 15.4 157.3 Q15.9 157.3 16.4 157.1 Q16.9 156.9 17.4 156.4 Z" fill="#000"/>
+<text x="29" y="158.7">Game</text>
+<rect x="203" y="141" width="76" height="26" rx="3" fill="#fff" stroke="#00342e"/>
+<circle cx="217" cy="154" r="9" fill="#add1b2" stroke="#181818"/><path d="M219.4 158.6 Q219 158.9 218.4 159 Q217.9 159.1 217.3 159.1 Q215.3 159.1 214.2 157.8 Q213.1 156.4 213.1 153.8 Q213.1 151.3 214.2 149.9 Q215.3 148.6 217.3 148.6 Q217.9 148.6 218.4 148.7 Q219 148.8 219.4 149.1 L219.4 151.3 Q218.9 150.8 218.4 150.6 Q217.9 150.4 217.4 150.4 Q216.3 150.4 215.8 151.3 Q215.2 152.1 215.2 153.8 Q215.2 155.6 215.8 156.4 Q216.3 157.3 217.4 157.3 Q217.9 157.3 218.4 157.1 Q218.9 156.9 219.4 156.4 Z" fill="#000"/>
+<text x="231" y="158.7">Dice</text>
+<path d="M91 154H197" fill="none" stroke="#00342e" stroke-dasharray="6 4"/>
+<polygon points="203,154 194,150 197,154 194,158" fill="#00342e"/>
+<text x="154.5" y="148" text-anchor="middle">dependency</text>
+</svg></button><a href="https://www.plantuml.com/plantuml/uml/HO_D2i9038JlVOgmnq8Nl8f84S6BO17n7hTnNToVagw7YWzlR4lD8KpWcs5Iznavlu8lNCp4TpG43Ol6cwVYIWzdF87CvbDLi7FFyG1OWwL8ZDwzCRiKYyNqGxM6CtM9yuGo_RaJjyIWLWfA2LIbWgEBD74cXIxrRkGkX056BirSut4Ggt1eBPETyWuOvafQRsNldLagjjHHR2cQeQX5o9TV" target="_blank" rel="noopener">Open it in the editor</a></figure></div></div>
+<div class="part" role="tabpanel" id="p-uml-4" aria-labelledby="t-uml-4" data-name="An activity diagram"><ul><li>An action stands between a colon and a semicolon.</li><li>|Name| switches to that swim lane.</li></ul><div class="drawn"><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">@startuml
+|Customer|
+start
+:Place an order;
+|Shop|
+:Check the shelf;
+if (in stock?) then (yes)
+  :Ship the order;
+else (no)
+  :Offer a refund;
+endif
+|Customer|
+:Read the result;
+stop
+@enduml</pre></div><figure style="--w:358;--h:195;--least:303px"><button class="draw" type="button" aria-label="Enlarge the diagram that this code draws"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358 195" width="358" height="195" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000">
+<path d="M1 1V194" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M131 1V194" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M357 1V194" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="66" y="15" text-anchor="middle" font-size="15">Customer</text>
+<text x="244" y="15" text-anchor="middle" font-size="15">Shop</text>
+<circle cx="66" cy="28" r="6.5" fill="#222"/>
+<path d="M66 34.5V40.5" fill="none" stroke="#00342e"/>
+<polygon points="66,46.5 70,37.5 66,40.5 62,37.5" fill="#00342e"/>
+<rect x="15" y="46.5" width="102" height="23" rx="9" fill="#fff" stroke="#00342e"/>
+<text x="66" y="62.6" text-anchor="middle">Place an order</text>
+<rect x="190" y="46.5" width="108" height="23" rx="9" fill="#fff" stroke="#00342e"/>
+<text x="244" y="62.6" text-anchor="middle">Check the shelf</text>
+<path d="M117 58H184" fill="none" stroke="#00342e"/>
+<polygon points="190,58 181,54 184,58 181,62" fill="#00342e"/>
+<path d="M244 69.5V75.5" fill="none" stroke="#00342e"/>
+<polygon points="244,81.5 248,72.5 244,75.5 240,72.5" fill="#00342e"/>
+<polygon points="217,81.5 271,81.5 282,92.5 271,103.5 217,103.5 206,92.5" fill="#fff" stroke="#00342e"/>
+<text x="244" y="96.9" text-anchor="middle">in stock?</text>
+<path d="M206 92.5H189V110.5" fill="none" stroke="#00342e"/>
+<polygon points="189,116.5 193,107.5 189,110.5 185,107.5" fill="#00342e"/>
+<path d="M282 92.5H299V110.5" fill="none" stroke="#00342e"/>
+<polygon points="299,116.5 303,107.5 299,110.5 295,107.5" fill="#00342e"/>
+<text x="188" y="87.5" text-anchor="middle">yes</text>
+<text x="300" y="87.5" text-anchor="middle">no</text>
+<rect x="138" y="116.5" width="102" height="23" rx="9" fill="#fff" stroke="#00342e"/>
+<text x="189" y="132.6" text-anchor="middle">Ship the order</text>
+<rect x="248" y="116.5" width="102" height="23" rx="9" fill="#fff" stroke="#00342e"/>
+<text x="299" y="132.6" text-anchor="middle">Offer a refund</text>
+<path d="M299 139.5V153.5H126" fill="none" stroke="#00342e"/>
+<path d="M189 139.5V153.5" fill="none" stroke="#00342e"/>
+<polygon points="120,153.5 129,157.5 126,153.5 129,149.5" fill="#00342e"/>
+<rect x="12" y="142" width="108" height="23" rx="9" fill="#fff" stroke="#00342e"/>
+<text x="66" y="158.1" text-anchor="middle">Read the result</text>
+<path d="M66 165V171" fill="none" stroke="#00342e"/>
+<polygon points="66,177.5 70,168.5 66,171.5 62,168.5" fill="#00342e"/>
+<circle cx="66" cy="185" r="7.5" fill="none" stroke="#222"/><circle cx="66" cy="185" r="4" fill="#222"/>
+</svg></button><a href="https://www.plantuml.com/plantuml/uml/JOun3iCW40JxUyMLzXTm4Kj-GABa1SWi0Xc3TK0HYSU7e1HfTtPNi-QYfTGpKDjgBkc4D1ePgKVGErX7Jc8W2xMNIrSZjJdi1nS7pWx1BkGjJpvod-_7RVwIoDCRUIPczNB-6kNV2q86Jp4DUBSMmfe5jaRJOJJU_gke9xGPSq6keInTBbsqzcAN_W00" target="_blank" rel="noopener">Open it in the editor</a></figure></div></div>
+<p class="links"><a href="https://www.plantuml.com/plantuml/" target="_blank" rel="noopener">The online editor</a> <a href="https://plantuml.com/class-diagram" target="_blank" rel="noopener">Class diagrams</a> <a href="https://plantuml.com/activity-diagram-beta" target="_blank" rel="noopener">Activity diagrams</a></p></section>
+<section><h3>In the lecture</h3>
+<ul class="tries">
+<li><a class="try" href="#uml-s12"><img src="thumbs/uml-s12.webp" width="480" height="360" alt="" loading="lazy"><b>The message diagram</b><span>Four messages, one diamond.</span></a></li>
+<li><a class="try" href="#uml-s34"><img src="thumbs/uml-s34.webp" width="480" height="360" alt="" loading="lazy"><b>The diagram, line by line</b><span>Four sentences: which line says each?</span></a></li>
+<li><a class="try" href="#uml-s46"><img src="thumbs/uml-s46.webp" width="480" height="360" alt="" loading="lazy"><b>Four withdrawals</b><span>Walk each one through the use case.</span></a></li>
+</ul></section></div>
+</article>
+<article class="view" id="work-architecture">
+<div class="work more"><h2 tabindex="-1">Try them in the lecture</h2>
+<ul class="tries" style="--c:4">
+<li><a class="try" href="#architecture-s20"><img src="thumbs/architecture-s20.webp" width="480" height="360" alt="" loading="lazy"><b>One number for the whole design</b><span>Count each class’s partners, then average.</span></a></li>
+<li><a class="try" href="#architecture-s21"><img src="thumbs/architecture-s21.webp" width="480" height="360" alt="" loading="lazy"><b>The same nine boxes, wired twice</b><span>Judge by eye, then count.</span></a></li>
+<li><a class="try" href="#architecture-s25"><img src="thumbs/architecture-s25.webp" width="480" height="360" alt="" loading="lazy"><b>LCOM4: the class Kiosk</b><span>Build the graph from the code.</span></a></li>
+<li><a class="try" href="#architecture-s26"><img src="thumbs/architecture-s26.webp" width="480" height="360" alt="" loading="lazy"><b>One class, three jobs</b><span>One class with three jobs: split it.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-patterns">
+<div class="work many"><h2 tabindex="-1">Try them in the lecture</h2>
+<ul class="tries" style="--c:5">
+<li><a class="try" href="#patterns-s08"><img src="thumbs/patterns-s08.webp" width="480" height="360" alt="" loading="lazy"><b>Singleton</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#patterns-s11"><img src="thumbs/patterns-s11.webp" width="480" height="360" alt="" loading="lazy"><b>Factory Method</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#patterns-s14"><img src="thumbs/patterns-s14.webp" width="480" height="360" alt="" loading="lazy"><b>Builder</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#patterns-s17"><img src="thumbs/patterns-s17.webp" width="480" height="360" alt="" loading="lazy"><b>Adapter</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#patterns-s20"><img src="thumbs/patterns-s20.webp" width="480" height="360" alt="" loading="lazy"><b>Facade</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#patterns-s23"><img src="thumbs/patterns-s23.webp" width="480" height="360" alt="" loading="lazy"><b>Decorator</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#patterns-s26"><img src="thumbs/patterns-s26.webp" width="480" height="360" alt="" loading="lazy"><b>Proxy</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#patterns-s29"><img src="thumbs/patterns-s29.webp" width="480" height="360" alt="" loading="lazy"><b>Strategy</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#patterns-s32"><img src="thumbs/patterns-s32.webp" width="480" height="360" alt="" loading="lazy"><b>Observer</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#patterns-s35"><img src="thumbs/patterns-s35.webp" width="480" height="360" alt="" loading="lazy"><b>State</b><span>Java on the left, your Python on the right.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-solid">
+<div class="work more"><h2 tabindex="-1">Try them in the lecture</h2>
+<ul class="tries" style="--c:5">
+<li><a class="try" href="#solid-s06"><img src="thumbs/solid-s06.webp" width="480" height="360" alt="" loading="lazy"><b>Single responsibility</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#solid-s08"><img src="thumbs/solid-s08.webp" width="480" height="360" alt="" loading="lazy"><b>Open-closed</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#solid-s10"><img src="thumbs/solid-s10.webp" width="480" height="360" alt="" loading="lazy"><b>Liskov substitution</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#solid-s12"><img src="thumbs/solid-s12.webp" width="480" height="360" alt="" loading="lazy"><b>Interface segregation</b><span>Java on the left, your Python on the right.</span></a></li>
+<li><a class="try" href="#solid-s14"><img src="thumbs/solid-s14.webp" width="480" height="360" alt="" loading="lazy"><b>Dependency inversion</b><span>Java on the left, your Python on the right.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-testing">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#testing-s05"><img src="thumbs/testing-s05.webp" width="480" height="360" alt="" loading="lazy"><b>The late fee</b><span>Two checks pass and the code is wrong. Add the one that finds it.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-inputs">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#inputs-s05"><img src="thumbs/inputs-s05.webp" width="480" height="360" alt="" loading="lazy"><b>One test per path</b><span>Take the path nobody takes.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-unit-testing">
+<div class="work both"><section class="sheet"><p class="kind">Assignment</p>
+<h2 tabindex="-1">Six unit tests of your own</h2><p class="by">For six methods of your project that you would hate to see break.</p>
+<div class="steps" role="tablist" aria-label="Steps"><button type="button" role="tab" id="t-unit-testing-1" aria-controls="p-unit-testing-1"><i>1</i><b>Get the tool to run</b></button><button type="button" role="tab" id="t-unit-testing-2" aria-controls="p-unit-testing-2"><i>2</i><b>Pick six methods</b></button><button type="button" role="tab" id="t-unit-testing-3" aria-controls="p-unit-testing-3"><i>3</i><b>One test, one promise</b></button><button type="button" role="tab" id="t-unit-testing-4" aria-controls="p-unit-testing-4"><i>4</i><b>Share them</b></button></div>
+<div class="part" role="tabpanel" id="p-unit-testing-1" aria-labelledby="t-unit-testing-1" data-name="Get the tool to run"><ul><li>One tool per team: pytest for Python, JUnit for Java.</li><li>Start it before you write anything. “No tests ran” is the right answer.</li></ul><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">pip install pytest
+pytest</pre></div></div>
+<div class="part" role="tabpanel" id="p-unit-testing-2" aria-labelledby="t-unit-testing-2" data-name="Pick six methods"><ul><li>Start with the code you know best, your own.</li><li>Tell the others which six, so nobody does your work twice.</li></ul></div>
+<div class="part" role="tabpanel" id="p-unit-testing-3" aria-labelledby="t-unit-testing-3" data-name="One test, one promise"><ul><li>The usual value, the edge, the wrong input: a test for each.</li><li>Then break the method on purpose. Does a test turn red?</li></ul><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">def test_withdraw_leaves_the_rest():
+    a = Account(100)
+    assert a.withdraw(10) == 90</pre></div></div>
+<div class="part" role="tabpanel" id="p-unit-testing-4" aria-labelledby="t-unit-testing-4" data-name="Share them"><ul><li>Put the tests on a branch and open a pull request. Green for everybody? Merge.</li></ul><div class="code"><button class="copy" type="button">Copy</button><pre tabindex="0" role="region" aria-label="Code">git switch -c tests-account
+git add tests/
+git commit -m &quot;Test what withdraw leaves and refuses&quot;
+git push -u origin tests-account</pre></div></div>
+<p class="links"><a href="https://docs.pytest.org/en/stable/getting-started.html" target="_blank" rel="noopener">pytest</a> <a href="https://docs.junit.org/current/user-guide/" target="_blank" rel="noopener">JUnit</a></p></section>
+<section><h3>In the lecture</h3>
+<ul class="tries">
+<li><a class="try" href="#unit-testing-s05"><img src="thumbs/unit-testing-s05.webp" width="480" height="360" alt="" loading="lazy"><b>Your first test</b><span>Test the overdraft too.</span></a></li>
+<li><a class="try" href="#unit-testing-s09"><img src="thumbs/unit-testing-s09.webp" width="480" height="360" alt="" loading="lazy"><b>A test with too many jobs</b><span>Count the reasons this test can fail.</span></a></li>
+</ul></section></div>
+</article>
+<article class="view" id="work-coverage">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#coverage-s08"><img src="thumbs/coverage-s08.webp" width="480" height="360" alt="" loading="lazy"><b>The criteria on a real graph</b><span>Find the edge that no path covers.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-tdd">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#tdd-s04"><img src="thumbs/tdd-s04.webp" width="480" height="360" alt="" loading="lazy"><b>Red first, then green</b><span>Write only what makes the failing test pass.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-static-analysis">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#static-analysis-s08"><img src="thumbs/static-analysis-s08.webp" width="480" height="360" alt="" loading="lazy"><b>Make the taint follow a copy</b><span>The checker misses a flow. Fix its rule.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-dynamic-analysis">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#dynamic-analysis-s05"><img src="thumbs/dynamic-analysis-s05.webp" width="480" height="360" alt="" loading="lazy"><b>Trace it yourself</b><span>One line never ran. Add a call so every line does.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-debugging">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#debugging-s05"><img src="thumbs/debugging-s05.webp" width="480" height="360" alt="" loading="lazy"><b>Halve it yourself</b><span>Assert halfway, halve again, then fix the stage.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-code-review">
+<div class="work both"><section class="sheet"><p class="kind">Assignment</p>
+<h2 tabindex="-1">Review a teammate’s change</h2><p class="by">One pull request of your own, and one that you review.</p>
+<div class="steps" role="tablist" aria-label="Steps"><button type="button" role="tab" id="t-code-review-1" aria-controls="p-code-review-1"><i>1</i><b>The ring</b></button><button type="button" role="tab" id="t-code-review-2" aria-controls="p-code-review-2"><i>2</i><b>As the author</b></button><button type="button" role="tab" id="t-code-review-3" aria-controls="p-code-review-3"><i>3</i><b>As the reviewer</b></button><button type="button" role="tab" id="t-code-review-4" aria-controls="p-code-review-4"><i>4</i><b>Past the green check</b></button><button type="button" role="tab" id="t-code-review-5" aria-controls="p-code-review-5"><i>5</i><b>Close it</b></button></div>
+<div class="part" role="tabpanel" id="p-code-review-1" aria-labelledby="t-code-review-1" data-name="The ring"><ul><li>Each member reviews the next one’s pull request, and the last reviews the first.</li><li>Everyone reviews once and is reviewed once.</li></ul></div>
+<div class="part" role="tabpanel" id="p-code-review-2" aria-labelledby="t-code-review-2" data-name="As the author"><ul><li>Keep it between 100 and 400 changed lines.</li><li>Say what it does, which file to read first and how you tested it. Mark the lines where a reviewer will ask why.</li><li>Get the build green before you ask anyone to read.</li></ul></div>
+<div class="part" role="tabpanel" id="p-code-review-3" aria-labelledby="t-code-review-3" data-name="As the reviewer"><ul><li>Read the description first, then the code, slowly, for an hour at most.</li><li>Write at least eight comments, each on its line: what is wrong, why it matters, what to do.</li><li>Ask at least one security question.</li></ul></div>
+<div class="part" role="tabpanel" id="p-code-review-4" aria-labelledby="t-code-review-4" data-name="Past the green check"><ul><li>A green check says that the tests pass. It doesn’t say that the change is right, or that the right tests exist.</li><li>The tool reads the diff. You read the change.</li></ul></div>
+<div class="part" role="tabpanel" id="p-code-review-5" aria-labelledby="t-code-review-5" data-name="Close it"><ul><li>Ask for changes. Open each fix and confirm it.</li><li>Approve when every thread is resolved and the check is green.</li></ul></div>
+<p class="links"><a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/commenting-on-a-pull-request" target="_blank" rel="noopener">How to comment on a pull request</a></p></section>
+<section><h3>In the lecture</h3>
+<ul class="tries">
+<li><a class="try" href="#code-review-s02"><img src="thumbs/code-review-s02.webp" width="480" height="360" alt="" loading="lazy"><b>Find the three defects</b><span>Three functions, three review comments.</span></a></li>
+</ul></section></div>
+</article>
+<article class="view" id="work-security">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#security-s04"><img src="thumbs/security-s04.webp" width="480" height="360" alt="" loading="lazy"><b>Close the injection</b><span>Send the name and the password as parameters.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-integration">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#integration-s04"><img src="thumbs/integration-s04.webp" width="480" height="360" alt="" loading="lazy"><b>Run the loop yourself</b><span>A build fails. Find out why, and make it green.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-devops">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#devops-s04"><img src="thumbs/devops-s04.webp" width="480" height="360" alt="" loading="lazy"><b>Deploy, watch, roll back</b><span>Errors climb. Roll back, or roll forward?</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-change">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#change-s05"><img src="thumbs/change-s05.webp" width="480" height="360" alt="" loading="lazy"><b>Grep it yourself</b><span>Search, read, search again, until you know the one right spot.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-impact">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#impact-s05"><img src="thumbs/impact-s05.webp" width="480" height="360" alt="" loading="lazy"><b>Walk it yourself</b><span>Mark the classes, hop by hop.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-refactoring">
+<div class="work one"><h2 tabindex="-1">Try it in the lecture</h2>
+<ul class="tries" style="--c:1">
+<li><a class="try" href="#refactoring-s06"><img src="thumbs/refactoring-s06.webp" width="480" height="360" alt="" loading="lazy"><b>One rule, two owners</b><span>Three lines live twice. Put them in one function.</span></a></li>
+</ul></div>
+</article>
+<article class="view" id="work-responsibility">
+<div class="work more"><h2 tabindex="-1">Try them in the lecture</h2>
+<ul class="tries" style="--c:4">
+<li><a class="try" href="#responsibility-s07"><img src="thumbs/responsibility-s07.webp" width="480" height="360" alt="" loading="lazy"><b>Does it need a source?</b><span>Is it yours? Would this reader check?</span></a></li>
+<li><a class="try" href="#responsibility-s10"><img src="thumbs/responsibility-s10.webp" width="480" height="360" alt="" loading="lazy"><b>Name the term</b><span>Open access, fair use, public domain: which is it?</span></a></li>
+<li><a class="try" href="#responsibility-s13"><img src="thumbs/responsibility-s13.webp" width="480" height="360" alt="" loading="lazy"><b>Which type is it?</b><span>Four copies: name the type first.</span></a></li>
+<li><a class="try" href="#responsibility-s16"><img src="thumbs/responsibility-s16.webp" width="480" height="360" alt="" loading="lazy"><b>Four cases</b><span>Is it credited, and is it permitted?</span></a></li>
+</ul></div>
+</article>
+<article class="view overview" id="project-car-planner"><div class="brief">
+<h2 tabindex="-1">Car build planner</h2>
+<dl>
+<div><dt>Problem</dt><dd>What was done to this car, and which part fits next?</dd></div>
+<div><dt>What it does</dt><dd>It tracks builds and maintenance, gives advice on parts and finds shops nearby.</dd></div>
+<div><dt>Final output</dt><dd>A web app with a build planner, service reminders and an Excel export.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://wordpress.org/photos/photo/13565c06ba/" target="_blank" rel="noopener">Nithin SreeRaj</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, cropped</p></div>
+</div></article>
+<article class="view overview" id="project-course-forum"><div class="brief">
+<h2 tabindex="-1">Course forum</h2>
+<dl>
+<div><dt>Problem</dt><dd>What is a course like before you take your seat?</dd></div>
+<div><dt>What it does</dt><dd>Students search, rate and discuss Wayne State courses.</dd></div>
+<div><dt>Final output</dt><dd>A web app with course pages, posts, comments, ratings and moderation.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://wordpress.org/photos/photo/43645e3739/" target="_blank" rel="noopener">Jakub Pawelec</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, cropped</p></div>
+</div></article>
+<article class="view overview" id="project-hackathon"><div class="brief">
+<h2 tabindex="-1">Hackathon organizer</h2>
+<dl>
+<div><dt>Problem</dt><dd>How does a crew run a student hackathon from sign-up to feedback?</dd></div>
+<div><dt>What it does</dt><dd>It handles registration, check-in, the schedule and announcements in one place.</dd></div>
+<div><dt>Final output</dt><dd>A website with an organizer dashboard, a Discord bot and a chatbot for questions.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://wordpress.org/photos/photo/299677c450/" target="_blank" rel="noopener">Nilo Velez</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, cropped</p></div>
+</div></article>
+<article class="view overview" id="project-home-music"><div class="brief">
+<h2 tabindex="-1">Home music player</h2>
+<dl>
+<div><dt>Problem</dt><dd>How do I hear the music I keep at home on my phone?</dd></div>
+<div><dt>What it does</dt><dd>It plays, downloads and uploads songs on your own network.</dd></div>
+<div><dt>Final output</dt><dd>An Android app with a sorted library, search and playlists.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://wordpress.org/photos/photo/18766603c1/" target="_blank" rel="noopener">Nilo Velez</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, cropped</p></div>
+</div></article>
+<article class="view overview" id="project-house-sales"><div class="brief">
+<h2 tabindex="-1">House sale tracker</h2>
+<dl>
+<div><dt>Problem</dt><dd>Which house sale is about to go wrong?</dd></div>
+<div><dt>What it does</dt><dd>It follows every sale from contract to closing and flags the risky ones.</dd></div>
+<div><dt>Final output</dt><dd>A web app with a list of deals, a calendar, a chatbot and two-step login.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://commons.wikimedia.org/wiki/File:20100622150DR_Dresden-Nickern_Alter_Postweg_14.jpg" target="_blank" rel="noopener">Jörg Blobelt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, cropped</p></div>
+</div></article>
+<article class="view overview" id="project-math-race"><div class="brief">
+<h2 tabindex="-1">Math racing game</h2>
+<dl>
+<div><dt>Problem</dt><dd>How can math practice be fun?</dd></div>
+<div><dt>What it does</dt><dd>Every correct answer speeds up your marble in a 3D race.</dd></div>
+<div><dt>Final output</dt><dd>A 3D game with lava and desert tracks, races against bots, a leaderboard and a progress report.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://commons.wikimedia.org/wiki/File:Canicas_de_colores.jpg" target="_blank" rel="noopener">Ehécatl Cabrera</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, cropped</p></div>
+</div></article>
+<article class="view overview" id="project-restaurant-staff"><div class="brief">
+<h2 tabindex="-1">Restaurant staff app</h2>
+<dl>
+<div><dt>Problem</dt><dd>How does a busy restaurant crew know what to do next?</dd></div>
+<div><dt>What it does</dt><dd>It gives restaurant staff one place for tasks, messages and problems.</dd></div>
+<div><dt>Final output</dt><dd>An Android app with a chat for each role, task lists, issue reports and an inventory.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://wordpress.org/photos/photo/34464c8258/" target="_blank" rel="noopener">dolphingal805</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, cropped</p></div>
+</div></article>
+<article class="view overview" id="project-security-dashboard"><div class="brief">
+<h2 tabindex="-1">Security dashboard</h2>
+<dl>
+<div><dt>Problem</dt><dd>Is every client’s Microsoft 365 really locked?</dd></div>
+<div><dt>What it does</dt><dd>It scans all clients and lists their security alerts in one place.</dd></div>
+<div><dt>Final output</dt><dd>A web dashboard with a client overview, scan results and device actions, shown with demo data.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://wordpress.org/photos/photo/6726a05b1d/" target="_blank" rel="noopener">Nilo Velez</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, cropped</p></div>
+</div></article>
+<article class="view overview" id="project-skill-exchange"><div class="brief">
+<h2 tabindex="-1">Skill exchange</h2>
+<dl>
+<div><dt>Problem</dt><dd>Who can teach me this, and what can I teach in return?</dd></div>
+<div><dt>What it does</dt><dd>It matches students who want to teach, learn and exchange skills.</dd></div>
+<div><dt>Final output</dt><dd>A web app with profiles, messages, scheduled meetings and reviews.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://commons.wikimedia.org/wiki/File:Clay_Pottery_(20632832166).jpg" target="_blank" rel="noopener">Evan Delshaw</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, cropped</p></div>
+</div></article>
+<article class="view overview" id="project-study-game"><div class="brief">
+<h2 tabindex="-1">Study game</h2>
+<dl>
+<div><dt>Problem</dt><dd>How can studying feel like a role-playing game?</dd></div>
+<div><dt>What it does</dt><dd>It turns study sets into games that earn experience points and coins.</dd></div>
+<div><dt>Final output</dt><dd>A web app in 8-bit style with an avatar, a shop, achievements and a leaderboard.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://commons.wikimedia.org/wiki/File:Dice_in_a_variety_of_shapes,_in_Green_Apple_Books_in_San_Francisco,_USA.jpg" target="_blank" rel="noopener">Poshotenk</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, cropped</p></div>
+</div></article>
+<article class="view overview" id="project-task-reminder"><div class="brief">
+<h2 tabindex="-1">Task reminder</h2>
+<dl>
+<div><dt>Problem</dt><dd>What is still waiting, and when is it due?</dd></div>
+<div><dt>What it does</dt><dd>It keeps open and finished tasks in one place and reminds you in time.</dd></div>
+<div><dt>Final output</dt><dd>An Android app and a website that share the same tasks and connect to Google Calendar.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://wordpress.org/photos/photo/98365ccf5b/" target="_blank" rel="noopener">bluedigitalist</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, cropped</p></div>
+</div></article>
+<article class="view overview" id="project-used-car"><div class="brief">
+<h2 tabindex="-1">Used-car advisor</h2>
+<dl>
+<div><dt>Problem</dt><dd>Which of these used cars is worth its price?</dd></div>
+<div><dt>What it does</dt><dd>It weighs the risks of a used car and compares its price with the market.</dd></div>
+<div><dt>Final output</dt><dd>A web app with a risk score, trouble codes, an inspection checklist and a comparison of cars.</dd></div>
+</dl>
+<div class="foot"><p>Photo: <a href="https://commons.wikimedia.org/wiki/File:Used_car_dealership_in_Santiago,_Chile.jpg" target="_blank" rel="noopener">order_242</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>, cropped</p></div>
+</div></article>
+<article class="view" id="about"><div class="note"><img src="instructor.webp" width="400" height="400" alt="Dr. Mohammad Pivezhandi" loading="lazy">
+<div><h2 tabindex="-1">Dr. Mohammad Pivezhandi</h2>
+<p>Assistant Professor (Teaching) of Computer Science at Wayne State University. <a href="https://pivezhan.github.io/" target="_blank" rel="noopener">Home page</a>, <a href="https://engineering.wayne.edu/profile/hn0770" target="_blank" rel="noopener">university profile</a>.</p>
+<p>This is the instructor’s own page, not an official Wayne State University site. The lectures show what was taught in Fall 2026, in the page’s own words and some with new examples; each one names its sources on its slides. The lectures from Version control to Architecture, and Code review, build on the course as Amiangshu Bosu taught it before.</p></div>
+<div class="credits"><p>Readings and videos belong to their authors, and the links lead to them. The people in the drawings are not real; where a slide shows a real person, it names them.</p>
+<p>Each project is its team’s own work, and the team is responsible for it. Its own name and its repository appear here once the whole team has agreed.</p>
+<p><a href="#ai">The AI models used for this page</a>. <a href="https://github.com/pivezhan/csc4110/blob/main/CREDITS.md" target="_blank" rel="noopener">Every source, photo and font with its licence</a>. <a href="https://github.com/pivezhan/csc4110" target="_blank" rel="noopener">How the page is made</a>.</p></div></div></article>
+<article class="view" id="ai"><div class="note ai"><h2 tabindex="-1">AI-use statement</h2>
+<p><a href="#introduction-s16">The course asks for one</a> with all work: which tool, and for what. This is the one for this page.</p>
+<dl class="models">
+<div><dt>Claude Opus 5.6 <small>Anthropic</small></dt><dd>The code and the texts of this page, and the new drawings in its lectures.</dd></div>
+<div><dt>GPT Image 2 <small>OpenAI</small></dt><dd>The 3D pictures, and most objects, people and scenes in the drawings, ordered through Codex with GPT-6.1 Terra. They show nobody real.</dd></div>
+<div><dt>Claude Opus 5, Opus 5.5, Fable 5 and Fable 5.1 <small>Anthropic</small></dt><dd>Help with the lecture slides during the semester.</dd></div>
+<div><dt>Depth Anything V2 <small>Lihe Yang and others</small></dt><dd>The depth in the pictures that lean with the pointer.</dd></div>
+</dl>
+<p>Dr. Mohammad Pivezhandi chose the content and taught it. <a href="https://github.com/pivezhan/csc4110#ai-use-statement" target="_blank" rel="noopener">The statement on GitHub</a>.</p></div></article>
+</div>
+<div class="deck" hidden></div>
+</main>
+<dialog class="magnified" aria-label="The diagram, large"></dialog>
+<script src="page.js?v=bb7694a9" onerror="document.documentElement.classList.remove('js')"></script>
+</body>
+</html>

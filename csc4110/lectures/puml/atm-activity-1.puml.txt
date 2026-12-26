@@ -1,0 +1,50 @@
+' Activity diagram with swimlanes for FR1: Withdraw cash, part 1 of 2.
+' Source: the written use case on Lecture_05_UML slides 41-45.
+' Adapted from OpenUP, Withdraw Cash, (c) IBM Corp. and others, EPL 1.0:
+' https://www.eclipse.org/legal/epl-v10.html
+'   lanes      slide 41: the Cardholder, and the ATM as the system itself
+'   actions    slide 42, basic flow steps 1-7
+'   branches   slides 43-44, alternative flows 5.1, 5.3, 5.4
+'   WC-1/WC-2  slide 45, special requirements 1 and 2
+'   (A)        off-page connector into part 2
+'   (B) (C)    back in from part 2, before steps 4 and 7
+' Default PlantUML styling: this is what the tool gives, undressed.
+@startuml
+skinparam defaultFontSize 14
+skinparam ConditionEndStyle hline
+|Cardholder|
+start
+:1. Put the card in;
+|ATM|
+:2. Validate user <<include>>;
+if (valid?) then (no)
+  :5.1 User refused;
+  :6.2 Write it in the log;
+  stop
+else (yes)
+endif
+:3. Show what is on offer;
+|Cardholder|
+:Pick "Withdraw cash";
+|ATM|
+(B)
+:4. Ask which account;
+|Cardholder|
+:5. Pick an account;
+|ATM|
+:6. Ask how much;
+(C)
+repeat
+  |Cardholder|
+  :7. Type an amount;
+  |ATM|
+  if (a multiple\nof $20? (WC-1)) then (no)
+    :5.3 Not payable;
+  (yes) elseif (more than $500\nat once? (WC-2)) then (yes)
+    :5.4 Too much at once;
+  else (fine)
+  endif
+repeat while (amount refused?) is (yes) not (no)
+(A)
+detach
+@enduml

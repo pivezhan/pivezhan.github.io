@@ -1,0 +1,40 @@
+' Figure for src/lectures/Lecture_07_Design_Patterns_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/XPDHJy8m4CVVzoakuKKb8uEfKM88Wx1e8hxm0Knf3sWeBRbs44M-ksCCrmpKzkNQ_wzt_xkaVUiOkMob0hkKUis8hS0kc31RgUSmOygYfmYSiKovr6ZtnbO8pwWsw2Hdbvc9_4HettaYcKoBeI6D1BVUFLVCsW7Zotb9A4FG62LfEnsSOOO4Keb4KHmFXtNaKFnVOE8-5CBKA55N4-T8JZE7NfvsSjX_aiTsur-P5svqmKGUmeZCjgmH5wikUYRE06qSdeqjJTF7KLId_AaD7fBEVL8ZgXOwmK8A12w9AmoA9c0iEPdrmcY4NG3GW7SBNPWuvZ0_Di4njRowBi8reRLvl0_Or3fYt1q7SQIBvqtOdRJzwUc-hFGgD-YJDNcSJr9Sr3sBDs7OAyjrSwV1CNpw2iCglNzP9VMpj5ezpqttfx4QuZcgc3vgaN-hRm00
+@startuml
+skinparam shadowing false
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 15
+skinparam roundCorner 4
+skinparam classBackgroundColor #EAF1FB
+skinparam classBorderColor #0033CC
+skinparam classFontColor #0033CC
+skinparam classFontStyle bold
+skinparam classAttributeFontColor #1A1A1A
+skinparam classAttributeFontSize 13
+skinparam classAttributeIconSize 0
+skinparam arrowColor #333333
+skinparam arrowFontColor #333333
+skinparam noteBackgroundColor #FFF9E0
+skinparam noteBorderColor #B8A26A
+skinparam noteFontSize 12
+hide circle
+class Microphone {
+  # _s : State
+  + talk()
+  + press()
+}
+abstract class State {
+  + {abstract} talk()
+}
+class LiveState {
+  + talk()
+}
+class MutedState {
+  + talk()
+}
+Microphone *--> State : _s
+State <|-- LiveState
+State <|-- MutedState
+Microphone ..> LiveState : press()
+Microphone ..> MutedState : press()
+@enduml

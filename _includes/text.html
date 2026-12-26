@@ -1,0 +1,15 @@
+{%- comment -%}
+One of the text pages as a part of the first page. A page that was built before this one is HTML already, the
+others are still Markdown. Its headings move down one level, because the first page has a title of its own, and its
+links to another page open that part of the first page.
+{%- endcomment -%}
+{%- assign text = site.pages | where: 'name', include.file | first -%}
+{%- if text.content contains '<h1' -%}{%- assign words = text.content -%}{%- else -%}{%- assign words = text.content | markdownify -%}{%- endif -%}
+{%- assign names = 'about,projects,teaching,publications,news,cv,hobbies' | split: ',' -%}
+{%- for name in names -%}
+{%- assign page_link = 'href="/' | append: name | append: '"' -%}{%- assign part_link = 'href="#' | append: name | append: '"' -%}
+{%- assign words = words | replace: page_link, part_link -%}
+{%- endfor -%}
+<article class="view text" id="{{ include.id }}"><div class="page">
+{{ words | replace: ' id="', ' data-part="' | replace: '<h3', '<h4' | replace: '</h3>', '</h4>' | replace: '<h2', '<h3' | replace: '</h2>', '</h3>' | replace: '<h1', '<h2 tabindex="-1"' | replace: '</h1>', '</h2>' }}
+</div></article>

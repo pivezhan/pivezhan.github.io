@@ -1,0 +1,42 @@
+' Figure for src/lectures/Lecture_07_Design_Patterns_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/XPFTJi9048NlzoacyGPYCFoeKM88XT1eOjI49nYs0snOTidkLCIVTxUb2pH5iBtfdlFDxCn9slUCZjEb5dwXp0eTBi7FCR5hPMOmHUsfv2GqnLHpR0s_u9BWaVGxiPBuDpDMdmIjcvBfR6gIeNM675oNTAdH-m7AnImGsZgu64LnAnuSOTObv0BIR7Owms4LoI__5nZpHXDCh4wgRiJir2HbAlLfHVbxbYpMxPnadgGrMwPPGj0vkmvtTBPFrImDSGGOotGKMnp7zwDcbIgdDhYBshTHXJYiq1PpbH18vQGciLq2XbgHOVWI09VWKbCZwC98qpkoTNNn4x2T4a3F3fbccumTXy-jRkY3QnArzlNCKeQp1ZZ9QSb5Qdi-TFhQsJz_5XSrhpeXlnloDFPir-UnF0vmQZPdiDF39BaDRnkUMzC5X9N6x3nDZMHbZTYlRXkDNhbe5uBOQm_VZKOOjY8MeucGzjLLxv1ejuYzBlfaakoF_GK0
+@startuml
+skinparam shadowing false
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 15
+skinparam roundCorner 4
+skinparam classBackgroundColor #EAF1FB
+skinparam classBorderColor #0033CC
+skinparam classFontColor #0033CC
+skinparam classFontStyle bold
+skinparam classAttributeFontColor #1A1A1A
+skinparam classAttributeFontSize 13
+skinparam classAttributeIconSize 0
+skinparam arrowColor #333333
+skinparam arrowFontColor #333333
+skinparam noteBackgroundColor #FFF9E0
+skinparam noteBorderColor #B8A26A
+skinparam noteFontSize 12
+hide circle
+class Client {
+  + run(e : Elevator)
+}
+class Elevator {
+  + strategy : Strategy
+  + next(calls) : int
+}
+abstract class Strategy {
+  + {abstract} next(calls) : int
+}
+class Oldest {
+  + next(calls) : int
+}
+class Lowest {
+  + next(calls) : int
+}
+note right of Strategy : in Python: a plain function
+Elevator o--> Strategy : strategy
+Strategy <|-- Oldest
+Strategy <|-- Lowest
+Client ..> Elevator : run(e)
+@enduml

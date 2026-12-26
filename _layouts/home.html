@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+{% include head.html %}
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+{% include bar.html root='' %}
+<main class="room">
+<article class="view bio" id="home"><div class="short-bio">
+<header><a class="me" href="#about" tabindex="-1"><img src="{{ '/assets/images/portrait-s.webp' | relative_url }}" srcset="{{ '/assets/images/portrait-s.webp' | relative_url }} 400w, {{ '/assets/images/portrait.webp' | relative_url }} 800w" sizes="(max-aspect-ratio: 1/1) 28vw, 15vw" fetchpriority="high" width="400" height="400" alt="Portrait of {{ site.title }}"></a>
+<h1 tabindex="-1">{{ site.title }}</h1><p class="where">{{ site.position }}</p></header>
+<div class="words">
+{{ content }}</div>
+<ul class="links" aria-label="About and contact">
+<li><a href="#about">About me</a></li>
+<li><a href="mailto:{{ site.email }}">Email</a></li>
+{%- for link in site.profiles %}
+<li><a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.name }}</a></li>
+{%- endfor %}
+</ul>
+</div></article>
+<section id="life" data-scene="home" aria-label="Projects and courses in the order of their dates">
+<svg class="lines" aria-hidden="true"><path class="tie"/><path class="string"/><path class="white"/><path class="ring"/></svg>
+<ol class="places" aria-label="Projects and courses">
+{%- assign before = '' %}
+{%- for p in site.data.timeline %}
+<li class="place {{ p.kind }} t{{ p.tone }}" data-id="{{ p.id }}" data-title="{{ p.title | escape }}" data-when="{{ p.when }}" data-place="{{ p.place | escape }}" data-key="{% if p.kind == 'project' %}Problem{% else %}{{ p.role }}{% endif %}" data-text="{% if p.kind == 'project' %}{{ p.problem | escape }}{% else %}{{ p.about | escape }}{% endif %}">{% if p.year != before %}<i class="year" aria-hidden="true">{{ p.year }}</i>{% assign before = p.year %}{% endif %}
+<a class="bead" href="#{{ p.id }}"><span class="pic" data-sheet="{{ '/assets/pics/' | append: p.id | append: '.webp' | relative_url }}" data-large="{{ '/assets/pics/' | append: p.id | append: '-l.webp' | relative_url }}" data-states="{{ p.states }}"><img src="{{ '/assets/pics/' | append: p.id | append: '-s.webp' | relative_url }}" srcset="{{ '/assets/pics/' | append: p.id | append: '-s.webp' | relative_url }} 480w, {{ '/assets/pics/' | append: p.id | append: '-b.webp' | relative_url }} 1120w" sizes="110px" fetchpriority="low" width="480" height="480" alt="{{ p.alt | escape }}"></span><b class="name">{{ p.name }}<small>{{ p.when }}</small></b></a></li>
+{%- endfor %}
+</ol>
+<div class="caption"><p class="legend"><b></b><span class="p">Projects</span><span class="c">Courses</span></p>
+<div class="say" hidden><b></b><i></i><p><u></u> </p></div></div>
+</section>
+<div class="views">
+{%- for p in site.data.timeline %}
+<article class="view item {{ p.kind }}" id="{{ p.id }}"><div class="brief">
+<h2 tabindex="-1">{{ p.title | replace: ': ', ': <br>' }}</h2>
+<p class="when">{% if p.code %}{{ p.code }}, {% endif %}{{ p.when }}<br>{% if p.role %}{{ p.role }}, {% endif %}{{ p.place }}</p>
+{% if p.kind == 'project' -%}
+<dl>
+<div data-state="0"><dt><button type="button">Problem</button></dt><dd>{{ p.problem }}</dd></div>
+<div><dt>What I built</dt><dd>{{ p.did }}</dd></div>
+<div data-state="1"><dt><button type="button">Result</button></dt><dd>{{ p.result }}</dd></div>
+</dl>
+{%- else -%}
+<p class="what">{{ p.about }}</p>
+{% if p.part %}<p class="part">{{ p.part }}</p>{% endif %}
+{%- endif %}
+{% if p.links %}<p class="go">{% for link in p.links %}<a href="{{ link[1] }}" target="_blank" rel="noopener">{{ link[0] }}{% include icon.html name='out' %}</a>{% endfor %}</p>{% endif %}
+</div></article>
+{%- endfor %}
+{% include text.html id='about' file='about.md' %}
+{% include text.html id='publications' file='publications.md' %}
+{% include text.html id='news' file='news.md' %}
+{% include text.html id='cv' file='cv.md' %}
+{% include text.html id='hobbies' file='hobbies.md' %}
+</div>
+</main>
+<dialog class="photo"><img alt=""><p></p><button type="button" aria-label="Close">Close</button></dialog>
+<script src="{{ '/assets/js/page.js' | relative_url }}" onerror="document.documentElement.classList.remove('js')"></script>
+</body>
+</html>

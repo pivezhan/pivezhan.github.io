@@ -1,0 +1,13 @@
+{%- comment -%} The bar on every view. root is empty on the first page and "/" on the others. {%- endcomment -%}
+<header class="bar">
+<a class="home" href="{{ include.root }}#home" aria-label="Home" title="Home">{% include icon.html name='home' %}</a>
+<nav class="tabs" aria-label="Main">
+<a href="{{ include.root }}#projects" data-tab="projects">Projects</a>
+<a href="{{ include.root }}#teaching" data-tab="teaching">Teaching</a>
+<a href="{{ include.root }}#publications" data-tab="publications"><span class="long">Publications</span><span class="short">Papers</span></a>
+<a href="{{ include.root }}#news" data-tab="news">News</a>
+<a href="{{ include.root }}#cv" data-tab="cv">CV</a>
+<a href="{{ include.root }}#hobbies" data-tab="hobbies">Hobbies</a>
+</nav>
+<div class="here" hidden><a class="prev">{% include icon.html name='prev' %}</a><p><b></b><span></span></p><a class="next">{% include icon.html name='next' %}</a></div>
+</header>

@@ -1,0 +1,38 @@
+' Figure for src/lectures/Lecture_07_Design_Patterns_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/XPFRJW8n48RlzoacyGPY80khHWaXB8HLRxpH5nZQ0HfAItgGAFBkiWUpTTT3UzV_w__FJDgfTMYStyd8ReNQey4Ts0roVH1g3IkKbWA5qmgzT9bMxWbt10yaNya9XZypp-ATO70TY4PxnUVQA39m5PmpYTREa6tN5I6rWOj5cWsoMGlJXfEfa3XEalcyYUJX_mBFxaqIBBNaJJLrpeYbTnJu3D9y_qcMxIQ_CezCguA90mIDqOSg8obMKmoAQ05AEsgDBSkokqNSfCAfpMxJuKtQ8EeMXj56S08c39CKuT8wWyoLtS2BzWQE4S0b7B-a4p13wAZJXH7S-_FbGY_ULgSRdPeU1T8siNl2RS6NMEgvq45UA-GR69hMJiNrVdzIPOvWFFQM9fDI67_qUdLCL3BrOPbIbv7x15cvMLdJsMzAYf__qIS0
+@startuml
+skinparam shadowing false
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 15
+skinparam roundCorner 4
+skinparam classBackgroundColor #EAF1FB
+skinparam classBorderColor #0033CC
+skinparam classFontColor #0033CC
+skinparam classFontStyle bold
+skinparam classAttributeFontColor #1A1A1A
+skinparam classAttributeFontSize 13
+skinparam classAttributeIconSize 0
+skinparam arrowColor #333333
+skinparam arrowFontColor #333333
+skinparam noteBackgroundColor #FFF9E0
+skinparam noteBorderColor #B8A26A
+skinparam noteFontSize 12
+hide circle
+abstract class Tour {
+  + {abstract} create() : Guide
+  + start()
+}
+abstract class Guide {
+  + {abstract} speak()
+}
+class AudioTour {
+  + create() : Guide
+}
+class AudioGuide {
+  + speak()
+}
+Tour ..> Guide : <<use>>
+Tour <|-- AudioTour
+Guide <|-- AudioGuide
+AudioTour ..> AudioGuide : <<create>>
+@enduml

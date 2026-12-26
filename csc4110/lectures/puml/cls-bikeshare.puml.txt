@@ -1,0 +1,64 @@
+' Figure for src/lectures/Lecture_05_UML_interactive.qmd, slide 35
+' Check or edit online: https://www.plantuml.com/plantuml/svg/bLHTI-j047tFhrZgcs1fho8AfPY8vVeYOi7twMRQBjtiokm4yLxzxsxIoJQjzQ49xCUPsJFdp8RS1GRYkh9Ps1Zt1WIL2cie_RjnAxK46x0NqHP2o9d9B6h6H-tTtFn3DUgbbBY4slBCEtw22jNSrwJZ12weP_B7CrkMyTLX9VK_Kwe0lLcHhrrvxwqdTJPhdoRYgKGIT3IwlDGweZcHVnTmd3Tl19iYXzXVX7Zy1_r3FXlFYkoh9yOuHbf2j76we3wFy_mxnUt3w92YkCd_NETx57L03U4N5f5-GcVwrA0vHavmU8I3K3EubHM1HsNqxYBrQ6rAL5YzyOUgi5eWXIsa3McB6Im2KzGddyKhhaq3x-xb1Ht38fQTJ18udMRRzC9iSBu6GjdF6TXu9xjSw-YKUxcol0TQ-Tw-G6jb-HAroV8PFYfCn-EPCWL2w53hzIPBCjJvnOKQd0-Ia9-HJfHagC5ueBp4ElSxpv_3OK9bZc1CRzNl8JjJpR2j5xbRRrAq1QHMQxGZECIR8J5qVMZ1uN0gfWLEnSjzf6tI7Reo_e6-0G00
+@startuml
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Source Sans Pro
+skinparam defaultFontSize 14
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+  FontColor #1A1A1A
+  HeaderBackgroundColor #EAF1FB
+}
+skinparam interface {
+  BackgroundColor #FFFFFF
+  BorderColor #0033cc
+}
+skinparam note {
+  BackgroundColor #FFF9E0
+  BorderColor #B8A26A
+}
+skinparam usecase {
+  BackgroundColor #EAF1FB
+  BorderColor #0033cc
+  ArrowColor #1A1A1A
+}
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #1A1A1A
+}
+skinparam rectangle {
+  BorderColor #0033cc
+  FontColor #0033cc
+}
+hide empty members
+hide circle
+abstract class Vehicle
+interface Rentable <<interface>>
+class BikeShare
+class Station
+class Account
+class Bike
+class CargoBike
+class Bell
+class Ride
+class Payment
+class Card
+class Pass
+class Clock
+BikeShare *-- "*" Station
+BikeShare *-- "*" Account
+Station "1" o-- "*" Vehicle
+Rentable <|.. Vehicle
+Vehicle <|-- Bike
+Vehicle <|-- CargoBike
+Bike *-- "1" Bell
+Account "1" -- "*" Ride
+Vehicle "1" -- "*" Ride
+Ride *-- "1" Payment
+Ride ..> Clock
+Payment <|-- Card
+Payment <|-- Pass
+@enduml

@@ -1,0 +1,42 @@
+# Site settings
+title: Mohammad Pivezhandi
+email: pivezhandi@wayne.edu
+position: Assistant Professor (Teaching) of Computer Science, Wayne State University
+description: >-
+  Assistant Professor (Teaching) at Wayne State University, Department of Computer Science.
+  Research focuses on data-efficient AI-guided energy- and thermal-aware scheduling
+  for heterogeneous multicore systems. Experienced in
+  high-performance computing, reinforcement learning, and computer architecture.
+baseurl: ""
+url: "https://pivezhan.github.io"
+
+# Links on the first page
+profiles:
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=uv7HouQAAAAJ&hl=en
+  - name: GitHub
+    url: https://github.com/pivezhan
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/mpivezhandi
+  - name: X
+    url: https://x.com/pivezhandi
+
+# Build settings
+plugins:
+  - jekyll-feed
+
+# Exclude from processing
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - backups/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/

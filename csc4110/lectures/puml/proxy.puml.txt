@@ -1,0 +1,39 @@
+' Figure for src/lectures/Lecture_07_Design_Patterns_interactive.qmd
+' Check or edit online: https://www.plantuml.com/plantuml/svg/XPDTJy8m58Rl-ojEuWreHWPJeuiXZ8L54kE5_01ps0wZeMjDrxa0yjyTR48TVhHNFU_JSzxJZr5kK9iY4onVSVc66ZF8bvYeaiiK5YXoifI45bW84obfdZ4ZU2JnJeR7-3Cpunk2_eqbQbN895HQaePhAnuBpFCnngkq8OJIS349eduqFiEKJaWtYEjwNXYsaNtnVu6PMGk2kH99MmsCqNnU6BBoz8Fz_9Eis_L-PQQnaWV6jH3KMfLD3Uymsg9buWoGoj3PiKLHT3znsvHzQkExO70Rj8XJ2mEsv0b1p7KiY1sQW51maWQs3E2gUY6gxF0i1H-c6QRKPJk6yzneZ4tTT1rlyEsNjeD4OzdPupNrGYXiiYK_uMPzaY_WTS6hA_EXobQlTRM_MX_JV4_IUExrXeqT_-Yyo-h8muVZMDkjuB4sExcuT9oXvTcl3R0HoQJwGfy0
+@startuml
+skinparam shadowing false
+skinparam defaultFontName Helvetica
+skinparam defaultFontSize 15
+skinparam roundCorner 4
+skinparam classBackgroundColor #EAF1FB
+skinparam classBorderColor #0033CC
+skinparam classFontColor #0033CC
+skinparam classFontStyle bold
+skinparam classAttributeFontColor #1A1A1A
+skinparam classAttributeFontSize 13
+skinparam classAttributeIconSize 0
+skinparam arrowColor #333333
+skinparam arrowFontColor #333333
+skinparam noteBackgroundColor #FFF9E0
+skinparam noteBorderColor #B8A26A
+skinparam noteFontSize 12
+hide circle
+class Client {
+  + show(img : Image)
+}
+abstract class Image {
+  + {abstract} draw()
+}
+class RealImage {
+  + draw()
+}
+class LazyImage {
+  # _file : str
+  # _real : RealImage
+  + draw()
+}
+Client ..> Image : show(img)
+Image <|-- RealImage
+Image <|-- LazyImage
+LazyImage *--> RealImage : _real
+@enduml
